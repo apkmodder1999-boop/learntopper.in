@@ -1,0 +1,214 @@
+{
+  "success": true,
+  "data": {
+    "id": "68a6be03a741c9fd7187fca3",
+    "title": "Railway all in one - 2",
+    "shortDescription": null,
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1772104746415-railway.png",
+    "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+    "validity": null,
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "All Competitive Exams",
+    "categoryName": "SSC CGL Mathematics",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 300,
+    "recordedClassesCount": 200,
+    "name": "Railway all in one - 2",
+    "batchInfo": {
+      "id": "68a6be03a741c9fd7187fca3",
+      "title": "Railway all in one - 2",
+      "shortDescription": null,
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1772104746415-railway.png",
+      "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+      "validity": null,
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "All Competitive Exams",
+      "categoryName": "SSC CGL Mathematics",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 300,
+      "recordedClassesCount": 200
+    },
+    "classes": [
+      {
+        "id": "68a6be03a741c9fd7187fca3__68c50534620b727afe4a4b45",
+        "title": "ALGEBRA Class 04 |Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice |Gagan Pratap Sir #ntpc",
+        "description": "ALGEBRA Class 04 |Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice |Gagan Pratap Sir #ntpc",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-13T05:46:28.447Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760477135417-1757416453913-maxresdefault_(40).jpg",
+        "classLink": "https://www.youtube.com/watch?v=5Mg4O7Mi9TQ",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 1,
+        "topicId": "68a6be03a741c9fd7187fca3__683def9c2f4523ef6c8b18a6",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "68a6be03a741c9fd7187fca3__68c50536620b727afe4a4b5a",
+        "title": "Algebra Class 02 | Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice | Gagan Pratap Sir",
+        "description": "Algebra Class 02 | Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice | Gagan Pratap Sir",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-13T05:46:30.663Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760477123795-1757416434859-maxresdefault_(39).jpg",
+        "classLink": "https://www.youtube.com/watch?v=tWD_3tQzGHU",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 2,
+        "topicId": "68a6be03a741c9fd7187fca3__683def9c2f4523ef6c8b18a6",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73",
+        "title": "testing 0226",
+        "description": null,
+        "teacherName": "test",
+        "date": "2026-03-10T19:50:19.129Z",
+        "duration": 33.045,
+        "image": "https://selectionwayserver.hranker.com/classes/1776865367404-Acumen.png",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/hls/master.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "maths-misc-1",
+        "priority": 3,
+        "topicId": "68a6be03a741c9fd7187fca3__69b074fb9d14466cd098087b",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_240p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_240p.mp4",
+            "quality": "240p",
+            "size": 2.01
+          },
+          {
+            "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_360p.mp4",
+            "quality": "360p",
+            "size": 2.4
+          },
+          {
+            "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_480p.mp4",
+            "quality": "480p",
+            "size": 3.36
+          },
+          {
+            "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_720p.mp4",
+            "quality": "720p",
+            "size": 5.14
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "68a6be03a741c9fd7187fca3__683def9c2f4523ef6c8b18a6",
+        "topicName": "Algebra",
+        "classes": [
+          {
+            "id": "68a6be03a741c9fd7187fca3__68c50534620b727afe4a4b45",
+            "title": "ALGEBRA Class 04 |Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice |Gagan Pratap Sir #ntpc",
+            "description": "ALGEBRA Class 04 |Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice |Gagan Pratap Sir #ntpc",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-13T05:46:28.447Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760477135417-1757416453913-maxresdefault_(40).jpg",
+            "classLink": "https://www.youtube.com/watch?v=5Mg4O7Mi9TQ",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 1,
+            "topicId": "68a6be03a741c9fd7187fca3__683def9c2f4523ef6c8b18a6",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "68a6be03a741c9fd7187fca3__68c50536620b727afe4a4b5a",
+            "title": "Algebra Class 02 | Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice | Gagan Pratap Sir",
+            "description": "Algebra Class 02 | Advance Maths for RAILWAY EXAMS 2025 | Concepts & Practice | Gagan Pratap Sir",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-13T05:46:30.663Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760477123795-1757416434859-maxresdefault_(39).jpg",
+            "classLink": "https://www.youtube.com/watch?v=tWD_3tQzGHU",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 2,
+            "topicId": "68a6be03a741c9fd7187fca3__683def9c2f4523ef6c8b18a6",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "68a6be03a741c9fd7187fca3__69b074fb9d14466cd098087b",
+        "topicName": "maths-misc",
+        "classes": [
+          {
+            "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73",
+            "title": "testing 0226",
+            "description": null,
+            "teacherName": "test",
+            "date": "2026-03-10T19:50:19.129Z",
+            "duration": 33.045,
+            "image": "https://selectionwayserver.hranker.com/classes/1776865367404-Acumen.png",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/hls/master.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "maths-misc-1",
+            "priority": 3,
+            "topicId": "68a6be03a741c9fd7187fca3__69b074fb9d14466cd098087b",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_240p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_240p.mp4",
+                "quality": "240p",
+                "size": 2.01
+              },
+              {
+                "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_360p.mp4",
+                "quality": "360p",
+                "size": 2.4
+              },
+              {
+                "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_480p.mp4",
+                "quality": "480p",
+                "size": 3.36
+              },
+              {
+                "id": "68a6be03a741c9fd7187fca3__69b075fb9d14466cd0987e73:https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69ae7883a4d6171aacaa5026/mp4/v5_720p.mp4",
+                "quality": "720p",
+                "size": 5.14
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

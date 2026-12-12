@@ -1,0 +1,864 @@
+{
+  "success": true,
+  "data": {
+    "id": "6a5e38ca8eefdd1ae59a2a2f",
+    "title": "Reasoning Crash Course",
+    "shortDescription": "Helpfull for ssc , railway and other state exams",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1784701749163-AWSEDFGHJKLKJHGFDSASDFGHJKL.png",
+    "highlights": "[\"Helpfull for ssc , railway and other state exams\"]",
+    "validity": "1 year",
+    "facultyName": "VikramJeet SIr",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/WhatsApp Image 2026-07-20 at 20.17.21.jpeg",
+    "mainCategory": "SSC",
+    "categoryName": "SSC",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 30,
+    "recordedClassesCount": 0,
+    "name": "Reasoning Crash Course",
+    "batchInfo": {
+      "id": "6a5e38ca8eefdd1ae59a2a2f",
+      "title": "Reasoning Crash Course",
+      "shortDescription": "Helpfull for ssc , railway and other state exams",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1784701749163-AWSEDFGHJKLKJHGFDSASDFGHJKL.png",
+      "highlights": "[\"Helpfull for ssc , railway and other state exams\"]",
+      "validity": "1 year",
+      "facultyName": "VikramJeet SIr",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/WhatsApp Image 2026-07-20 at 20.17.21.jpeg",
+      "mainCategory": "SSC",
+      "categoryName": "SSC",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 30,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815",
+        "title": "Class - 01 || Calendar || by Vikramjeet sir",
+        "description": "rrr",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-07-23T07:30:00.000Z",
+        "duration": 5423,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a60653c8eefdd1ae5bf7a98/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 1,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayserver.hranker.com/pdfs/files/Calendar (Classroom Sheet).pdf",
+            "name": "Calendar (Classroom Sheet)",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar (Classroom Sheet).pdf",
+            "kind": "dpp"
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayserver.hranker.com/pdfs/files/Calendar (Practice Sheet) (1).pdf",
+            "name": "Calendar (Practice Sheet )",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar (Practice Sheet) (1).pdf",
+            "kind": "dpp"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_240p.mp4",
+            "quality": "240p",
+            "size": 248.28
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_360p.mp4",
+            "quality": "360p",
+            "size": 366.47
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_480p.mp4",
+            "quality": "480p",
+            "size": 528.45
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_720p.mp4",
+            "quality": "720p",
+            "size": 781.83
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5",
+        "title": "Class - 02 || Calendar || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-07-24T07:30:00.000Z",
+        "duration": 3129,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a61e79a8eefdd1ae5d5d05e/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 2,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayserver.hranker.com/pdfs/files/Calender Class 002 by vikram jeet sir.pdf",
+            "name": "Calender Class 002 by vikram jeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calender Class 002 by vikram jeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_240p.mp4",
+            "quality": "240p",
+            "size": 130.99
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_360p.mp4",
+            "quality": "360p",
+            "size": 202.09
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_480p.mp4",
+            "quality": "480p",
+            "size": 295.47
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_720p.mp4",
+            "quality": "720p",
+            "size": 442.47
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a6456c45851348dd5705837",
+        "title": "Class - 01 || Seating Arrangement (बैठने की व्यवस्था) || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-07-25T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=I-YUnD87SOw",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 3,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6456c45851348dd5705837:https://selectionwayserver.hranker.com/pdfs/files/1. Sitting Arrangement by vikramjeet sir.pdf",
+            "name": "seating arrangement class 001 by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/1. Sitting Arrangement by vikramjeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a66e9f38eefdd1ae5025fb2",
+        "title": "Class - 01 || Coded Inequality || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-07-27T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=7DM4M0cWdzI",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 4,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a66e9f38eefdd1ae5025fb2:https://selectionwayserver.hranker.com/pdfs/files/1. Coded Inequality (PPT) (SSC) by vikramjeet sir (1).pdf",
+            "name": "coded inequality class by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/1. Coded Inequality (PPT) (SSC) by vikramjeet sir (1).pdf",
+            "kind": "notes"
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a66e9f38eefdd1ae5025fb2:https://selectionwayserver.hranker.com/pdfs/files/coded inequality class pdf by vikramjeet sir.pdf",
+            "name": "coded inequality class pdf by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/coded inequality class pdf by vikramjeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a69912b4700100f9db8bce1",
+        "title": "Class - 01 || Syllogism (न्याय-निगमन) || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-07-29T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=F0XbHN1iqu8",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 5,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a69912b4700100f9db8bce1:https://selectionwayserver.hranker.com/pdfs/files/syllogism  class notes by vikramjeet sir.pdf",
+            "name": "syllogism  class notes by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/syllogism  class notes by vikramjeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a6b20684700100f9dd6d809",
+        "title": "Class - 01 || Dictionary & Word Arrangement || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-07-31T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=6SUeoMAKMDk",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 6,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6b20684700100f9dd6d809:https://selectionwayserver.hranker.com/pdfs/files/dictionary and word arrangement class pdf by vikramjeet sir.pdf",
+            "name": "dictionary and word arrangement class pdf by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/dictionary and word arrangement class pdf by vikramjeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a6d87728c3766ca13849984",
+        "title": "Class - 01 || Number Series संख्या श्रृंखला || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-04T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": null,
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 7,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6d87728c3766ca13849984:https://selectionwayserver.hranker.com/pdfs/files/Number series (class notes).pdf",
+            "name": "Number series (class notes)",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Number series (class notes).pdf",
+            "kind": "notes"
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6d87728c3766ca13849984:https://selectionwayserver.hranker.com/pdfs/files/number series class by vikramjeet sir.pdf",
+            "name": "number series class by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/number series class by vikramjeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a72c6ba8c3766ca13dfa4bc",
+        "title": "Class - 01 || Analogy & Similarity  || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-05T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=Wz8W37e6RYA",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 8,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a7543368c3766ca13168319",
+        "title": "Class - 01 || Clock One Shot || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-07T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=5sdL-ID-U30",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 9,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a7543368c3766ca13168319:https://selectionwayserver.hranker.com/pdfs/files/clock class pdf by vikramjeet sir.pdf",
+            "name": "clock class pdf by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/clock class pdf by vikramjeet sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a7c67351e6746ed8348dc5f",
+        "title": "Class - 01 || Missing Number + Matrix || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-12T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=u15BbTKZgQA",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 10,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a7dca025d4e357f3f3c9fcc",
+        "title": "Class - 01 || Puzzle || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-13T13:43:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=2zxXNPW7bXs",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 11,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a7eeca15b4d093eb4026f38",
+        "title": "Class - 01 || Odd One Out || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-14T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=MZxbebMS2Tw",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 12,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a7eeca15b4d093eb4026f38:https://selectionwayserver.hranker.com/pdfs/files/Odd_One_Out by VIKRAMJEET SIR_compressed (1).pdf",
+            "name": "Odd_One_Out class by vikramjeet sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Odd_One_Out by VIKRAMJEET SIR_compressed (1).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a845225a08695903d3a99a1",
+        "title": "Class - 01 || Mathematical Operation || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-18T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=iPxUsOIhjDo",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 13,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a86a28bd59fd9222c8320fb",
+        "title": "Class - 01 || Decision Making || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-20T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=zAwPaR1EtiA",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 14,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a5e38ca8eefdd1ae59a2a2f__6a87eec85af730cfe498bcc1",
+        "title": "Class-01 || Calendar || by Vikramjeet sir",
+        "description": "Reasoning Crash Course",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-08-21T06:23:04.732Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=YTSTx7XcD5A",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 15,
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+        "topicName": "Verbal",
+        "classes": [
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815",
+            "title": "Class - 01 || Calendar || by Vikramjeet sir",
+            "description": "rrr",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-07-23T07:30:00.000Z",
+            "duration": 5423,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a60653c8eefdd1ae5bf7a98/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 1,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayserver.hranker.com/pdfs/files/Calendar (Classroom Sheet).pdf",
+                "name": "Calendar (Classroom Sheet)",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar (Classroom Sheet).pdf",
+                "kind": "dpp"
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayserver.hranker.com/pdfs/files/Calendar (Practice Sheet) (1).pdf",
+                "name": "Calendar (Practice Sheet )",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar (Practice Sheet) (1).pdf",
+                "kind": "dpp"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_240p.mp4",
+                "quality": "240p",
+                "size": 248.28
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_360p.mp4",
+                "quality": "360p",
+                "size": 366.47
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_480p.mp4",
+                "quality": "480p",
+                "size": 528.45
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6065878eefdd1ae5bff815:https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a60653c8eefdd1ae5bf7a98/output_720p.mp4",
+                "quality": "720p",
+                "size": 781.83
+              }
+            ]
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5",
+            "title": "Class - 02 || Calendar || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-07-24T07:30:00.000Z",
+            "duration": 3129,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a61e79a8eefdd1ae5d5d05e/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 2,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayserver.hranker.com/pdfs/files/Calender Class 002 by vikram jeet sir.pdf",
+                "name": "Calender Class 002 by vikram jeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calender Class 002 by vikram jeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_240p.mp4",
+                "quality": "240p",
+                "size": 130.99
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_360p.mp4",
+                "quality": "360p",
+                "size": 202.09
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_480p.mp4",
+                "quality": "480p",
+                "size": 295.47
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a62badf8eefdd1ae5de0fc5:https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a61e79a8eefdd1ae5d5d05e/output_720p.mp4",
+                "quality": "720p",
+                "size": 442.47
+              }
+            ]
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6456c45851348dd5705837",
+            "title": "Class - 01 || Seating Arrangement (बैठने की व्यवस्था) || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-07-25T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=I-YUnD87SOw",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 3,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6456c45851348dd5705837:https://selectionwayserver.hranker.com/pdfs/files/1. Sitting Arrangement by vikramjeet sir.pdf",
+                "name": "seating arrangement class 001 by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/1. Sitting Arrangement by vikramjeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a66e9f38eefdd1ae5025fb2",
+            "title": "Class - 01 || Coded Inequality || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-07-27T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=7DM4M0cWdzI",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 4,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a66e9f38eefdd1ae5025fb2:https://selectionwayserver.hranker.com/pdfs/files/1. Coded Inequality (PPT) (SSC) by vikramjeet sir (1).pdf",
+                "name": "coded inequality class by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/1. Coded Inequality (PPT) (SSC) by vikramjeet sir (1).pdf",
+                "kind": "notes"
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a66e9f38eefdd1ae5025fb2:https://selectionwayserver.hranker.com/pdfs/files/coded inequality class pdf by vikramjeet sir.pdf",
+                "name": "coded inequality class pdf by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/coded inequality class pdf by vikramjeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a69912b4700100f9db8bce1",
+            "title": "Class - 01 || Syllogism (न्याय-निगमन) || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-07-29T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=F0XbHN1iqu8",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 5,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a69912b4700100f9db8bce1:https://selectionwayserver.hranker.com/pdfs/files/syllogism  class notes by vikramjeet sir.pdf",
+                "name": "syllogism  class notes by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/syllogism  class notes by vikramjeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6b20684700100f9dd6d809",
+            "title": "Class - 01 || Dictionary & Word Arrangement || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-07-31T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=6SUeoMAKMDk",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 6,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6b20684700100f9dd6d809:https://selectionwayserver.hranker.com/pdfs/files/dictionary and word arrangement class pdf by vikramjeet sir.pdf",
+                "name": "dictionary and word arrangement class pdf by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/dictionary and word arrangement class pdf by vikramjeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a6d87728c3766ca13849984",
+            "title": "Class - 01 || Number Series संख्या श्रृंखला || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-04T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": null,
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 7,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6d87728c3766ca13849984:https://selectionwayserver.hranker.com/pdfs/files/Number series (class notes).pdf",
+                "name": "Number series (class notes)",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Number series (class notes).pdf",
+                "kind": "notes"
+              },
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a6d87728c3766ca13849984:https://selectionwayserver.hranker.com/pdfs/files/number series class by vikramjeet sir.pdf",
+                "name": "number series class by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/number series class by vikramjeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a72c6ba8c3766ca13dfa4bc",
+            "title": "Class - 01 || Analogy & Similarity  || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-05T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=Wz8W37e6RYA",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 8,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a7543368c3766ca13168319",
+            "title": "Class - 01 || Clock One Shot || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-07T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=5sdL-ID-U30",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 9,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a7543368c3766ca13168319:https://selectionwayserver.hranker.com/pdfs/files/clock class pdf by vikramjeet sir.pdf",
+                "name": "clock class pdf by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/clock class pdf by vikramjeet sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a7c67351e6746ed8348dc5f",
+            "title": "Class - 01 || Missing Number + Matrix || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-12T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=u15BbTKZgQA",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 10,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a7dca025d4e357f3f3c9fcc",
+            "title": "Class - 01 || Puzzle || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-13T13:43:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=2zxXNPW7bXs",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 11,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a7eeca15b4d093eb4026f38",
+            "title": "Class - 01 || Odd One Out || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-14T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=MZxbebMS2Tw",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 12,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "6a5e38ca8eefdd1ae59a2a2f__6a7eeca15b4d093eb4026f38:https://selectionwayserver.hranker.com/pdfs/files/Odd_One_Out by VIKRAMJEET SIR_compressed (1).pdf",
+                "name": "Odd_One_Out class by vikramjeet sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Odd_One_Out by VIKRAMJEET SIR_compressed (1).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a845225a08695903d3a99a1",
+            "title": "Class - 01 || Mathematical Operation || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-18T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=iPxUsOIhjDo",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 13,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a86a28bd59fd9222c8320fb",
+            "title": "Class - 01 || Decision Making || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-20T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=zAwPaR1EtiA",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 14,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6a5e38ca8eefdd1ae59a2a2f__6a87eec85af730cfe498bcc1",
+            "title": "Class-01 || Calendar || by Vikramjeet sir",
+            "description": "Reasoning Crash Course",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-08-21T06:23:04.732Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=YTSTx7XcD5A",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 15,
+            "topicId": "6a5e38ca8eefdd1ae59a2a2f__695e3bb32feca20f81dc4758",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      }
+    ]
+  }
+}

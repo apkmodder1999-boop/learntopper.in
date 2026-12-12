@@ -1,0 +1,659 @@
+{
+  "success": true,
+  "data": {
+    "id": "683def9c2f4523ef6c8b18b7",
+    "title": "SSC all in one",
+    "shortDescription": "short description",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1760471989254-cors.png",
+    "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+    "validity": "1 year",
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "All Competitive Exams",
+    "categoryName": null,
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 3,
+    "recordedClassesCount": 150,
+    "name": "SSC all in one",
+    "batchInfo": {
+      "id": "683def9c2f4523ef6c8b18b7",
+      "title": "SSC all in one",
+      "shortDescription": "short description",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1760471989254-cors.png",
+      "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+      "validity": "1 year",
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "All Competitive Exams",
+      "categoryName": null,
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 3,
+      "recordedClassesCount": 150
+    },
+    "classes": [
+      {
+        "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee91273c",
+        "title": "Algebra and Linear Equations",
+        "description": "Solving linear equations, quadratic equations, and algebraic identities",
+        "teacherName": "683def9c2f4523ef6c8b18a8",
+        "date": "2025-08-14T18:30:00.000Z",
+        "duration": null,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://s3.ap-south-1.amazonaws.com/livestream-selectionway/561/683def9c2f4523ef6c8b18d3/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 1,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b189e",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a",
+        "title": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+        "description": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+        "teacherName": "Prof. Albert Einstein",
+        "date": "2025-08-13T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476184035-1757588085807-maxresdefault_(5).jpg",
+        "classLink": "https://www.youtube.com/watch?v=RKdloMsbLOk",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Most Important ",
+        "priority": 4,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b189e",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751",
+        "title": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+        "description": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+        "teacherName": "683def9c2f4523ef6c8b18a8",
+        "date": "2025-08-14T09:01:28.240Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476212959-topper4-min.png",
+        "classLink": "https://www.youtube.com/watch?v=WJ8CsYddEVY",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Most Watched ",
+        "priority": 2,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a0",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772",
+        "title": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+        "description": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+        "teacherName": "gagan pratap",
+        "date": "2025-08-13T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476171061-1757587959037-maxresdefault_(4).jpg",
+        "classLink": "https://www.youtube.com/watch?v=52Q5NdjTplI",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Sucess Storires",
+        "priority": 3,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a5",
+        "pdfs": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+            "name": "alegbra03",
+            "url": "https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+            "kind": "notes"
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+            "name": "Ancient_History_Hindi",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca",
+        "title": "shapes -01",
+        "description": "An ntroductory class to the principles of shapes.",
+        "teacherName": "Prof. Albert Einstein",
+        "date": "2025-08-13T18:30:00.000Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "Geography",
+        "priority": 5,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a6",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e",
+        "title": "Geometry and Mensuration-03",
+        "description": "An introductory class covering the basics ofgeometry",
+        "teacherName": "Dr. Olivia Smith",
+        "date": "2025-08-14T09:32:57.371Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "Geography",
+        "priority": 7,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a6",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7",
+        "title": "Live Test Class 1 - Math (11:40 PM - 12:40 AM)",
+        "description": "Test class for live functionality - Mathematics session",
+        "teacherName": "Prof. Test Teacher 1",
+        "date": "2025-08-18T09:12:23.779Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "English Language",
+        "priority": 8,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a3",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3",
+        "title": "Live Test Class 2 - maths (11:40 PM - 12:40 AM)",
+        "description": "Test class for live functionality - Science laboratory session",
+        "teacherName": "Dr. Test Teacher 2",
+        "date": "2025-08-21T07:50:31.915Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "English Language",
+        "priority": 9,
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a3",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b189e",
+        "topicName": "Most Important",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee91273c",
+            "title": "Algebra and Linear Equations",
+            "description": "Solving linear equations, quadratic equations, and algebraic identities",
+            "teacherName": "683def9c2f4523ef6c8b18a8",
+            "date": "2025-08-14T18:30:00.000Z",
+            "duration": null,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://s3.ap-south-1.amazonaws.com/livestream-selectionway/561/683def9c2f4523ef6c8b18d3/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 1,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b189e",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a",
+            "title": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+            "description": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+            "teacherName": "Prof. Albert Einstein",
+            "date": "2025-08-13T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476184035-1757588085807-maxresdefault_(5).jpg",
+            "classLink": "https://www.youtube.com/watch?v=RKdloMsbLOk",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Most Important ",
+            "priority": 4,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b189e",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da85409554503ee91292a:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a0",
+        "topicName": "Most Watched",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751",
+            "title": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+            "description": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+            "teacherName": "683def9c2f4523ef6c8b18a8",
+            "date": "2025-08-14T09:01:28.240Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476212959-topper4-min.png",
+            "classLink": "https://www.youtube.com/watch?v=WJ8CsYddEVY",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Most Watched ",
+            "priority": 2,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a0",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da5e809554503ee912751:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a5",
+        "topicName": "Success Stories",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772",
+            "title": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+            "description": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+            "teacherName": "gagan pratap",
+            "date": "2025-08-13T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476171061-1757587959037-maxresdefault_(4).jpg",
+            "classLink": "https://www.youtube.com/watch?v=52Q5NdjTplI",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Sucess Storires",
+            "priority": 3,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a5",
+            "pdfs": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+                "name": "alegbra03",
+                "url": "https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+                "kind": "notes"
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+                "name": "Ancient_History_Hindi",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da61909554503ee912772:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a6",
+        "topicName": "Algebra",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca",
+            "title": "shapes -01",
+            "description": "An ntroductory class to the principles of shapes.",
+            "teacherName": "Prof. Albert Einstein",
+            "date": "2025-08-13T18:30:00.000Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "Geography",
+            "priority": 5,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a6",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689da87409554503ee9129ca:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e",
+            "title": "Geometry and Mensuration-03",
+            "description": "An introductory class covering the basics ofgeometry",
+            "teacherName": "Dr. Olivia Smith",
+            "date": "2025-08-14T09:32:57.371Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "Geography",
+            "priority": 7,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a6",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__689dad4909554503ee912c1e:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a3",
+        "topicName": "maths topic-2",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7",
+            "title": "Live Test Class 1 - Math (11:40 PM - 12:40 AM)",
+            "description": "Test class for live functionality - Mathematics session",
+            "teacherName": "Prof. Test Teacher 1",
+            "date": "2025-08-18T09:12:23.779Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "English Language",
+            "priority": 8,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a3",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__68a2ee775db3b2cc28e41cc7:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3",
+            "title": "Live Test Class 2 - maths (11:40 PM - 12:40 AM)",
+            "description": "Test class for live functionality - Science laboratory session",
+            "teacherName": "Dr. Test Teacher 2",
+            "date": "2025-08-21T07:50:31.915Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "English Language",
+            "priority": 9,
+            "topicId": "683def9c2f4523ef6c8b18b7__683def9c2f4523ef6c8b18a3",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18b7__68a6cfc71809adf4bedfb2c3:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

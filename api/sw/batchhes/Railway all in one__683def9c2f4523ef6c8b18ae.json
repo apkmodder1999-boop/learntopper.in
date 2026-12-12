@@ -1,0 +1,1292 @@
+{
+  "success": true,
+  "data": {
+    "id": "683def9c2f4523ef6c8b18ae",
+    "title": "Railway all in one",
+    "shortDescription": "railway",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1760472038888-imaged.png",
+    "highlights": "[\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+    "validity": null,
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "All Competitive Exams",
+    "categoryName": "SSC CGL Mathematics",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 299,
+    "recordedClassesCount": 200,
+    "name": "Railway all in one",
+    "batchInfo": {
+      "id": "683def9c2f4523ef6c8b18ae",
+      "title": "Railway all in one",
+      "shortDescription": "railway",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1760472038888-imaged.png",
+      "highlights": "[\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+      "validity": null,
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "All Competitive Exams",
+      "categoryName": "SSC CGL Mathematics",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 299,
+      "recordedClassesCount": 200
+    },
+    "classes": [
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94176a721af475c9a6a3a",
+        "title": "Time & Work (समय और कार्य) Class-1 सवाल उड़ाना है 🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+        "description": "Time & Work (समय और कार्य) Class-1 सवाल उड़ाना है 🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476360571-1757410317707-maxresdefault_(4).jpg",
+        "classLink": "https://www.youtube.com/watch?v=rCnbmxkPwLY",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 1,
+        "topicId": "683def9c2f4523ef6c8b18ae__68b9498fa721af475c9a79a4",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94176a721af475c9a6a28",
+        "title": "TIME & WORK (समय और कार्य) Class-02 | Work & Wages, Pipe & Cistern | 30 दिन सम्पूर्ण Batch Gagan Sir",
+        "description": "TIME & WORK (समय और कार्य) Class-02 | Work & Wages, Pipe & Cistern | 30 दिन सम्पूर्ण Batch Gagan Sir",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476382990-1757410381575-maxresdefault_(5).jpg",
+        "classLink": "https://www.youtube.com/watch?v=Jc2AskE1J04",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 2,
+        "topicId": "683def9c2f4523ef6c8b18ae__68b9498fa721af475c9a79a4",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a6a16",
+        "title": "Percentage (प्रतिशत) 30 दिन सम्पूर्ण Batch Class-1 || अब AI को भी झुकना पड़ेगा🔥Gagan Pratap Sir #ssc",
+        "description": "Percentage (प्रतिशत) 30 दिन सम्पूर्ण Batch Class-1 || अब AI को भी झुकना पड़ेगा🔥Gagan Pratap Sir #ssc",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476258492-1757604316511-maxresdefault_(7).jpg",
+        "classLink": "https://www.youtube.com/watch?v=rF9yuqT5UO0",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 3,
+        "topicId": "683def9c2f4523ef6c8b18ae__68b94360a721af475c9a70b9",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a6a04",
+        "title": "PROFIT & LOSS (लाभ-हानि)Class-1🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+        "description": "PROFIT & LOSS (लाभ-हानि)Class-1🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476287457-1757410248222-maxresdefault_(1).jpg",
+        "classLink": "https://www.youtube.com/watch?v=kdK9PdYug_g",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 4,
+        "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69f2",
+        "title": "PROFIT & LOSS (लाभ-हानि) Class-02 दबदबा बना रहेगा 🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+        "description": "PROFIT & LOSS (लाभ-हानि) Class-02 दबदबा बना रहेगा 🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476304260-1757410270229-maxresdefault_(2).jpg",
+        "classLink": "https://www.youtube.com/watch?v=rqYCLojYHAs",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 5,
+        "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69bc",
+        "title": "Complete TIME SPEED & DISTANCE (समय चाल और दूरी)🔥30 दिन सम्पूर्ण Batch",
+        "description": "Complete",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476472096-1757410438845-maxresdefault_(8).jpg",
+        "classLink": "https://www.youtube.com/watch?v=6aHccmIK5hQ",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 8,
+        "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6973",
+        "title": "Complete DISCOUNT(छूट / बट्टा) एक सवाल पक्का🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+        "description": "Complete DISCOUNT(छूट / बट्टा) एक सवाल पक्का🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476338065-1757410289761-maxresdefault_(3).jpg",
+        "classLink": "https://www.youtube.com/watch?v=WvHZWXL0V8w",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 12,
+        "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69e0",
+        "title": "Mixture & Alligation पूरा Chapter | 30 Days Complete Batch",
+        "description": "Mixture & Alligation पूरा Chapter | 30 Days Complete Batch | SSC CGL 2025 | Gagan Pratap Sir #ssc",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476419928-1757410531700-maxresdefault_(12).jpg",
+        "classLink": "https://www.youtube.com/watch?v=uvkPM0nXNsI",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 6,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26793a721af475c9bb712",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69cc",
+        "title": "Complete 🚂 TRAIN, Circular Track, Chor Police, Boat and Stream 🚣‍♀️ | Gagan Pratap Sir #ssc #cgl",
+        "description": "Complete 🚂 TRAIN, Circular Track, Chor Police, Boat and Stream 🚣‍♀️ | Gagan Pratap Sir #ssc #cgl",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476461017-1757410456375-maxresdefault_(9).jpg",
+        "classLink": "https://www.youtube.com/watch?v=1CLkE7FnPvI",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 7,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c267b7a721af475c9bb71a",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a69a8",
+        "title": "Complete SIMPLE INTEREST ( साधारण ब्याज )📈 😎 30 दिन सम्पूर्ण Batch Gagan Pratap Sir #ssc #cgl",
+        "description": "Complete SIMPLE INTEREST ( साधारण ब्याज )📈 😎 30 दिन सम्पूर्ण Batch Gagan Pratap Sir #ssc #cgl",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476398866-1757410400343-maxresdefault_(6).jpg",
+        "classLink": "https://www.youtube.com/watch?v=jkcR5SyK5lw",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 9,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c268c6a721af475c9bb77f",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6998",
+        "title": "Complete RATIO & PROPORTION (अनुपात-समानुपात)✅ 30 दिन सम्पूर्ण Batch🔥Gagan Pratap Sir #ssc #railway",
+        "description": "Complete RATIO & PROPORTION (अनुपात-समानुपात)✅ 30 दिन सम्पूर्ण Batch🔥Gagan Pratap Sir #ssc #railway",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476273349-1757604294502-maxresdefault_(6).jpg",
+        "classLink": "https://www.youtube.com/watch?v=rDZaD-Vel6c",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 10,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26715a721af475c9bb6ea",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6986",
+        "title": "Complete Height & Distance ऊंचाई और दूरी | Zero to Hero | by Gagan Pratap Sir",
+        "description": "Complete Height & Distance ऊंचाई और दूरी | Zero to Hero | by Gagan Pratap Sir #ssc #cgl #maths",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476429493-1757410501669-maxresdefault_(11).jpg",
+        "classLink": "https://www.youtube.com/watch?v=Ndm8iZqKsx4",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 11,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26b73a721af475c9bc9ab",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6962",
+        "title": "Complete Coordinate Geometry निर्देशांक ज्यामिति | SSC 2025 New Pattern | Gagan Pratap Sir #ssc",
+        "description": "Complete Coordinate Geometry निर्देशांक ज्यामिति | SSC 2025 New Pattern | Gagan Pratap Sir #ssc",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476440476-1757410481018-maxresdefault_(10).jpg",
+        "classLink": "https://www.youtube.com/watch?v=2bRea5bgtyg",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 13,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26889a721af475c9bb76f",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6952",
+        "title": "Complete COMPOUND INTEREST (चक्रवृद्धि ब्याज) 😎 30 दिन सम्पूर्ण Batch 📖 Gagan Pratap Sir #ssc #cgl",
+        "description": "Complete COMPOUND INTEREST (चक्रवृद्धि ब्याज) 😎 30 दिन सम्पूर्ण Batch 📖 Gagan Pratap Sir #ssc #cgl",
+        "teacherName": "gagan pratap",
+        "date": "2025-09-02T18:30:00.000Z",
+        "duration": null,
+        "image": "https://hranker-node.s3.ap-south-1.amazonaws.com/classes/1757410417414-maxresdefault_(7).jpg",
+        "classLink": "https://www.youtube.com/watch?v=K6HdswQZzmc",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 14,
+        "topicId": "683def9c2f4523ef6c8b18ae__68c268d8a721af475c9bb787",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe",
+        "title": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+        "description": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+        "teacherName": "Prof. Albert Einstein",
+        "date": "2025-07-16T11:55:47.322Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476184035-1757588085807-maxresdefault_(5).jpg",
+        "classLink": "https://www.youtube.com/watch?v=RKdloMsbLOk",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Most Important ",
+        "priority": 15,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b189e",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68498760a4e90aaf72ace0e7",
+        "title": "Algebra and Linear Equations",
+        "description": "Solving linear equations, quadratic equations, and algebraic identities",
+        "teacherName": "683def9c2f4523ef6c8b18a8",
+        "date": "2025-06-11T13:40:48.720Z",
+        "duration": null,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://s3.ap-south-1.amazonaws.com/livestream-selectionway/561/683def9c2f4523ef6c8b18d3/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 22,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b189e",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc",
+        "title": "Live Test Class 3 - maths (11:40 PM - 12:40 AM)",
+        "description": "Test class for  functionality - maths discussion",
+        "teacherName": "Ms. Test Teacher 3",
+        "date": "2025-07-16T11:55:46.557Z",
+        "duration": 24.542993,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/hls/master.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "English Language",
+        "priority": 16,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_240p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_240p.mp4",
+            "quality": "240p",
+            "size": 0.29
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_360p.mp4",
+            "quality": "360p",
+            "size": 0.45
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_480p.mp4",
+            "quality": "480p",
+            "size": 0.63
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_720p.mp4",
+            "quality": "720p",
+            "size": 0.82
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0",
+        "title": "Live Test Class 2 - maths (11:40 PM - 12:40 AM)",
+        "description": "Test class for live functionality - Science laboratory session",
+        "teacherName": "Dr. Test Teacher 2",
+        "date": "2025-07-16T11:55:45.825Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "English Language",
+        "priority": 17,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6",
+        "title": "Live Test Class 1 - Math (11:40 PM - 12:40 AM)",
+        "description": "Test class for live functionality - Mathematics session",
+        "teacherName": "Prof. Test Teacher 1",
+        "date": "2025-07-16T11:55:45.249Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "English Language",
+        "priority": 18,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b",
+        "title": "Geometry and Mensuration-03",
+        "description": "An introductory class covering the basics ofgeometry",
+        "teacherName": "Dr. Olivia Smith",
+        "date": "2025-08-13T18:30:00.000Z",
+        "duration": 3216.340998,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": true,
+        "isFree": false,
+        "sectionName": "Geography",
+        "priority": 19,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a6",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575",
+        "title": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+        "description": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+        "teacherName": "gagan pratap",
+        "date": "2025-07-16T11:55:44.059Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476171061-1757587959037-maxresdefault_(4).jpg",
+        "classLink": "https://www.youtube.com/watch?v=52Q5NdjTplI",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Sucess Storires",
+        "priority": 20,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a5",
+        "pdfs": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+            "name": "alegbra03",
+            "url": "https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+            "kind": "notes"
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+            "name": "Ancient_History_Hindi",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568",
+        "title": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+        "description": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+        "teacherName": "683def9c2f4523ef6c8b18a8",
+        "date": "2025-07-16T11:55:43.393Z",
+        "duration": null,
+        "image": "https://selectionwayserver.hranker.com/classes/1760476212959-topper4-min.png",
+        "classLink": "https://www.youtube.com/watch?v=WJ8CsYddEVY",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Most Watched ",
+        "priority": 21,
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a0",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+            "quality": "360p",
+            "size": 264.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+            "quality": "480p",
+            "size": 380.86
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+            "quality": "720p",
+            "size": 632.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18ae__69b15d019d14466cd0ab7be3",
+        "title": "sj",
+        "description": "hjkxsk",
+        "teacherName": "xhjd",
+        "date": "2026-03-11T12:16:01.704Z",
+        "duration": null,
+        "image": null,
+        "classLink": null,
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Most Watched ",
+        "priority": 23,
+        "topicId": "683def9c2f4523ef6c8b18ae__68d639ce99a6043c5d2c3105",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68b9498fa721af475c9a79a4",
+        "topicName": "Time and Work",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94176a721af475c9a6a3a",
+            "title": "Time & Work (समय और कार्य) Class-1 सवाल उड़ाना है 🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+            "description": "Time & Work (समय और कार्य) Class-1 सवाल उड़ाना है 🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476360571-1757410317707-maxresdefault_(4).jpg",
+            "classLink": "https://www.youtube.com/watch?v=rCnbmxkPwLY",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 1,
+            "topicId": "683def9c2f4523ef6c8b18ae__68b9498fa721af475c9a79a4",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94176a721af475c9a6a28",
+            "title": "TIME & WORK (समय और कार्य) Class-02 | Work & Wages, Pipe & Cistern | 30 दिन सम्पूर्ण Batch Gagan Sir",
+            "description": "TIME & WORK (समय और कार्य) Class-02 | Work & Wages, Pipe & Cistern | 30 दिन सम्पूर्ण Batch Gagan Sir",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476382990-1757410381575-maxresdefault_(5).jpg",
+            "classLink": "https://www.youtube.com/watch?v=Jc2AskE1J04",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 2,
+            "topicId": "683def9c2f4523ef6c8b18ae__68b9498fa721af475c9a79a4",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68b94360a721af475c9a70b9",
+        "topicName": "Percentage",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a6a16",
+            "title": "Percentage (प्रतिशत) 30 दिन सम्पूर्ण Batch Class-1 || अब AI को भी झुकना पड़ेगा🔥Gagan Pratap Sir #ssc",
+            "description": "Percentage (प्रतिशत) 30 दिन सम्पूर्ण Batch Class-1 || अब AI को भी झुकना पड़ेगा🔥Gagan Pratap Sir #ssc",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476258492-1757604316511-maxresdefault_(7).jpg",
+            "classLink": "https://www.youtube.com/watch?v=rF9yuqT5UO0",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 3,
+            "topicId": "683def9c2f4523ef6c8b18ae__68b94360a721af475c9a70b9",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+        "topicName": "Uncategorized",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a6a04",
+            "title": "PROFIT & LOSS (लाभ-हानि)Class-1🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+            "description": "PROFIT & LOSS (लाभ-हानि)Class-1🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476287457-1757410248222-maxresdefault_(1).jpg",
+            "classLink": "https://www.youtube.com/watch?v=kdK9PdYug_g",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 4,
+            "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69f2",
+            "title": "PROFIT & LOSS (लाभ-हानि) Class-02 दबदबा बना रहेगा 🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+            "description": "PROFIT & LOSS (लाभ-हानि) Class-02 दबदबा बना रहेगा 🔥 30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476304260-1757410270229-maxresdefault_(2).jpg",
+            "classLink": "https://www.youtube.com/watch?v=rqYCLojYHAs",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 5,
+            "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69bc",
+            "title": "Complete TIME SPEED & DISTANCE (समय चाल और दूरी)🔥30 दिन सम्पूर्ण Batch",
+            "description": "Complete",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476472096-1757410438845-maxresdefault_(8).jpg",
+            "classLink": "https://www.youtube.com/watch?v=6aHccmIK5hQ",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 8,
+            "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6973",
+            "title": "Complete DISCOUNT(छूट / बट्टा) एक सवाल पक्का🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+            "description": "Complete DISCOUNT(छूट / बट्टा) एक सवाल पक्का🔥30 दिन सम्पूर्ण Batch By Gagan Pratap Sir #ssc #railway",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476338065-1757410289761-maxresdefault_(3).jpg",
+            "classLink": "https://www.youtube.com/watch?v=WvHZWXL0V8w",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 12,
+            "topicId": "683def9c2f4523ef6c8b18ae__topic_2",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26793a721af475c9bb712",
+        "topicName": "Mixture and Alligation",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69e0",
+            "title": "Mixture & Alligation पूरा Chapter | 30 Days Complete Batch",
+            "description": "Mixture & Alligation पूरा Chapter | 30 Days Complete Batch | SSC CGL 2025 | Gagan Pratap Sir #ssc",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476419928-1757410531700-maxresdefault_(12).jpg",
+            "classLink": "https://www.youtube.com/watch?v=uvkPM0nXNsI",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 6,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c26793a721af475c9bb712",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c267b7a721af475c9bb71a",
+        "topicName": "Trains, Boats and Stream",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94175a721af475c9a69cc",
+            "title": "Complete 🚂 TRAIN, Circular Track, Chor Police, Boat and Stream 🚣‍♀️ | Gagan Pratap Sir #ssc #cgl",
+            "description": "Complete 🚂 TRAIN, Circular Track, Chor Police, Boat and Stream 🚣‍♀️ | Gagan Pratap Sir #ssc #cgl",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476461017-1757410456375-maxresdefault_(9).jpg",
+            "classLink": "https://www.youtube.com/watch?v=1CLkE7FnPvI",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 7,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c267b7a721af475c9bb71a",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c268c6a721af475c9bb77f",
+        "topicName": "Simple Interest ",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a69a8",
+            "title": "Complete SIMPLE INTEREST ( साधारण ब्याज )📈 😎 30 दिन सम्पूर्ण Batch Gagan Pratap Sir #ssc #cgl",
+            "description": "Complete SIMPLE INTEREST ( साधारण ब्याज )📈 😎 30 दिन सम्पूर्ण Batch Gagan Pratap Sir #ssc #cgl",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476398866-1757410400343-maxresdefault_(6).jpg",
+            "classLink": "https://www.youtube.com/watch?v=jkcR5SyK5lw",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 9,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c268c6a721af475c9bb77f",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26715a721af475c9bb6ea",
+        "topicName": "Ratio and Proportion",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6998",
+            "title": "Complete RATIO & PROPORTION (अनुपात-समानुपात)✅ 30 दिन सम्पूर्ण Batch🔥Gagan Pratap Sir #ssc #railway",
+            "description": "Complete RATIO & PROPORTION (अनुपात-समानुपात)✅ 30 दिन सम्पूर्ण Batch🔥Gagan Pratap Sir #ssc #railway",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476273349-1757604294502-maxresdefault_(6).jpg",
+            "classLink": "https://www.youtube.com/watch?v=rDZaD-Vel6c",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 10,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c26715a721af475c9bb6ea",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26b73a721af475c9bc9ab",
+        "topicName": "Height and Distance ",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6986",
+            "title": "Complete Height & Distance ऊंचाई और दूरी | Zero to Hero | by Gagan Pratap Sir",
+            "description": "Complete Height & Distance ऊंचाई और दूरी | Zero to Hero | by Gagan Pratap Sir #ssc #cgl #maths",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476429493-1757410501669-maxresdefault_(11).jpg",
+            "classLink": "https://www.youtube.com/watch?v=Ndm8iZqKsx4",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 11,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c26b73a721af475c9bc9ab",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c26889a721af475c9bb76f",
+        "topicName": "Coordinate Geometry",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6962",
+            "title": "Complete Coordinate Geometry निर्देशांक ज्यामिति | SSC 2025 New Pattern | Gagan Pratap Sir #ssc",
+            "description": "Complete Coordinate Geometry निर्देशांक ज्यामिति | SSC 2025 New Pattern | Gagan Pratap Sir #ssc",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476440476-1757410481018-maxresdefault_(10).jpg",
+            "classLink": "https://www.youtube.com/watch?v=2bRea5bgtyg",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 13,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c26889a721af475c9bb76f",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68c268d8a721af475c9bb787",
+        "topicName": "Compound Interest ",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68b94174a721af475c9a6952",
+            "title": "Complete COMPOUND INTEREST (चक्रवृद्धि ब्याज) 😎 30 दिन सम्पूर्ण Batch 📖 Gagan Pratap Sir #ssc #cgl",
+            "description": "Complete COMPOUND INTEREST (चक्रवृद्धि ब्याज) 😎 30 दिन सम्पूर्ण Batch 📖 Gagan Pratap Sir #ssc #cgl",
+            "teacherName": "gagan pratap",
+            "date": "2025-09-02T18:30:00.000Z",
+            "duration": null,
+            "image": "https://hranker-node.s3.ap-south-1.amazonaws.com/classes/1757410417414-maxresdefault_(7).jpg",
+            "classLink": "https://www.youtube.com/watch?v=K6HdswQZzmc",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 14,
+            "topicId": "683def9c2f4523ef6c8b18ae__68c268d8a721af475c9bb787",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b189e",
+        "topicName": "Most Important",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe",
+            "title": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+            "description": "Got selection after reading from YOUTUBE ▶️ 😎 SSC CGL 2024 AIR-16 🔥 FULL INTERVIEW with Gagan Pra...",
+            "teacherName": "Prof. Albert Einstein",
+            "date": "2025-07-16T11:55:47.322Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476184035-1757588085807-maxresdefault_(5).jpg",
+            "classLink": "https://www.youtube.com/watch?v=RKdloMsbLOk",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Most Important ",
+            "priority": 15,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b189e",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779343495c09551a2e45fe:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68498760a4e90aaf72ace0e7",
+            "title": "Algebra and Linear Equations",
+            "description": "Solving linear equations, quadratic equations, and algebraic identities",
+            "teacherName": "683def9c2f4523ef6c8b18a8",
+            "date": "2025-06-11T13:40:48.720Z",
+            "duration": null,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://s3.ap-south-1.amazonaws.com/livestream-selectionway/561/683def9c2f4523ef6c8b18d3/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 22,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b189e",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+        "topicName": "maths topic-2",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc",
+            "title": "Live Test Class 3 - maths (11:40 PM - 12:40 AM)",
+            "description": "Test class for  functionality - maths discussion",
+            "teacherName": "Ms. Test Teacher 3",
+            "date": "2025-07-16T11:55:46.557Z",
+            "duration": 24.542993,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/hls/master.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "English Language",
+            "priority": 16,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_240p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_240p.mp4",
+                "quality": "240p",
+                "size": 0.29
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_360p.mp4",
+                "quality": "360p",
+                "size": 0.45
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_480p.mp4",
+                "quality": "480p",
+                "size": 0.63
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779342495c09551a2e45dc:https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6843da2f3b10b166b5e31461/mp4/output_720p_720p.mp4",
+                "quality": "720p",
+                "size": 0.82
+              }
+            ]
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0",
+            "title": "Live Test Class 2 - maths (11:40 PM - 12:40 AM)",
+            "description": "Test class for live functionality - Science laboratory session",
+            "teacherName": "Dr. Test Teacher 2",
+            "date": "2025-07-16T11:55:45.825Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "English Language",
+            "priority": 17,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45c0:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6",
+            "title": "Live Test Class 1 - Math (11:40 PM - 12:40 AM)",
+            "description": "Test class for live functionality - Mathematics session",
+            "teacherName": "Prof. Test Teacher 1",
+            "date": "2025-07-16T11:55:45.249Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "English Language",
+            "priority": 18,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a3",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779341495c09551a2e45a6:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a6",
+        "topicName": "Algebra",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b",
+            "title": "Geometry and Mensuration-03",
+            "description": "An introductory class covering the basics ofgeometry",
+            "teacherName": "Dr. Olivia Smith",
+            "date": "2025-08-13T18:30:00.000Z",
+            "duration": 3216.340998,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": true,
+            "isFree": false,
+            "sectionName": "Geography",
+            "priority": 19,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a6",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e458b:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a5",
+        "topicName": "Success Stories",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575",
+            "title": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+            "description": "SSC CGL TOPPER Prince Tyagi ALL INDIA RANK - 2 || FULL INTERVIEW By Gagan Pratap Sir #ssc #cgl",
+            "teacherName": "gagan pratap",
+            "date": "2025-07-16T11:55:44.059Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476171061-1757587959037-maxresdefault_(4).jpg",
+            "classLink": "https://www.youtube.com/watch?v=52Q5NdjTplI",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Sucess Storires",
+            "priority": 20,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a5",
+            "pdfs": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+                "name": "alegbra03",
+                "url": "https://archive.mu.ac.in/myweb_test/MCA%20study%20material/M.C.A.%20(Sem%20-%20IV)-%20Java%20Programming.pdf",
+                "kind": "notes"
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+                "name": "Ancient_History_Hindi",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/1760519691778-Ancient_History_Hindi_(1).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__68779340495c09551a2e4575:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a0",
+        "topicName": "Most Watched",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568",
+            "title": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+            "description": "ये है असली भौकाल🔥 1st Attempt में कैसे लिया Selection 👍 Sachin Gujjar (GST INSPECTOR)",
+            "teacherName": "683def9c2f4523ef6c8b18a8",
+            "date": "2025-07-16T11:55:43.393Z",
+            "duration": null,
+            "image": "https://selectionwayserver.hranker.com/classes/1760476212959-topper4-min.png",
+            "classLink": "https://www.youtube.com/watch?v=WJ8CsYddEVY",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Most Watched ",
+            "priority": 21,
+            "topicId": "683def9c2f4523ef6c8b18ae__683def9c2f4523ef6c8b18a0",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_360p.mp4",
+                "quality": "360p",
+                "size": 264.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_480p.mp4",
+                "quality": "480p",
+                "size": 380.86
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18ae__6877933f495c09551a2e4568:https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/683def9c2f4523ef6c8b18d6/mp4/Mock_test_1_720p.mp4",
+                "quality": "720p",
+                "size": 632.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18ae__68d639ce99a6043c5d2c3105",
+        "topicName": "solar system",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18ae__69b15d019d14466cd0ab7be3",
+            "title": "sj",
+            "description": "hjkxsk",
+            "teacherName": "xhjd",
+            "date": "2026-03-11T12:16:01.704Z",
+            "duration": null,
+            "image": null,
+            "classLink": null,
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Most Watched ",
+            "priority": 23,
+            "topicId": "683def9c2f4523ef6c8b18ae__68d639ce99a6043c5d2c3105",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      }
+    ]
+  }
+}

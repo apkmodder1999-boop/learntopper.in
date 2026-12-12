@@ -1,0 +1,2348 @@
+{
+  "success": true,
+  "data": {
+    "id": "6a747d2d8c3766ca13017a97",
+    "title": "GS Special 11.0",
+    "shortDescription": "Helpful for SSC , DEFENCE , BANKING AND OTHER STATE EXAMS",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1786039590330-varun_sir_11.0_a.png",
+    "highlights": "[\"Helpful for SSC , DEFENCE , BANKING AND OTHER STATE EXAMS\"]",
+    "validity": "2 years",
+    "facultyName": "Varun Awasthi",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Varun sir.png",
+    "mainCategory": "SSC",
+    "categoryName": "GS",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 100,
+    "recordedClassesCount": 0,
+    "name": "GS Special 11.0",
+    "batchInfo": {
+      "id": "6a747d2d8c3766ca13017a97",
+      "title": "GS Special 11.0",
+      "shortDescription": "Helpful for SSC , DEFENCE , BANKING AND OTHER STATE EXAMS",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1786039590330-varun_sir_11.0_a.png",
+      "highlights": "[\"Helpful for SSC , DEFENCE , BANKING AND OTHER STATE EXAMS\"]",
+      "validity": "2 years",
+      "facultyName": "Varun Awasthi",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Varun sir.png",
+      "mainCategory": "SSC",
+      "categoryName": "GS",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 100,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30",
+        "title": "Information video by || Varun sir",
+        "description": "sb11",
+        "teacherName": "Varun Sir",
+        "date": "2026-08-12T11:15:00.000Z",
+        "duration": 90.442,
+        "image": null,
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "GS",
+        "priority": 1,
+        "topicId": "6a747d2d8c3766ca13017a97__695b6b972feca20f81c0c005",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_240p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_240p.mp4",
+            "quality": "240p",
+            "size": 6.75
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_360p.mp4",
+            "quality": "360p",
+            "size": 7.82
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_480p.mp4",
+            "quality": "480p",
+            "size": 10.47
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_720p.mp4",
+            "quality": "720p",
+            "size": 15.37
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32",
+        "title": "Class - 01 | Orientation & Stone Age by varun sir",
+        "description": "\" GS Special-  07, 08, 09, 10\r\n Selection Batch - 07, 08, 09, 10\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-08-18T09:03:00.000Z",
+        "duration": 3744,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a81703572d8d33f0e2ba80b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "GS",
+        "priority": 2,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayserver.hranker.com/pdfs/files/Orientation & Stone Age By varun sir BOARD PDF.pdf",
+            "name": "Orientation & Stone Age By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Orientation & Stone Age By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_240p.mp4",
+            "quality": "240p",
+            "size": 214.88
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_360p.mp4",
+            "quality": "360p",
+            "size": 282.36
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_480p.mp4",
+            "quality": "480p",
+            "size": 395.88
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_720p.mp4",
+            "quality": "720p",
+            "size": 574.97
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c",
+        "title": "Class - 02 | Stone Age Period & Changes by varun sir",
+        "description": "\" GS Special-  07, 08, 09, 10, 11\r\n Selection Batch - 07, 08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-08-19T09:00:00.000Z",
+        "duration": 3245,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a843fdc5b22259e3f913663/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 3,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayserver.hranker.com/pdfs/files/Stone Age by varun sir BOARD PDF.pdf",
+            "name": "Stone Age by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Stone Age by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_240p.mp4",
+            "quality": "240p",
+            "size": 188.61
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_360p.mp4",
+            "quality": "360p",
+            "size": 246.45
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_480p.mp4",
+            "quality": "480p",
+            "size": 344.81
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_720p.mp4",
+            "quality": "720p",
+            "size": 499.68
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2",
+        "title": "Class - 03 | Indus Valley Civilisation by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-08-20T09:00:00.000Z",
+        "duration": 5368,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a85e4ad03bc25a71ce9edeb/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 4,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization by varun sir BOARD PDF.pdf",
+            "name": "Indus Valley Civilization by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_240p.mp4",
+            "quality": "240p",
+            "size": 314
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_360p.mp4",
+            "quality": "360p",
+            "size": 408.75
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_480p.mp4",
+            "quality": "480p",
+            "size": 571.16
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_720p.mp4",
+            "quality": "720p",
+            "size": 826.87
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8",
+        "title": "Class - 04 | Indus Valley Civilisation II by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-08-21T09:00:00.000Z",
+        "duration": 3478,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a87f042864a632b271b984f/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 5,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization II by varun sir BOARD PDF.pdf",
+            "name": "Indus Valley Civilization II by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization II by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_240p.mp4",
+            "quality": "240p",
+            "size": 198.92
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_360p.mp4",
+            "quality": "360p",
+            "size": 262.19
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_480p.mp4",
+            "quality": "480p",
+            "size": 367.44
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_720p.mp4",
+            "quality": "720p",
+            "size": 533.79
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a",
+        "title": "Class - 05 | Vedic Period I by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-08-25T09:00:00.000Z",
+        "duration": 3974,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a8b445db81ad24d70db048c/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 6,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayserver.hranker.com/pdfs/files/Vedic Period by varun sir BOARD PDF.pdf",
+            "name": "Vedic Period by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Vedic Period by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_240p.mp4",
+            "quality": "240p",
+            "size": 220.5
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_360p.mp4",
+            "quality": "360p",
+            "size": 296.06
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_480p.mp4",
+            "quality": "480p",
+            "size": 416.66
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_720p.mp4",
+            "quality": "720p",
+            "size": 607.77
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8",
+        "title": "Class - 06 | Vedic Period II by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-08-26T09:00:00.000Z",
+        "duration": 2669,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a8e42d08be45be02adae6e3/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 7,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayserver.hranker.com/pdfs/files/Vedic Period II By varun sir BOARD PDF.pdf",
+            "name": "Vedic Period II By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Vedic Period II By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_240p.mp4",
+            "quality": "240p",
+            "size": 154.75
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_360p.mp4",
+            "quality": "360p",
+            "size": 202.28
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_480p.mp4",
+            "quality": "480p",
+            "size": 283.11
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_720p.mp4",
+            "quality": "720p",
+            "size": 410.71
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e",
+        "title": "Class - 07 | Mahajanpad by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-08-28T04:30:00.000Z",
+        "duration": 4440,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a8f0ee4985bc2fec9a531a8/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 8,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayserver.hranker.com/pdfs/files/Mahajanpad By varun sir BOARD PDF.pdf",
+            "name": "Mahajanpad By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Mahajanpad By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_240p.mp4",
+            "quality": "240p",
+            "size": 262.3
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_360p.mp4",
+            "quality": "360p",
+            "size": 340.72
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_480p.mp4",
+            "quality": "480p",
+            "size": 475.19
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_720p.mp4",
+            "quality": "720p",
+            "size": 686.63
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b",
+        "title": "Class - 08 | Jainism by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-03T09:00:00.000Z",
+        "duration": 4136,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a97c9e22115efc29552922b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 9,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayserver.hranker.com/pdfs/files/Jainism By varun sir BOARD PDF.pdf",
+            "name": "Jainism By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Jainism By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_240p.mp4",
+            "quality": "240p",
+            "size": 240.69
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_360p.mp4",
+            "quality": "360p",
+            "size": 312.72
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_480p.mp4",
+            "quality": "480p",
+            "size": 437.48
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_720p.mp4",
+            "quality": "720p",
+            "size": 634.48
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9",
+        "title": "Class - 09 | Buddhism by varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-09-04T09:00:00.000Z",
+        "duration": 4632,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9a4a19067f5fdbb7c9940a/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 10,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayserver.hranker.com/pdfs/files/Buddhism by varun sir BOARD PDF.pdf",
+            "name": "Buddhism by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Buddhism by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_240p.mp4",
+            "quality": "240p",
+            "size": 270.51
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_360p.mp4",
+            "quality": "360p",
+            "size": 352.39
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_480p.mp4",
+            "quality": "480p",
+            "size": 492.93
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_720p.mp4",
+            "quality": "720p",
+            "size": 713.85
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807",
+        "title": "Class - 10 | Magadh Empire & Persian Invasion varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-09T09:00:00.000Z",
+        "duration": 4793,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9b01ac4d63c7a671f23577/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 11,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayserver.hranker.com/pdfs/files/Magadh Empire & Persian Invasion By varun sir BOARD PDF.pdf",
+            "name": "Magadh Empire and Persian Invasion By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Magadh Empire & Persian Invasion By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_240p.mp4",
+            "quality": "240p",
+            "size": 262.44
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_360p.mp4",
+            "quality": "360p",
+            "size": 351.19
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_480p.mp4",
+            "quality": "480p",
+            "size": 494.11
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_720p.mp4",
+            "quality": "720p",
+            "size": 722.67
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1",
+        "title": "Class - 11 | Alaxander's Invasion varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-10T09:00:00.000Z",
+        "duration": 4419,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa258b6679547c02eb0fd9b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 12,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayserver.hranker.com/pdfs/files/Alexander Invasion By varun sir BOARD PDF.pdf",
+            "name": "Alexander Invasion By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Alexander Invasion By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_240p.mp4",
+            "quality": "240p",
+            "size": 245.99
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_360p.mp4",
+            "quality": "360p",
+            "size": 328.18
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_480p.mp4",
+            "quality": "480p",
+            "size": 461.57
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_720p.mp4",
+            "quality": "720p",
+            "size": 673.33
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047",
+        "title": "Class - 12 | Ancient History Question Practice varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-11T09:00:00.000Z",
+        "duration": 2975,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa2a1f0679547c02ec5a724/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 13,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayserver.hranker.com/pdfs/files/Ancient Question Practice by varun sir BOARD PDF.pdf",
+            "name": "Ancient Question Practice by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Ancient Question Practice by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_240p.mp4",
+            "quality": "240p",
+            "size": 172.87
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_360p.mp4",
+            "quality": "360p",
+            "size": 224.59
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_480p.mp4",
+            "quality": "480p",
+            "size": 314.46
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_720p.mp4",
+            "quality": "720p",
+            "size": 456.05
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102",
+        "title": "Class - 13 | Maurya Empire varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-12T09:00:00.000Z",
+        "duration": 3741,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa3f1cb679547c02ee7ac30/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 14,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire  by varun sir BOARD PDF.pdf",
+            "name": "Maurya Empire  by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire  by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_240p.mp4",
+            "quality": "240p",
+            "size": 213.19
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_360p.mp4",
+            "quality": "360p",
+            "size": 279.72
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_480p.mp4",
+            "quality": "480p",
+            "size": 393.15
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_720p.mp4",
+            "quality": "720p",
+            "size": 572.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d",
+        "title": "Class - 14 | Maurya Empire II varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-14T09:00:00.000Z",
+        "duration": 3477,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa6f69a5f4af3f2e0cd5d72/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 15,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire II  By varun sir BOARD PDF.pdf",
+            "name": "Maurya Empire II  By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire II  By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_240p.mp4",
+            "quality": "240p",
+            "size": 203.08
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_360p.mp4",
+            "quality": "360p",
+            "size": 263.66
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_480p.mp4",
+            "quality": "480p",
+            "size": 368.71
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_720p.mp4",
+            "quality": "720p",
+            "size": 534.28
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074",
+        "title": "Class - 15 | Maurya Empire III varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-15T09:00:00.000Z",
+        "duration": 3157,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa849365f4af3f2e0fb8a46/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 16,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire III by varun sir BOARD PDF.pdf",
+            "name": "Maurya Empire III by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire III by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_240p.mp4",
+            "quality": "240p",
+            "size": 178.26
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_360p.mp4",
+            "quality": "360p",
+            "size": 234.11
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_480p.mp4",
+            "quality": "480p",
+            "size": 329.1
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_720p.mp4",
+            "quality": "720p",
+            "size": 479.93
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2",
+        "title": "Class - 16 | Shung, Kanva & Chedi Dynasty varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-16T09:00:00.000Z",
+        "duration": 2377,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa9e41e5f4af3f2e02edcd4/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 17,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayserver.hranker.com/pdfs/files/Post mauryan period by varun sir BOARD PDF.pdf",
+            "name": "Post mauryan period by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Post mauryan period by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_240p.mp4",
+            "quality": "240p",
+            "size": 139.62
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_360p.mp4",
+            "quality": "360p",
+            "size": 181.95
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_480p.mp4",
+            "quality": "480p",
+            "size": 253.92
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_720p.mp4",
+            "quality": "720p",
+            "size": 367.14
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77",
+        "title": "Class - 17 | Satvahan & Indo-Greeks varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-17T09:00:00.000Z",
+        "duration": 3233,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aab3f01b861d1748acf6946/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 18,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayserver.hranker.com/pdfs/files/Satvahan & Indo Greek By varun sir BOARD PDF.pdf",
+            "name": "Satvahan & Indo Greek By varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Satvahan & Indo Greek By varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_240p.mp4",
+            "quality": "240p",
+            "size": 186.79
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_360p.mp4",
+            "quality": "360p",
+            "size": 245.51
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_480p.mp4",
+            "quality": "480p",
+            "size": 343.55
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_720p.mp4",
+            "quality": "720p",
+            "size": 498.52
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d",
+        "title": "Class - 18 | Sakas, Parthian & Kushan Art & Culture varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-09-19T03:00:00.000Z",
+        "duration": 2886,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aac2f6bb861d1748a0635ac/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 19,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayserver.hranker.com/pdfs/files/Sakas, Parthian & Kushan Art & Culture by varun sir BOARD PDF.pdf",
+            "name": "Sakas, Parthian & Kushan Art & Culture by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Sakas, Parthian & Kushan Art & Culture by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_240p.mp4",
+            "quality": "240p",
+            "size": 169.89
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_360p.mp4",
+            "quality": "360p",
+            "size": 220.99
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_480p.mp4",
+            "quality": "480p",
+            "size": 308.5
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_720p.mp4",
+            "quality": "720p",
+            "size": 446.25
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a",
+        "title": "Class - 19 | Gupta Empire I varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-22T09:01:00.000Z",
+        "duration": 4072,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab22795b2d758e23468e88f/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 20,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire 01 By Varun sir BOARD PDF.pdf",
+            "name": "Gupta Empire 01 By Varun sir BOARD PDF__",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire 01 By Varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_240p.mp4",
+            "quality": "240p",
+            "size": 235.59
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_360p.mp4",
+            "quality": "360p",
+            "size": 309.3
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_480p.mp4",
+            "quality": "480p",
+            "size": 432.98
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_720p.mp4",
+            "quality": "720p",
+            "size": 627.63
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46",
+        "title": "Class - 20 | Gupta Empire I varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-23T09:00:00.000Z",
+        "duration": 4261,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab35d74b2d758e2349e1888/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 21,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire aart & Culture 02 By Varun sir BOARD PDF.pdf",
+            "name": "Gupta Empire aart & Culture 02 By Varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire aart & Culture 02 By Varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_240p.mp4",
+            "quality": "240p",
+            "size": 250.29
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_360p.mp4",
+            "quality": "360p",
+            "size": 326.13
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_480p.mp4",
+            "quality": "480p",
+            "size": 455.36
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_720p.mp4",
+            "quality": "720p",
+            "size": 658.54
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0",
+        "title": "Class - 21 | Post Gupta Period I varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun Sir",
+        "date": "2026-09-24T09:00:00.000Z",
+        "duration": 3787,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab3cd72b2d758e234b99ecf/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 22,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayserver.hranker.com/pdfs/files/Post Gupta Empire by varun sir BOARD PDF.pdf",
+            "name": "Post Gupta Empire by varun sir BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Post Gupta Empire by varun sir BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_240p.mp4",
+            "quality": "240p",
+            "size": 205.28
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_360p.mp4",
+            "quality": "360p",
+            "size": 275.95
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_480p.mp4",
+            "quality": "480p",
+            "size": 390.66
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_720p.mp4",
+            "quality": "720p",
+            "size": 575.18
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6",
+        "title": "Class - 22 | Post Gupta Period II varun sir",
+        "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+        "teacherName": "Varun sir",
+        "date": "2026-09-28T09:00:00.000Z",
+        "duration": 3477,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab5582004d63dccd4e79a76/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "GS",
+        "priority": 23,
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_240p.mp4",
+            "quality": "240p",
+            "size": 200.87
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_360p.mp4",
+            "quality": "360p",
+            "size": 263.49
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_480p.mp4",
+            "quality": "480p",
+            "size": 368.87
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_720p.mp4",
+            "quality": "720p",
+            "size": 534.34
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6a747d2d8c3766ca13017a97__695b6b972feca20f81c0c005",
+        "topicName": "Information",
+        "classes": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30",
+            "title": "Information video by || Varun sir",
+            "description": "sb11",
+            "teacherName": "Varun Sir",
+            "date": "2026-08-12T11:15:00.000Z",
+            "duration": 90.442,
+            "image": null,
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "GS",
+            "priority": 1,
+            "topicId": "6a747d2d8c3766ca13017a97__695b6b972feca20f81c0c005",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_240p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_240p.mp4",
+                "quality": "240p",
+                "size": 6.75
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_360p.mp4",
+                "quality": "360p",
+                "size": 7.82
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_480p.mp4",
+                "quality": "480p",
+                "size": 10.47
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a7c55ec8b1eb266bf0eae30:https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a7ad4f1b50d9d2997d77ea7/mp4/0812_720p.mp4",
+                "quality": "720p",
+                "size": 15.37
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+        "topicName": "HISTORY",
+        "classes": [
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32",
+            "title": "Class - 01 | Orientation & Stone Age by varun sir",
+            "description": "\" GS Special-  07, 08, 09, 10\r\n Selection Batch - 07, 08, 09, 10\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-08-18T09:03:00.000Z",
+            "duration": 3744,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a81703572d8d33f0e2ba80b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "GS",
+            "priority": 2,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayserver.hranker.com/pdfs/files/Orientation & Stone Age By varun sir BOARD PDF.pdf",
+                "name": "Orientation & Stone Age By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Orientation & Stone Age By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_240p.mp4",
+                "quality": "240p",
+                "size": 214.88
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_360p.mp4",
+                "quality": "360p",
+                "size": 282.36
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_480p.mp4",
+                "quality": "480p",
+                "size": 395.88
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a841fee556defcb64bb1d32:https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a81703572d8d33f0e2ba80b/output_720p.mp4",
+                "quality": "720p",
+                "size": 574.97
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c",
+            "title": "Class - 02 | Stone Age Period & Changes by varun sir",
+            "description": "\" GS Special-  07, 08, 09, 10, 11\r\n Selection Batch - 07, 08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-08-19T09:00:00.000Z",
+            "duration": 3245,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a843fdc5b22259e3f913663/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 3,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayserver.hranker.com/pdfs/files/Stone Age by varun sir BOARD PDF.pdf",
+                "name": "Stone Age by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Stone Age by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_240p.mp4",
+                "quality": "240p",
+                "size": 188.61
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_360p.mp4",
+                "quality": "360p",
+                "size": 246.45
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_480p.mp4",
+                "quality": "480p",
+                "size": 344.81
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8505dd84d429c123aa7f7c:https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a843fdc5b22259e3f913663/output_720p.mp4",
+                "quality": "720p",
+                "size": 499.68
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2",
+            "title": "Class - 03 | Indus Valley Civilisation by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-08-20T09:00:00.000Z",
+            "duration": 5368,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a85e4ad03bc25a71ce9edeb/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 4,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization by varun sir BOARD PDF.pdf",
+                "name": "Indus Valley Civilization by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_240p.mp4",
+                "quality": "240p",
+                "size": 314
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_360p.mp4",
+                "quality": "360p",
+                "size": 408.75
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_480p.mp4",
+                "quality": "480p",
+                "size": 571.16
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8654f8ec185fbffd0e5bf2:https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a85e4ad03bc25a71ce9edeb/output_720p.mp4",
+                "quality": "720p",
+                "size": 826.87
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8",
+            "title": "Class - 04 | Indus Valley Civilisation II by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-08-21T09:00:00.000Z",
+            "duration": 3478,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a87f042864a632b271b984f/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 5,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization II by varun sir BOARD PDF.pdf",
+                "name": "Indus Valley Civilization II by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Indus Valley Civilization II by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_240p.mp4",
+                "quality": "240p",
+                "size": 198.92
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_360p.mp4",
+                "quality": "360p",
+                "size": 262.19
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_480p.mp4",
+                "quality": "480p",
+                "size": 367.44
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a87f0ab864a632b271be0b8:https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a87f042864a632b271b984f/output_720p.mp4",
+                "quality": "720p",
+                "size": 533.79
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a",
+            "title": "Class - 05 | Vedic Period I by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-08-25T09:00:00.000Z",
+            "duration": 3974,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a8b445db81ad24d70db048c/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 6,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayserver.hranker.com/pdfs/files/Vedic Period by varun sir BOARD PDF.pdf",
+                "name": "Vedic Period by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Vedic Period by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_240p.mp4",
+                "quality": "240p",
+                "size": 220.5
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_360p.mp4",
+                "quality": "360p",
+                "size": 296.06
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_480p.mp4",
+                "quality": "480p",
+                "size": 416.66
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8cee3107a81a44168fc90a:https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8b445db81ad24d70db048c/output_720p.mp4",
+                "quality": "720p",
+                "size": 607.77
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8",
+            "title": "Class - 06 | Vedic Period II by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-08-26T09:00:00.000Z",
+            "duration": 2669,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a8e42d08be45be02adae6e3/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 7,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayserver.hranker.com/pdfs/files/Vedic Period II By varun sir BOARD PDF.pdf",
+                "name": "Vedic Period II By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Vedic Period II By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_240p.mp4",
+                "quality": "240p",
+                "size": 154.75
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_360p.mp4",
+                "quality": "360p",
+                "size": 202.28
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_480p.mp4",
+                "quality": "480p",
+                "size": 283.11
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a8e43018be45be02adb2ec8:https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8e42d08be45be02adae6e3/output_720p.mp4",
+                "quality": "720p",
+                "size": 410.71
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e",
+            "title": "Class - 07 | Mahajanpad by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-08-28T04:30:00.000Z",
+            "duration": 4440,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a8f0ee4985bc2fec9a531a8/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 8,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayserver.hranker.com/pdfs/files/Mahajanpad By varun sir BOARD PDF.pdf",
+                "name": "Mahajanpad By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Mahajanpad By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_240p.mp4",
+                "quality": "240p",
+                "size": 262.3
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_360p.mp4",
+                "quality": "360p",
+                "size": 340.72
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_480p.mp4",
+                "quality": "480p",
+                "size": 475.19
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a90e3441f92608f2606bc8e:https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0ee4985bc2fec9a531a8/output_720p.mp4",
+                "quality": "720p",
+                "size": 686.63
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b",
+            "title": "Class - 08 | Jainism by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-03T09:00:00.000Z",
+            "duration": 4136,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a97c9e22115efc29552922b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 9,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayserver.hranker.com/pdfs/files/Jainism By varun sir BOARD PDF.pdf",
+                "name": "Jainism By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Jainism By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_240p.mp4",
+                "quality": "240p",
+                "size": 240.69
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_360p.mp4",
+                "quality": "360p",
+                "size": 312.72
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_480p.mp4",
+                "quality": "480p",
+                "size": 437.48
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a990e28067f5fdbb79be84b:https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97c9e22115efc29552922b/output_720p.mp4",
+                "quality": "720p",
+                "size": 634.48
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9",
+            "title": "Class - 09 | Buddhism by varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-09-04T09:00:00.000Z",
+            "duration": 4632,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9a4a19067f5fdbb7c9940a/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 10,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayserver.hranker.com/pdfs/files/Buddhism by varun sir BOARD PDF.pdf",
+                "name": "Buddhism by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Buddhism by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_240p.mp4",
+                "quality": "240p",
+                "size": 270.51
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_360p.mp4",
+                "quality": "360p",
+                "size": 352.39
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_480p.mp4",
+                "quality": "480p",
+                "size": 492.93
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6a9a6288067f5fdbb7cd6ed9:https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a4a19067f5fdbb7c9940a/output_720p.mp4",
+                "quality": "720p",
+                "size": 713.85
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807",
+            "title": "Class - 10 | Magadh Empire & Persian Invasion varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-09T09:00:00.000Z",
+            "duration": 4793,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9b01ac4d63c7a671f23577/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 11,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayserver.hranker.com/pdfs/files/Magadh Empire & Persian Invasion By varun sir BOARD PDF.pdf",
+                "name": "Magadh Empire and Persian Invasion By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Magadh Empire & Persian Invasion By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_240p.mp4",
+                "quality": "240p",
+                "size": 262.44
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_360p.mp4",
+                "quality": "360p",
+                "size": 351.19
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_480p.mp4",
+                "quality": "480p",
+                "size": 494.11
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa1038b679547c02e914807:https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9b01ac4d63c7a671f23577/output_720p.mp4",
+                "quality": "720p",
+                "size": 722.67
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1",
+            "title": "Class - 11 | Alaxander's Invasion varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-10T09:00:00.000Z",
+            "duration": 4419,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa258b6679547c02eb0fd9b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 12,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayserver.hranker.com/pdfs/files/Alexander Invasion By varun sir BOARD PDF.pdf",
+                "name": "Alexander Invasion By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Alexander Invasion By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_240p.mp4",
+                "quality": "240p",
+                "size": 245.99
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_360p.mp4",
+                "quality": "360p",
+                "size": 328.18
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_480p.mp4",
+                "quality": "480p",
+                "size": 461.57
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa25b0a679547c02eb1e3e1:https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa258b6679547c02eb0fd9b/output_720p.mp4",
+                "quality": "720p",
+                "size": 673.33
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047",
+            "title": "Class - 12 | Ancient History Question Practice varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-11T09:00:00.000Z",
+            "duration": 2975,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa2a1f0679547c02ec5a724/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 13,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayserver.hranker.com/pdfs/files/Ancient Question Practice by varun sir BOARD PDF.pdf",
+                "name": "Ancient Question Practice by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Ancient Question Practice by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_240p.mp4",
+                "quality": "240p",
+                "size": 172.87
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_360p.mp4",
+                "quality": "360p",
+                "size": 224.59
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_480p.mp4",
+                "quality": "480p",
+                "size": 314.46
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa3a7a3679547c02ed76047:https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa2a1f0679547c02ec5a724/output_720p.mp4",
+                "quality": "720p",
+                "size": 456.05
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102",
+            "title": "Class - 13 | Maurya Empire varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-12T09:00:00.000Z",
+            "duration": 3741,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa3f1cb679547c02ee7ac30/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 14,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire  by varun sir BOARD PDF.pdf",
+                "name": "Maurya Empire  by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire  by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_240p.mp4",
+                "quality": "240p",
+                "size": 213.19
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_360p.mp4",
+                "quality": "360p",
+                "size": 279.72
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_480p.mp4",
+                "quality": "480p",
+                "size": 393.15
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa4ba39679547c02eebe102:https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3f1cb679547c02ee7ac30/output_720p.mp4",
+                "quality": "720p",
+                "size": 572.1
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d",
+            "title": "Class - 14 | Maurya Empire II varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-14T09:00:00.000Z",
+            "duration": 3477,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa6f69a5f4af3f2e0cd5d72/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 15,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire II  By varun sir BOARD PDF.pdf",
+                "name": "Maurya Empire II  By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire II  By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_240p.mp4",
+                "quality": "240p",
+                "size": 203.08
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_360p.mp4",
+                "quality": "360p",
+                "size": 263.66
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_480p.mp4",
+                "quality": "480p",
+                "size": 368.71
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa799835f4af3f2e0d8c24d:https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f69a5f4af3f2e0cd5d72/output_720p.mp4",
+                "quality": "720p",
+                "size": 534.28
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074",
+            "title": "Class - 15 | Maurya Empire III varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-15T09:00:00.000Z",
+            "duration": 3157,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa849365f4af3f2e0fb8a46/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 16,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire III by varun sir BOARD PDF.pdf",
+                "name": "Maurya Empire III by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Maurya Empire III by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_240p.mp4",
+                "quality": "240p",
+                "size": 178.26
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_360p.mp4",
+                "quality": "360p",
+                "size": 234.11
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_480p.mp4",
+                "quality": "480p",
+                "size": 329.1
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aa8f6da5f4af3f2e008d074:https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa849365f4af3f2e0fb8a46/output_720p.mp4",
+                "quality": "720p",
+                "size": 479.93
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2",
+            "title": "Class - 16 | Shung, Kanva & Chedi Dynasty varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-16T09:00:00.000Z",
+            "duration": 2377,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa9e41e5f4af3f2e02edcd4/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 17,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayserver.hranker.com/pdfs/files/Post mauryan period by varun sir BOARD PDF.pdf",
+                "name": "Post mauryan period by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Post mauryan period by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_240p.mp4",
+                "quality": "240p",
+                "size": 139.62
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_360p.mp4",
+                "quality": "360p",
+                "size": 181.95
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_480p.mp4",
+                "quality": "480p",
+                "size": 253.92
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aaa37fcb861d1748aa233e2:https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa9e41e5f4af3f2e02edcd4/output_720p.mp4",
+                "quality": "720p",
+                "size": 367.14
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77",
+            "title": "Class - 17 | Satvahan & Indo-Greeks varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-17T09:00:00.000Z",
+            "duration": 3233,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aab3f01b861d1748acf6946/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 18,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayserver.hranker.com/pdfs/files/Satvahan & Indo Greek By varun sir BOARD PDF.pdf",
+                "name": "Satvahan & Indo Greek By varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Satvahan & Indo Greek By varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_240p.mp4",
+                "quality": "240p",
+                "size": 186.79
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_360p.mp4",
+                "quality": "360p",
+                "size": 245.51
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_480p.mp4",
+                "quality": "480p",
+                "size": 343.55
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aab8c47b861d1748adc5c77:https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3f01b861d1748acf6946/output_720p.mp4",
+                "quality": "720p",
+                "size": 498.52
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d",
+            "title": "Class - 18 | Sakas, Parthian & Kushan Art & Culture varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-09-19T03:00:00.000Z",
+            "duration": 2886,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aac2f6bb861d1748a0635ac/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 19,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayserver.hranker.com/pdfs/files/Sakas, Parthian & Kushan Art & Culture by varun sir BOARD PDF.pdf",
+                "name": "Sakas, Parthian & Kushan Art & Culture by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Sakas, Parthian & Kushan Art & Culture by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_240p.mp4",
+                "quality": "240p",
+                "size": 169.89
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_360p.mp4",
+                "quality": "360p",
+                "size": 220.99
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_480p.mp4",
+                "quality": "480p",
+                "size": 308.5
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aac96a0b861d1748a0b752d:https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2f6bb861d1748a0635ac/output_720p.mp4",
+                "quality": "720p",
+                "size": 446.25
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a",
+            "title": "Class - 19 | Gupta Empire I varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-22T09:01:00.000Z",
+            "duration": 4072,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab22795b2d758e23468e88f/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 20,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire 01 By Varun sir BOARD PDF.pdf",
+                "name": "Gupta Empire 01 By Varun sir BOARD PDF__",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire 01 By Varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_240p.mp4",
+                "quality": "240p",
+                "size": 235.59
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_360p.mp4",
+                "quality": "360p",
+                "size": 309.3
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_480p.mp4",
+                "quality": "480p",
+                "size": 432.98
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab227d0b2d758e23469372a:https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab22795b2d758e23468e88f/output_720p.mp4",
+                "quality": "720p",
+                "size": 627.63
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46",
+            "title": "Class - 20 | Gupta Empire I varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-23T09:00:00.000Z",
+            "duration": 4261,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab35d74b2d758e2349e1888/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 21,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire aart & Culture 02 By Varun sir BOARD PDF.pdf",
+                "name": "Gupta Empire aart & Culture 02 By Varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Gupta Empire aart & Culture 02 By Varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_240p.mp4",
+                "quality": "240p",
+                "size": 250.29
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_360p.mp4",
+                "quality": "360p",
+                "size": 326.13
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_480p.mp4",
+                "quality": "480p",
+                "size": 455.36
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab36843b2d758e234a26f46:https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35d74b2d758e2349e1888/output_720p.mp4",
+                "quality": "720p",
+                "size": 658.54
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0",
+            "title": "Class - 21 | Post Gupta Period I varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun Sir",
+            "date": "2026-09-24T09:00:00.000Z",
+            "duration": 3787,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab3cd72b2d758e234b99ecf/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 22,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayserver.hranker.com/pdfs/files/Post Gupta Empire by varun sir BOARD PDF.pdf",
+                "name": "Post Gupta Empire by varun sir BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Post Gupta Empire by varun sir BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_240p.mp4",
+                "quality": "240p",
+                "size": 205.28
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_360p.mp4",
+                "quality": "360p",
+                "size": 275.95
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_480p.mp4",
+                "quality": "480p",
+                "size": 390.66
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6ab48651b2d758e234c11ba0:https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cd72b2d758e234b99ecf/output_720p.mp4",
+                "quality": "720p",
+                "size": 575.18
+              }
+            ]
+          },
+          {
+            "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6",
+            "title": "Class - 22 | Post Gupta Period II varun sir",
+            "description": "\" GS Special-   08, 09, 10, 11\r\n Selection Batch -  08, 09, 10, 11\"",
+            "teacherName": "Varun sir",
+            "date": "2026-09-28T09:00:00.000Z",
+            "duration": 3477,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab5582004d63dccd4e79a76/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "GS",
+            "priority": 23,
+            "topicId": "6a747d2d8c3766ca13017a97__68eb799d86770365f3626fa5",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_240p.mp4",
+                "quality": "240p",
+                "size": 200.87
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_360p.mp4",
+                "quality": "360p",
+                "size": 263.49
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_480p.mp4",
+                "quality": "480p",
+                "size": 368.87
+              },
+              {
+                "id": "6a747d2d8c3766ca13017a97__6aba05bf04d63dccd42fc2b6:https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5582004d63dccd4e79a76/output_720p.mp4",
+                "quality": "720p",
+                "size": 534.34
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

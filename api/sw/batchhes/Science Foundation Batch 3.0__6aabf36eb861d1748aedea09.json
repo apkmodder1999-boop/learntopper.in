@@ -1,0 +1,241 @@
+{
+  "success": true,
+  "data": {
+    "id": "6aabf36eb861d1748aedea09",
+    "title": "Science Foundation Batch 3.0",
+    "shortDescription": "RRB NTPC, Group D, ALP, JE, Technician Grade I & III, RPF Constable & SI, RRB Section Controller, RRB Paramedical (Non-Tech)",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1789655313751-Codex_Image_Sep_17,_2026,_07_57_23_PM.jpg",
+    "highlights": "[\"⏳ Batch Duration: 5–6 Months | Validity: 2 Years\",\"📚 Mode: Live Classes + Notes + Test Series\",\"🚀 Designed with a Result-Oriented Strategy\"]",
+    "validity": "2 years",
+    "facultyName": "Radhika Ma'am",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/ChatGPT Image Jul 9, 2026, 01_18_12 PM (1).png",
+    "mainCategory": "Railway Exams",
+    "categoryName": null,
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 100,
+    "recordedClassesCount": 0,
+    "name": "Science Foundation Batch 3.0",
+    "batchInfo": {
+      "id": "6aabf36eb861d1748aedea09",
+      "title": "Science Foundation Batch 3.0",
+      "shortDescription": "RRB NTPC, Group D, ALP, JE, Technician Grade I & III, RPF Constable & SI, RRB Section Controller, RRB Paramedical (Non-Tech)",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1789655313751-Codex_Image_Sep_17,_2026,_07_57_23_PM.jpg",
+      "highlights": "[\"⏳ Batch Duration: 5–6 Months | Validity: 2 Years\",\"📚 Mode: Live Classes + Notes + Test Series\",\"🚀 Designed with a Result-Oriented Strategy\"]",
+      "validity": "2 years",
+      "facultyName": "Radhika Ma'am",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/ChatGPT Image Jul 9, 2026, 01_18_12 PM (1).png",
+      "mainCategory": "Railway Exams",
+      "categoryName": null,
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 100,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a",
+        "title": "Introduction class by Radhika maam",
+        "description": "foundation batch 8. 0 science foundation 3.0",
+        "teacherName": "radhika maam",
+        "date": "2026-09-23T07:30:00.000Z",
+        "duration": 2308,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab37035b2d758e234a5da89/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "SCIENCE",
+        "priority": 1,
+        "topicId": "6aabf36eb861d1748aedea09__68df3538c181958facf1e512",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+            "quality": "240p",
+            "size": 122.07
+          },
+          {
+            "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+            "quality": "360p",
+            "size": 169.45
+          },
+          {
+            "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+            "quality": "480p",
+            "size": 237.81
+          },
+          {
+            "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+            "quality": "720p",
+            "size": 349.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560",
+        "title": "Class -01 || Matter 1 || by Radhika maam",
+        "description": "rail 8 sci 3",
+        "teacherName": "radhika maam",
+        "date": "2026-09-28T07:30:00.000Z",
+        "duration": 3354,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aba06fe04d63dccd43014e5/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 2,
+        "topicId": "6aabf36eb861d1748aedea09__68fa5f40aed5b4af7a841a2a",
+        "pdfs": [
+          {
+            "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+            "name": "MATTER class 1 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+            "quality": "240p",
+            "size": 179.47
+          },
+          {
+            "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+            "quality": "360p",
+            "size": 243.57
+          },
+          {
+            "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+            "quality": "480p",
+            "size": 342.06
+          },
+          {
+            "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+            "quality": "720p",
+            "size": 500.52
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6aabf36eb861d1748aedea09__68df3538c181958facf1e512",
+        "topicName": "Introduction",
+        "classes": [
+          {
+            "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a",
+            "title": "Introduction class by Radhika maam",
+            "description": "foundation batch 8. 0 science foundation 3.0",
+            "teacherName": "radhika maam",
+            "date": "2026-09-23T07:30:00.000Z",
+            "duration": 2308,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab37035b2d758e234a5da89/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "SCIENCE",
+            "priority": 1,
+            "topicId": "6aabf36eb861d1748aedea09__68df3538c181958facf1e512",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+                "quality": "240p",
+                "size": 122.07
+              },
+              {
+                "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+                "quality": "360p",
+                "size": 169.45
+              },
+              {
+                "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+                "quality": "480p",
+                "size": 237.81
+              },
+              {
+                "id": "6aabf36eb861d1748aedea09__6ab37a7db2d758e234ab6b6a:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+                "quality": "720p",
+                "size": 349.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6aabf36eb861d1748aedea09__68fa5f40aed5b4af7a841a2a",
+        "topicName": "Chemistry",
+        "classes": [
+          {
+            "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560",
+            "title": "Class -01 || Matter 1 || by Radhika maam",
+            "description": "rail 8 sci 3",
+            "teacherName": "radhika maam",
+            "date": "2026-09-28T07:30:00.000Z",
+            "duration": 3354,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aba06fe04d63dccd43014e5/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 2,
+            "topicId": "6aabf36eb861d1748aedea09__68fa5f40aed5b4af7a841a2a",
+            "pdfs": [
+              {
+                "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+                "name": "MATTER class 1 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+                "quality": "240p",
+                "size": 179.47
+              },
+              {
+                "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+                "quality": "360p",
+                "size": 243.57
+              },
+              {
+                "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+                "quality": "480p",
+                "size": 342.06
+              },
+              {
+                "id": "6aabf36eb861d1748aedea09__6aba07e904d63dccd4306560:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+                "quality": "720p",
+                "size": 500.52
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

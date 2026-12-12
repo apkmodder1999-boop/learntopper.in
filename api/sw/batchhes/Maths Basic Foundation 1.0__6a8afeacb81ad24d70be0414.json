@@ -1,0 +1,2053 @@
+{
+  "success": true,
+  "data": {
+    "id": "6a8afeacb81ad24d70be0414",
+    "title": "Maths Basic Foundation 1.0",
+    "shortDescription": "Helpful for SSC GD ,DELHI POLICE,UPSI ,UP CONSTABLE, ALL SSC & RAILWAY EXAMSAND OTHER UP EXAMS",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1787496522421-à¤®à¥à¤¥à¥à¤¸_1_(1).jpg",
+    "highlights": "[\"Helpful for SSC GD ,DELHI POLICE,UPSI ,UP CONSTABLE, ALL SSC & RAILWAY EXAMSAND OTHER UP EXAMS\"]",
+    "validity": "1 year",
+    "facultyName": "Himanshu sir (HCM)",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/1000435162.jpg",
+    "mainCategory": "SSC",
+    "categoryName": null,
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 250,
+    "recordedClassesCount": 0,
+    "name": "Maths Basic Foundation 1.0",
+    "batchInfo": {
+      "id": "6a8afeacb81ad24d70be0414",
+      "title": "Maths Basic Foundation 1.0",
+      "shortDescription": "Helpful for SSC GD ,DELHI POLICE,UPSI ,UP CONSTABLE, ALL SSC & RAILWAY EXAMSAND OTHER UP EXAMS",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1787496522421-à¤®à¥à¤¥à¥à¤¸_1_(1).jpg",
+      "highlights": "[\"Helpful for SSC GD ,DELHI POLICE,UPSI ,UP CONSTABLE, ALL SSC & RAILWAY EXAMSAND OTHER UP EXAMS\"]",
+      "validity": "1 year",
+      "facultyName": "Himanshu sir (HCM)",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/1000435162.jpg",
+      "mainCategory": "SSC",
+      "categoryName": null,
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 250,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264",
+        "title": "Class - 01 | Percentage प्रतिशत (Demo Class) || by Himanshu sir",
+        "description": "SSC GD 2027 | परमवीर बैच",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-01T14:30:00.000Z",
+        "duration": 3395,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a96a616988cb45002cc10b4/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "MATHEMATICS",
+        "priority": 1,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 1 (3).pdf",
+            "name": "Percentage class 1 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 1 (3).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_240p.mp4",
+            "quality": "240p",
+            "size": 190.66
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_360p.mp4",
+            "quality": "360p",
+            "size": 255.72
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_480p.mp4",
+            "quality": "480p",
+            "size": 357.1
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_720p.mp4",
+            "quality": "720p",
+            "size": 518.67
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3",
+        "title": "Class - 02 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-02T13:30:00.000Z",
+        "duration": 3974,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a97cd272115efc29553bc7b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 2,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 2 .pdf",
+            "name": "Percentage class 2 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 2 .pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_240p.mp4",
+            "quality": "240p",
+            "size": 222.57
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_360p.mp4",
+            "quality": "360p",
+            "size": 297.73
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_480p.mp4",
+            "quality": "480p",
+            "size": 416.15
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_720p.mp4",
+            "quality": "720p",
+            "size": 603
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486",
+        "title": "Class - 03 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-03T13:30:00.000Z",
+        "duration": 3607,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a991a81067f5fdbb79db152/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 3,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 3 App.pdf",
+            "name": "Percentage class 3 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 3 App.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_240p.mp4",
+            "quality": "240p",
+            "size": 179.1
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_360p.mp4",
+            "quality": "360p",
+            "size": 258.72
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_480p.mp4",
+            "quality": "480p",
+            "size": 366.43
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_720p.mp4",
+            "quality": "720p",
+            "size": 538.41
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c",
+        "title": "Class - 04 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-04T13:30:00.000Z",
+        "duration": 3337,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9a671f067f5fdbb7cf7ed3/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 4,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 4 App .pdf",
+            "name": "Percentage class 4 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 4 App .pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_240p.mp4",
+            "quality": "240p",
+            "size": 171.41
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_360p.mp4",
+            "quality": "360p",
+            "size": 240.64
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_480p.mp4",
+            "quality": "480p",
+            "size": 339.02
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_720p.mp4",
+            "quality": "720p",
+            "size": 497.37
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853",
+        "title": "Class - 05 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-07T13:30:00.000Z",
+        "duration": 3964,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9e596c4d63c7a67119132b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 5,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 5 App.pdf",
+            "name": "Percentage class 5 BY HIMANSHU SIR",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 5 App.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_240p.mp4",
+            "quality": "240p",
+            "size": 229.46
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_360p.mp4",
+            "quality": "360p",
+            "size": 303.31
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_480p.mp4",
+            "quality": "480p",
+            "size": 422.52
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_720p.mp4",
+            "quality": "720p",
+            "size": 610.51
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f",
+        "title": "Class - 06 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-08T13:30:00.000Z",
+        "duration": 3955,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9fc104679547c02e724016/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 6,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 6 App .pdf",
+            "name": "Percentage class 6 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 6 App .pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_240p.mp4",
+            "quality": "240p",
+            "size": 225.72
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_360p.mp4",
+            "quality": "360p",
+            "size": 301.85
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_480p.mp4",
+            "quality": "480p",
+            "size": 420.67
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_720p.mp4",
+            "quality": "720p",
+            "size": 609.6
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858",
+        "title": "Class - 07 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-09T13:30:00.000Z",
+        "duration": 3257,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa11c7a679547c02e953252/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 7,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 7 App .pdf",
+            "name": "Percentage class 7 App",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 7 App .pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_240p.mp4",
+            "quality": "240p",
+            "size": 182.41
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_360p.mp4",
+            "quality": "360p",
+            "size": 244.68
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_480p.mp4",
+            "quality": "480p",
+            "size": 341.75
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_720p.mp4",
+            "quality": "720p",
+            "size": 495.74
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06",
+        "title": "Class - 08 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-10T13:30:00.000Z",
+        "duration": 3565,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa28cfa679547c02eb7b805/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 8,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 8 App .pdf",
+            "name": "Percentage class 8 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 8 App .pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_240p.mp4",
+            "quality": "240p",
+            "size": 183.31
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_360p.mp4",
+            "quality": "360p",
+            "size": 260.32
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_480p.mp4",
+            "quality": "480p",
+            "size": 366.46
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_720p.mp4",
+            "quality": "720p",
+            "size": 536.69
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc",
+        "title": "Class - 09 | Percentage प्रतिशत || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-11T13:30:00.000Z",
+        "duration": 2246,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa3e380679547c02ee3271d/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 9,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 9 App .pdf",
+            "name": "Percentage class 9 by Himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 9 App .pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_240p.mp4",
+            "quality": "240p",
+            "size": 113.05
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_360p.mp4",
+            "quality": "360p",
+            "size": 158.76
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_480p.mp4",
+            "quality": "480p",
+            "size": 225.06
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_720p.mp4",
+            "quality": "720p",
+            "size": 332.03
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df",
+        "title": "Class - 01 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-14T13:30:00.000Z",
+        "duration": 3012,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa7c04d5f4af3f2e0e00d31/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 10,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 1 (2).pdf",
+            "name": "Profit and loss class 1 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 1 (2).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_240p.mp4",
+            "quality": "240p",
+            "size": 168.57
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_360p.mp4",
+            "quality": "360p",
+            "size": 225.83
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_480p.mp4",
+            "quality": "480p",
+            "size": 315.71
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_720p.mp4",
+            "quality": "720p",
+            "size": 458.34
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031",
+        "title": "Class - 02 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-15T13:30:00.000Z",
+        "duration": 3263,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa935d55f4af3f2e0164727/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 11,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 2 (2).pdf",
+            "name": "Profit and loss class 2 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 2 (2).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_240p.mp4",
+            "quality": "240p",
+            "size": 183.76
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_360p.mp4",
+            "quality": "360p",
+            "size": 245.69
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_480p.mp4",
+            "quality": "480p",
+            "size": 343.48
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_720p.mp4",
+            "quality": "720p",
+            "size": 497.4
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9",
+        "title": "Class - 03 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-16T13:30:00.000Z",
+        "duration": 3310,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aaa4f7eb861d1748ab11b04/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 12,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 3 (2) (1).pdf",
+            "name": "Profit and loss class 3 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 3 (2) (1).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_240p.mp4",
+            "quality": "240p",
+            "size": 189.77
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_360p.mp4",
+            "quality": "360p",
+            "size": 253.26
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_480p.mp4",
+            "quality": "480p",
+            "size": 353.23
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_720p.mp4",
+            "quality": "720p",
+            "size": 510.35
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224",
+        "title": "Class - 04 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-17T13:30:00.000Z",
+        "duration": 3322,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aab3fbcb861d1748ad003d8/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 13,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 4.pdf",
+            "name": "Profit and loss class 4 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 4.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_240p.mp4",
+            "quality": "240p",
+            "size": 183.7
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_360p.mp4",
+            "quality": "360p",
+            "size": 246.87
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_480p.mp4",
+            "quality": "480p",
+            "size": 345.31
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_720p.mp4",
+            "quality": "720p",
+            "size": 501.4
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433",
+        "title": "Class - 05 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-18T10:30:00.000Z",
+        "duration": 3026,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aac3019b861d1748a06d0a1/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 14,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 5.pdf",
+            "name": "Profit and loss class 5 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 5.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_240p.mp4",
+            "quality": "240p",
+            "size": 153.16
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_360p.mp4",
+            "quality": "360p",
+            "size": 218.92
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_480p.mp4",
+            "quality": "480p",
+            "size": 309.21
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_720p.mp4",
+            "quality": "720p",
+            "size": 454.53
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3",
+        "title": "Class - 06 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-21T13:30:00.000Z",
+        "duration": 2829,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab0e68bb2d758e23446fe3b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 15,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 6.pdf",
+            "name": "Profit and loss class 6 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 6.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_240p.mp4",
+            "quality": "240p",
+            "size": 158.03
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_360p.mp4",
+            "quality": "360p",
+            "size": 211.87
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_480p.mp4",
+            "quality": "480p",
+            "size": 295.65
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_720p.mp4",
+            "quality": "720p",
+            "size": 429.67
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047",
+        "title": "Class - 07 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-22T13:30:00.000Z",
+        "duration": 2769,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab13d41b2d758e2345e46e6/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 16,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 7.pdf",
+            "name": "Profit and loss class 7 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 7.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_240p.mp4",
+            "quality": "240p",
+            "size": 157.11
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_360p.mp4",
+            "quality": "360p",
+            "size": 209.06
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_480p.mp4",
+            "quality": "480p",
+            "size": 291.24
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_720p.mp4",
+            "quality": "720p",
+            "size": 421.98
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece",
+        "title": "Class - 08 | Profit and loss || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-23T13:30:00.000Z",
+        "duration": 2818,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab35b88b2d758e2349c8eda/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 17,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 8.pdf",
+            "name": "Profit and loss class 8 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 8.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_240p.mp4",
+            "quality": "240p",
+            "size": 137.61
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_360p.mp4",
+            "quality": "360p",
+            "size": 200.41
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_480p.mp4",
+            "quality": "480p",
+            "size": 284.79
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_720p.mp4",
+            "quality": "720p",
+            "size": 421.42
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348",
+        "title": "Class - 01 | Discount || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "Gagan Pratap",
+        "date": "2026-09-24T13:30:00.000Z",
+        "duration": 2973,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab4800eb2d758e234bf9020/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 18,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayserver.hranker.com/pdfs/files/Discount class 1 (2).pdf",
+            "name": "Discount class 1 by himanshu sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Discount class 1 (2).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_240p.mp4",
+            "quality": "240p",
+            "size": 162.84
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_360p.mp4",
+            "quality": "360p",
+            "size": 217.58
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_480p.mp4",
+            "quality": "480p",
+            "size": 305.7
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_720p.mp4",
+            "quality": "720p",
+            "size": 444.37
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3",
+        "title": "Class - 02 | Discount || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-25T13:30:00.000Z",
+        "duration": 2748,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab55a6c04d63dccd4eaafe2/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Mathematics",
+        "priority": 19,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayserver.hranker.com/pdfs/files/Discount class 2 (2).pdf",
+            "name": "Discount class 2 BY HIMANSHU SIR",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Discount class 2 (2).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_240p.mp4",
+            "quality": "240p",
+            "size": 146.86
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_360p.mp4",
+            "quality": "360p",
+            "size": 199.95
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_480p.mp4",
+            "quality": "480p",
+            "size": 280.75
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_720p.mp4",
+            "quality": "720p",
+            "size": 410.75
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f",
+        "title": "Class - 03 | Discount || by Himanshu sir",
+        "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+        "teacherName": "himanshu sir",
+        "date": "2026-09-28T13:30:00.000Z",
+        "duration": 3036,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab72a7d8a187053c1b59798/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "MATHEMATICS",
+        "priority": 20,
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_240p.mp4",
+            "quality": "240p",
+            "size": 143.74
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_360p.mp4",
+            "quality": "360p",
+            "size": 209.49
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_480p.mp4",
+            "quality": "480p",
+            "size": 296.85
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_720p.mp4",
+            "quality": "720p",
+            "size": 439.59
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+        "topicName": "ArithmetiC",
+        "classes": [
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264",
+            "title": "Class - 01 | Percentage प्रतिशत (Demo Class) || by Himanshu sir",
+            "description": "SSC GD 2027 | परमवीर बैच",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-01T14:30:00.000Z",
+            "duration": 3395,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a96a616988cb45002cc10b4/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "MATHEMATICS",
+            "priority": 1,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 1 (3).pdf",
+                "name": "Percentage class 1 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 1 (3).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_240p.mp4",
+                "quality": "240p",
+                "size": 190.66
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_360p.mp4",
+                "quality": "360p",
+                "size": 255.72
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_480p.mp4",
+                "quality": "480p",
+                "size": 357.1
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a96a639988cb45002cca264:https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a96a616988cb45002cc10b4/output_720p.mp4",
+                "quality": "720p",
+                "size": 518.67
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3",
+            "title": "Class - 02 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-02T13:30:00.000Z",
+            "duration": 3974,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a97cd272115efc29553bc7b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 2,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 2 .pdf",
+                "name": "Percentage class 2 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 2 .pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_240p.mp4",
+                "quality": "240p",
+                "size": 222.57
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_360p.mp4",
+                "quality": "360p",
+                "size": 297.73
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_480p.mp4",
+                "quality": "480p",
+                "size": 416.15
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a97cd512115efc295544eb3:https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a97cd272115efc29553bc7b/output_720p.mp4",
+                "quality": "720p",
+                "size": 603
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486",
+            "title": "Class - 03 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-03T13:30:00.000Z",
+            "duration": 3607,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a991a81067f5fdbb79db152/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 3,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 3 App.pdf",
+                "name": "Percentage class 3 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 3 App.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_240p.mp4",
+                "quality": "240p",
+                "size": 179.1
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_360p.mp4",
+                "quality": "360p",
+                "size": 258.72
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_480p.mp4",
+                "quality": "480p",
+                "size": 366.43
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a991aec067f5fdbb79e4486:https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a991a81067f5fdbb79db152/output_720p.mp4",
+                "quality": "720p",
+                "size": 538.41
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c",
+            "title": "Class - 04 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-04T13:30:00.000Z",
+            "duration": 3337,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9a671f067f5fdbb7cf7ed3/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 4,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 4 App .pdf",
+                "name": "Percentage class 4 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 4 App .pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_240p.mp4",
+                "quality": "240p",
+                "size": 171.41
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_360p.mp4",
+                "quality": "360p",
+                "size": 240.64
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_480p.mp4",
+                "quality": "480p",
+                "size": 339.02
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9a674e067f5fdbb7d05c1c:https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a671f067f5fdbb7cf7ed3/output_720p.mp4",
+                "quality": "720p",
+                "size": 497.37
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853",
+            "title": "Class - 05 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-07T13:30:00.000Z",
+            "duration": 3964,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9e596c4d63c7a67119132b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 5,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 5 App.pdf",
+                "name": "Percentage class 5 BY HIMANSHU SIR",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 5 App.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_240p.mp4",
+                "quality": "240p",
+                "size": 229.46
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_360p.mp4",
+                "quality": "360p",
+                "size": 303.31
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_480p.mp4",
+                "quality": "480p",
+                "size": 422.52
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9e5a034d63c7a67119a853:https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e596c4d63c7a67119132b/output_720p.mp4",
+                "quality": "720p",
+                "size": 610.51
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f",
+            "title": "Class - 06 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-08T13:30:00.000Z",
+            "duration": 3955,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9fc104679547c02e724016/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 6,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 6 App .pdf",
+                "name": "Percentage class 6 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 6 App .pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_240p.mp4",
+                "quality": "240p",
+                "size": 225.72
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_360p.mp4",
+                "quality": "360p",
+                "size": 301.85
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_480p.mp4",
+                "quality": "480p",
+                "size": 420.67
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6a9fc137679547c02e72d56f:https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9fc104679547c02e724016/output_720p.mp4",
+                "quality": "720p",
+                "size": 609.6
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858",
+            "title": "Class - 07 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-09T13:30:00.000Z",
+            "duration": 3257,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa11c7a679547c02e953252/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 7,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 7 App .pdf",
+                "name": "Percentage class 7 App",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 7 App .pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_240p.mp4",
+                "quality": "240p",
+                "size": 182.41
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_360p.mp4",
+                "quality": "360p",
+                "size": 244.68
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_480p.mp4",
+                "quality": "480p",
+                "size": 341.75
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa11ccc679547c02e95c858:https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa11c7a679547c02e953252/output_720p.mp4",
+                "quality": "720p",
+                "size": 495.74
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06",
+            "title": "Class - 08 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-10T13:30:00.000Z",
+            "duration": 3565,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa28cfa679547c02eb7b805/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 8,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 8 App .pdf",
+                "name": "Percentage class 8 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 8 App .pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_240p.mp4",
+                "quality": "240p",
+                "size": 183.31
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_360p.mp4",
+                "quality": "360p",
+                "size": 260.32
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_480p.mp4",
+                "quality": "480p",
+                "size": 366.46
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa28d48679547c02eb89a06:https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa28cfa679547c02eb7b805/output_720p.mp4",
+                "quality": "720p",
+                "size": 536.69
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc",
+            "title": "Class - 09 | Percentage प्रतिशत || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-11T13:30:00.000Z",
+            "duration": 2246,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa3e380679547c02ee3271d/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 9,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayserver.hranker.com/pdfs/files/Percentage class 9 App .pdf",
+                "name": "Percentage class 9 by Himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Percentage class 9 App .pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_240p.mp4",
+                "quality": "240p",
+                "size": 113.05
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_360p.mp4",
+                "quality": "360p",
+                "size": 158.76
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_480p.mp4",
+                "quality": "480p",
+                "size": 225.06
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa3e41f679547c02ee3bedc:https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa3e380679547c02ee3271d/output_720p.mp4",
+                "quality": "720p",
+                "size": 332.03
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df",
+            "title": "Class - 01 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-14T13:30:00.000Z",
+            "duration": 3012,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa7c04d5f4af3f2e0e00d31/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 10,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 1 (2).pdf",
+                "name": "Profit and loss class 1 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 1 (2).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_240p.mp4",
+                "quality": "240p",
+                "size": 168.57
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_360p.mp4",
+                "quality": "360p",
+                "size": 225.83
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_480p.mp4",
+                "quality": "480p",
+                "size": 315.71
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa7c10b5f4af3f2e0e0a5df:https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa7c04d5f4af3f2e0e00d31/output_720p.mp4",
+                "quality": "720p",
+                "size": 458.34
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031",
+            "title": "Class - 02 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-15T13:30:00.000Z",
+            "duration": 3263,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa935d55f4af3f2e0164727/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 11,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 2 (2).pdf",
+                "name": "Profit and loss class 2 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 2 (2).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_240p.mp4",
+                "quality": "240p",
+                "size": 183.76
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_360p.mp4",
+                "quality": "360p",
+                "size": 245.69
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_480p.mp4",
+                "quality": "480p",
+                "size": 343.48
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aa936165f4af3f2e016e031:https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa935d55f4af3f2e0164727/output_720p.mp4",
+                "quality": "720p",
+                "size": 497.4
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9",
+            "title": "Class - 03 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-16T13:30:00.000Z",
+            "duration": 3310,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aaa4f7eb861d1748ab11b04/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 12,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 3 (2) (1).pdf",
+                "name": "Profit and loss class 3 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 3 (2) (1).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_240p.mp4",
+                "quality": "240p",
+                "size": 189.77
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_360p.mp4",
+                "quality": "360p",
+                "size": 253.26
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_480p.mp4",
+                "quality": "480p",
+                "size": 353.23
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaa50dab861d1748ab24ff9:https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aaa4f7eb861d1748ab11b04/output_720p.mp4",
+                "quality": "720p",
+                "size": 510.35
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224",
+            "title": "Class - 04 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-17T13:30:00.000Z",
+            "duration": 3322,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aab3fbcb861d1748ad003d8/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 13,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 4.pdf",
+                "name": "Profit and loss class 4 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 4.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_240p.mp4",
+                "quality": "240p",
+                "size": 183.7
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_360p.mp4",
+                "quality": "360p",
+                "size": 246.87
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_480p.mp4",
+                "quality": "480p",
+                "size": 345.31
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aaba266b861d1748ae01224:https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aab3fbcb861d1748ad003d8/output_720p.mp4",
+                "quality": "720p",
+                "size": 501.4
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433",
+            "title": "Class - 05 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-18T10:30:00.000Z",
+            "duration": 3026,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aac3019b861d1748a06d0a1/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 14,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 5.pdf",
+                "name": "Profit and loss class 5 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 5.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_240p.mp4",
+                "quality": "240p",
+                "size": 153.16
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_360p.mp4",
+                "quality": "360p",
+                "size": 218.92
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_480p.mp4",
+                "quality": "480p",
+                "size": 309.21
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aac97d1b861d1748a0bc433:https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac3019b861d1748a06d0a1/output_720p.mp4",
+                "quality": "720p",
+                "size": 454.53
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3",
+            "title": "Class - 06 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-21T13:30:00.000Z",
+            "duration": 2829,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab0e68bb2d758e23446fe3b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 15,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 6.pdf",
+                "name": "Profit and loss class 6 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 6.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_240p.mp4",
+                "quality": "240p",
+                "size": 158.03
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_360p.mp4",
+                "quality": "360p",
+                "size": 211.87
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_480p.mp4",
+                "quality": "480p",
+                "size": 295.65
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab0e6f9b2d758e23447e8f3:https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab0e68bb2d758e23446fe3b/output_720p.mp4",
+                "quality": "720p",
+                "size": 429.67
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047",
+            "title": "Class - 07 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-22T13:30:00.000Z",
+            "duration": 2769,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab13d41b2d758e2345e46e6/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 16,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 7.pdf",
+                "name": "Profit and loss class 7 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 7.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_240p.mp4",
+                "quality": "240p",
+                "size": 157.11
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_360p.mp4",
+                "quality": "360p",
+                "size": 209.06
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_480p.mp4",
+                "quality": "480p",
+                "size": 291.24
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab22982b2d758e2346ac047:https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab13d41b2d758e2345e46e6/output_720p.mp4",
+                "quality": "720p",
+                "size": 421.98
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece",
+            "title": "Class - 08 | Profit and loss || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-23T13:30:00.000Z",
+            "duration": 2818,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab35b88b2d758e2349c8eda/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 17,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 8.pdf",
+                "name": "Profit and loss class 8 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Profit and loss class 8.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_240p.mp4",
+                "quality": "240p",
+                "size": 137.61
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_360p.mp4",
+                "quality": "360p",
+                "size": 200.41
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_480p.mp4",
+                "quality": "480p",
+                "size": 284.79
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab36acdb2d758e234a35ece:https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35b88b2d758e2349c8eda/output_720p.mp4",
+                "quality": "720p",
+                "size": 421.42
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348",
+            "title": "Class - 01 | Discount || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "Gagan Pratap",
+            "date": "2026-09-24T13:30:00.000Z",
+            "duration": 2973,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab4800eb2d758e234bf9020/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 18,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayserver.hranker.com/pdfs/files/Discount class 1 (2).pdf",
+                "name": "Discount class 1 by himanshu sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Discount class 1 (2).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_240p.mp4",
+                "quality": "240p",
+                "size": 162.84
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_360p.mp4",
+                "quality": "360p",
+                "size": 217.58
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_480p.mp4",
+                "quality": "480p",
+                "size": 305.7
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab4cd8bd78cd4f374c59348:https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4800eb2d758e234bf9020/output_720p.mp4",
+                "quality": "720p",
+                "size": 444.37
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3",
+            "title": "Class - 02 | Discount || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-25T13:30:00.000Z",
+            "duration": 2748,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab55a6c04d63dccd4eaafe2/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Mathematics",
+            "priority": 19,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayserver.hranker.com/pdfs/files/Discount class 2 (2).pdf",
+                "name": "Discount class 2 BY HIMANSHU SIR",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Discount class 2 (2).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_240p.mp4",
+                "quality": "240p",
+                "size": 146.86
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_360p.mp4",
+                "quality": "360p",
+                "size": 199.95
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_480p.mp4",
+                "quality": "480p",
+                "size": 280.75
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6ab6581604d63dccd40729f3:https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab55a6c04d63dccd4eaafe2/output_720p.mp4",
+                "quality": "720p",
+                "size": 410.75
+              }
+            ]
+          },
+          {
+            "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f",
+            "title": "Class - 03 | Discount || by Himanshu sir",
+            "description": "\"SSC GD 2027 | परमवीर बैच\r\nMaths Basic Foundation 1.0\r\nUPSSSC PET 2026\"",
+            "teacherName": "himanshu sir",
+            "date": "2026-09-28T13:30:00.000Z",
+            "duration": 3036,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab72a7d8a187053c1b59798/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "MATHEMATICS",
+            "priority": 20,
+            "topicId": "6a8afeacb81ad24d70be0414__6a9669ed988cb45002b87873",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_240p.mp4",
+                "quality": "240p",
+                "size": 143.74
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_360p.mp4",
+                "quality": "360p",
+                "size": 209.49
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_480p.mp4",
+                "quality": "480p",
+                "size": 296.85
+              },
+              {
+                "id": "6a8afeacb81ad24d70be0414__6aba4b5104d63dccd43cda6f:https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab72a7d8a187053c1b59798/output_720p.mp4",
+                "quality": "720p",
+                "size": 439.59
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

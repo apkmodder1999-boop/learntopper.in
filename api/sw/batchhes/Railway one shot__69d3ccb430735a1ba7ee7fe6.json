@@ -1,0 +1,134 @@
+{
+  "success": true,
+  "data": {
+    "id": "69d3ccb430735a1ba7ee7fe6",
+    "title": "Railway one shot",
+    "shortDescription": "One shot lecture \nFree batch",
+    "banner": null,
+    "highlights": "[]",
+    "validity": "1 year",
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "State PCS",
+    "categoryName": "SSC GD",
+    "isLive": false,
+    "isRecorded": false,
+    "liveClassesCount": 0,
+    "recordedClassesCount": 0,
+    "name": "Railway one shot",
+    "batchInfo": {
+      "id": "69d3ccb430735a1ba7ee7fe6",
+      "title": "Railway one shot",
+      "shortDescription": "One shot lecture \nFree batch",
+      "banner": null,
+      "highlights": "[]",
+      "validity": "1 year",
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "State PCS",
+      "categoryName": "SSC GD",
+      "isLive": false,
+      "isRecorded": false,
+      "liveClassesCount": 0,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2",
+        "title": "Class - 01 || Ancient History || by Jeet rana sir",
+        "description": "railway 4,5,6,7\r\npet",
+        "teacherName": "Jeet Rana Sir",
+        "date": "2026-09-07T06:45:00.000Z",
+        "duration": 2521,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9e5c174d63c7a67119f628/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "General awareness",
+        "priority": 1,
+        "topicId": "69d3ccb430735a1ba7ee7fe6__6964cf5d2feca20f8108ed3d",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_240p.mp4",
+            "quality": "240p",
+            "size": 132.93
+          },
+          {
+            "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_360p.mp4",
+            "quality": "360p",
+            "size": 181.6
+          },
+          {
+            "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_480p.mp4",
+            "quality": "480p",
+            "size": 254.82
+          },
+          {
+            "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_720p.mp4",
+            "quality": "720p",
+            "size": 371.08
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "69d3ccb430735a1ba7ee7fe6__6964cf5d2feca20f8108ed3d",
+        "topicName": "Ancient History",
+        "classes": [
+          {
+            "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2",
+            "title": "Class - 01 || Ancient History || by Jeet rana sir",
+            "description": "railway 4,5,6,7\r\npet",
+            "teacherName": "Jeet Rana Sir",
+            "date": "2026-09-07T06:45:00.000Z",
+            "duration": 2521,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9e5c174d63c7a67119f628/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "General awareness",
+            "priority": 1,
+            "topicId": "69d3ccb430735a1ba7ee7fe6__6964cf5d2feca20f8108ed3d",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_240p.mp4",
+                "quality": "240p",
+                "size": 132.93
+              },
+              {
+                "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_360p.mp4",
+                "quality": "360p",
+                "size": 181.6
+              },
+              {
+                "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_480p.mp4",
+                "quality": "480p",
+                "size": 254.82
+              },
+              {
+                "id": "69d3ccb430735a1ba7ee7fe6__6a9e5c7d4d63c7a6711a40a2:https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e5c174d63c7a67119f628/output_720p.mp4",
+                "quality": "720p",
+                "size": 371.08
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,2326 @@
+{
+  "success": true,
+  "data": {
+    "id": "6a8313e14691f0ed5fe23501",
+    "title": "Science Foundation Batch 2.0",
+    "shortDescription": "RRB NTPC, Group D, ALP, JE, Technician Grade I & III, RPF Constable & SI, RRB Section Controller, RRB Paramedical (Non-Tech)",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1786975991176-1783519274879-scince_special_app_banner_updated.png",
+    "highlights": "[\"⏳ Batch Duration: 5–6 Months | Validity: 2 Years\",\"📚 Mode: Live Classes + Notes + Test Series\",\"🚀 Designed with a Result-Oriented Strategy\"]",
+    "validity": "2 years",
+    "facultyName": "Radhika Ma'am",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/ChatGPT Image Jul 9, 2026, 01_18_12 PM (1).png",
+    "mainCategory": "Railway Exams",
+    "categoryName": "Railway",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 100,
+    "recordedClassesCount": 0,
+    "name": "Science Foundation Batch 2.0",
+    "batchInfo": {
+      "id": "6a8313e14691f0ed5fe23501",
+      "title": "Science Foundation Batch 2.0",
+      "shortDescription": "RRB NTPC, Group D, ALP, JE, Technician Grade I & III, RPF Constable & SI, RRB Section Controller, RRB Paramedical (Non-Tech)",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1786975991176-1783519274879-scince_special_app_banner_updated.png",
+      "highlights": "[\"⏳ Batch Duration: 5–6 Months | Validity: 2 Years\",\"📚 Mode: Live Classes + Notes + Test Series\",\"🚀 Designed with a Result-Oriented Strategy\"]",
+      "validity": "2 years",
+      "facultyName": "Radhika Ma'am",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/ChatGPT Image Jul 9, 2026, 01_18_12 PM (1).png",
+      "mainCategory": "Railway Exams",
+      "categoryName": "Railway",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 100,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a8bf127fe35be14af3d0cf2",
+        "title": "Brain Introduction 01 (Demo Class) || by Radhika ma`am",
+        "description": "rf 6",
+        "teacherName": "radhika maam",
+        "date": "2026-08-24T07:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=CZrCAGiJaKg",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "SCIENCE",
+        "priority": 1,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8bf127fe35be14af3d0cf2:https://selectionwayserver.hranker.com/pdfs/files/NERVOUS SYSTEM APP DEMO.pdf",
+            "name": "brain class 01 by radhika mam (demo)",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/NERVOUS SYSTEM APP DEMO.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0",
+        "title": "Class - 01 | Endocrine system | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06\r\nScience Foundation - 01\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-08-26T04:30:00.000Z",
+        "duration": 3067,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a8d665f6a1aff889c4c1b6f/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 3,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE 1 APP NEW.pdf",
+            "name": "ENDOCRINE 1  by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE 1 APP NEW.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_240p.mp4",
+            "quality": "240p",
+            "size": 158.14
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_360p.mp4",
+            "quality": "360p",
+            "size": 220.7
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_480p.mp4",
+            "quality": "480p",
+            "size": 310.02
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_720p.mp4",
+            "quality": "720p",
+            "size": 456.98
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb",
+        "title": "Class - 02 | Endocrine system | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-08-27T04:30:00.000Z",
+        "duration": 3497,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a8f0cf5985bc2fec9a2efa7/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 4,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE SYSTEM 2 APP NEW.pdf",
+            "name": "ENDOCRINE SYSTEM 2  by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE SYSTEM 2 APP NEW.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_240p.mp4",
+            "quality": "240p",
+            "size": 188.09
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_360p.mp4",
+            "quality": "360p",
+            "size": 253.59
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_480p.mp4",
+            "quality": "480p",
+            "size": 356.4
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_720p.mp4",
+            "quality": "720p",
+            "size": 521.61
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a",
+        "title": "Class - 01 | Sense organ | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-08-31T04:30:00.000Z",
+        "duration": 3396,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a90dd9e1f92608f26039d1a/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 5,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayserver.hranker.com/pdfs/files/sense organ 1 app.pdf",
+            "name": "sense organ 1 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/sense organ 1 app.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_240p.mp4",
+            "quality": "240p",
+            "size": 183.92
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_360p.mp4",
+            "quality": "360p",
+            "size": 247.23
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_480p.mp4",
+            "quality": "480p",
+            "size": 346.97
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_720p.mp4",
+            "quality": "720p",
+            "size": 507.25
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2",
+        "title": "Class - 02 | Sense organ | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-01T04:30:00.000Z",
+        "duration": 2795,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9569c0d156b4d9fd7ab529/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 6,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayserver.hranker.com/pdfs/files/sense organ 2 app.pdf",
+            "name": "sense organ 2 BY RADHIKA MAM",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/sense organ 2 app.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_240p.mp4",
+            "quality": "240p",
+            "size": 147.82
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_360p.mp4",
+            "quality": "360p",
+            "size": 201.96
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_480p.mp4",
+            "quality": "480p",
+            "size": 283.5
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_720p.mp4",
+            "quality": "720p",
+            "size": 415.69
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6",
+        "title": "Class - 01 | Disease part 1 | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-02T04:30:00.000Z",
+        "duration": 3266,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9714112115efc295407b1b/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 7,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayserver.hranker.com/pdfs/files/Disease 1 new.pdf",
+            "name": "Class - 01 | Disease part 1 | By Radhika Maam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Disease 1 new.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_240p.mp4",
+            "quality": "240p",
+            "size": 179.16
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_360p.mp4",
+            "quality": "360p",
+            "size": 239.88
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_480p.mp4",
+            "quality": "480p",
+            "size": 336.33
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_720p.mp4",
+            "quality": "720p",
+            "size": 491.11
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36",
+        "title": "Class - 02 | Disease part 2 | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-03T04:30:00.000Z",
+        "duration": 3303,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a98007df83107eab678caa7/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 8,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayserver.hranker.com/pdfs/files/DISEASE PART 2 APP.pdf",
+            "name": "Class - 02 | Disease Part 2 | By Radhika Maam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/DISEASE PART 2 APP.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_240p.mp4",
+            "quality": "240p",
+            "size": 187.35
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_360p.mp4",
+            "quality": "360p",
+            "size": 247.87
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_480p.mp4",
+            "quality": "480p",
+            "size": 346.14
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_720p.mp4",
+            "quality": "720p",
+            "size": 502.57
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828",
+        "title": "Class - 03 | Disease part 3 | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-04T04:30:00.000Z",
+        "duration": 3026,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9a16fd067f5fdbb7c1f4b6/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 9,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayserver.hranker.com/pdfs/files/DISEASE 3 APP.pdf",
+            "name": "Disease part 3 | By Radhika Maam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/DISEASE 3 APP.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_240p.mp4",
+            "quality": "240p",
+            "size": 153.75
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_360p.mp4",
+            "quality": "360p",
+            "size": 211.99
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_480p.mp4",
+            "quality": "480p",
+            "size": 298.77
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_720p.mp4",
+            "quality": "720p",
+            "size": 440.96
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b",
+        "title": "Class - 01 | Environment | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-07T04:30:00.000Z",
+        "duration": 2993,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9e1b354d63c7a67113ef49/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 10,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 1APP.pdf",
+            "name": "ENVIRONMENT PART 01 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 1APP.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_240p.mp4",
+            "quality": "240p",
+            "size": 163.93
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_360p.mp4",
+            "quality": "360p",
+            "size": 220.42
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_480p.mp4",
+            "quality": "480p",
+            "size": 309.1
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_720p.mp4",
+            "quality": "720p",
+            "size": 451.22
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341",
+        "title": "Class - 02 | Environment | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-09T04:30:00.000Z",
+        "duration": 2746,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6a9ea0b34d63c7a6712b5b9c/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 11,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 2.pdf",
+            "name": "ENVIRONMENT PART 2 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 2.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_240p.mp4",
+            "quality": "240p",
+            "size": 138.82
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_360p.mp4",
+            "quality": "360p",
+            "size": 193.6
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_480p.mp4",
+            "quality": "480p",
+            "size": 272.44
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_720p.mp4",
+            "quality": "720p",
+            "size": 402.23
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28",
+        "title": "Class - 01 | Genetics | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-10T04:30:00.000Z",
+        "duration": 3330,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa1ff10679547c02ea3bff9/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 12,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayserver.hranker.com/pdfs/files/GENETICS PART 1.pdf",
+            "name": "GENETICS PART 1 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/GENETICS PART 1.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_240p.mp4",
+            "quality": "240p",
+            "size": 177.65
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_360p.mp4",
+            "quality": "360p",
+            "size": 242.42
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_480p.mp4",
+            "quality": "480p",
+            "size": 339.97
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_720p.mp4",
+            "quality": "720p",
+            "size": 498.05
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213",
+        "title": "Class - 02 | Genetics | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-11T04:30:00.000Z",
+        "duration": 3272,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa29ed0679547c02ec2b1d8/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 13,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayserver.hranker.com/pdfs/files/GENETICS 2 APP NEW.pdf",
+            "name": "GENETICS class 2 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/GENETICS 2 APP NEW.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_240p.mp4",
+            "quality": "240p",
+            "size": 184.65
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_360p.mp4",
+            "quality": "360p",
+            "size": 243.34
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_480p.mp4",
+            "quality": "480p",
+            "size": 340.23
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_720p.mp4",
+            "quality": "720p",
+            "size": 494.81
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96",
+        "title": "Class - 03 | Genetics | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-14T04:31:00.000Z",
+        "duration": 3002,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa6f1ff5f4af3f2e0cb4708/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 14,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayserver.hranker.com/pdfs/files/GENETICS 3 APP.pdf",
+            "name": "GENETICS 3 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/GENETICS 3 APP.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_240p.mp4",
+            "quality": "240p",
+            "size": 157.05
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_360p.mp4",
+            "quality": "360p",
+            "size": 213.53
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_480p.mp4",
+            "quality": "480p",
+            "size": 301.02
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_720p.mp4",
+            "quality": "720p",
+            "size": 442.6
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314",
+        "title": "Class - 01 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-17T04:30:00.000Z",
+        "duration": 3102,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa840b55f4af3f2e0f6284e/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 15,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayserver.hranker.com/pdfs/files/DIVERSITY AND CLASSIFICATION 1.pdf",
+            "name": "DIVERSITY AND CLASSIFICATION 1 BY RADHIKA MAM",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/DIVERSITY AND CLASSIFICATION 1.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_240p.mp4",
+            "quality": "240p",
+            "size": 155.64
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_360p.mp4",
+            "quality": "360p",
+            "size": 218.47
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_480p.mp4",
+            "quality": "480p",
+            "size": 308.89
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_720p.mp4",
+            "quality": "720p",
+            "size": 459.11
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee",
+        "title": "Class - 02 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-18T04:30:00.000Z",
+        "duration": 2798,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aac2be2b861d1748a0160fb/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 16,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION part 2.pdf",
+            "name": "CLASSIFICATION part 2",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION part 2.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_240p.mp4",
+            "quality": "240p",
+            "size": 134.63
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_360p.mp4",
+            "quality": "360p",
+            "size": 190.37
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_480p.mp4",
+            "quality": "480p",
+            "size": 269.74
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_720p.mp4",
+            "quality": "720p",
+            "size": 400.9
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb",
+        "title": "Class - 03 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-19T04:30:00.000Z",
+        "duration": 3167,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aade714b2d758e234173e06/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 17,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 3.pdf",
+            "name": "CLASSIFICATION PART 3 BY radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 3.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_240p.mp4",
+            "quality": "240p",
+            "size": 171.49
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_360p.mp4",
+            "quality": "360p",
+            "size": 230.14
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_480p.mp4",
+            "quality": "480p",
+            "size": 323.9
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_720p.mp4",
+            "quality": "720p",
+            "size": 473.94
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3",
+        "title": "Class - 04 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-21T04:30:00.000Z",
+        "duration": 3192,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aafde1eb2d758e2343039d5/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 18,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 4.pdf",
+            "name": "CLASSIFICATION PART 4 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 4.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_240p.mp4",
+            "quality": "240p",
+            "size": 161.46
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_360p.mp4",
+            "quality": "360p",
+            "size": 220.36
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_480p.mp4",
+            "quality": "480p",
+            "size": 312.24
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_720p.mp4",
+            "quality": "720p",
+            "size": 461.09
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93",
+        "title": "Class - 05 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-22T04:30:00.000Z",
+        "duration": 3151,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab124ecb2d758e234564dfb/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 19,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 5 app new.pdf",
+            "name": "CLASSIFICATION 5 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 5 app new.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_240p.mp4",
+            "quality": "240p",
+            "size": 169.99
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_360p.mp4",
+            "quality": "360p",
+            "size": 229.2
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_480p.mp4",
+            "quality": "480p",
+            "size": 321.03
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_720p.mp4",
+            "quality": "720p",
+            "size": 468.26
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052",
+        "title": "Class - 06 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-23T04:30:00.000Z",
+        "duration": 3223,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab32d09b2d758e2349331ec/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 20,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 6 app new.pdf",
+            "name": "CLASSIFICATION 6 by  radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 6 app new.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_240p.mp4",
+            "quality": "240p",
+            "size": 162.52
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_360p.mp4",
+            "quality": "360p",
+            "size": 227.24
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_480p.mp4",
+            "quality": "480p",
+            "size": 320.5
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_720p.mp4",
+            "quality": "720p",
+            "size": 473.42
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051",
+        "title": "Class - 07 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-24T04:30:00.000Z",
+        "duration": 3308,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab3ccc7b2d758e234b99e2d/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 21,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 7.pdf",
+            "name": "CLASSIFICATION 7",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 7.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_240p.mp4",
+            "quality": "240p",
+            "size": 163.51
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_360p.mp4",
+            "quality": "360p",
+            "size": 232.03
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_480p.mp4",
+            "quality": "480p",
+            "size": 328.74
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_720p.mp4",
+            "quality": "720p",
+            "size": 487.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164",
+        "title": "Class - 08 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-25T04:33:00.000Z",
+        "duration": 3433,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab5586704d63dccd4e7e964/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 22,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 8.pdf",
+            "name": "CLASSIFICATION 8 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 8.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_240p.mp4",
+            "quality": "240p",
+            "size": 190.85
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_360p.mp4",
+            "quality": "360p",
+            "size": 254.33
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_480p.mp4",
+            "quality": "480p",
+            "size": 355.82
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_720p.mp4",
+            "quality": "720p",
+            "size": 517.84
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60",
+        "title": "Class - 09 | Diversity and classification | By Radhika Maam",
+        "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+        "teacherName": "radhika maam",
+        "date": "2026-09-28T04:30:00.000Z",
+        "duration": 3238,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab6af33c4835ae0851dace0/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 23,
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 9 APP NEW.pdf",
+            "name": "CLASSIFICATION class 9 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 9 APP NEW.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_240p.mp4",
+            "quality": "240p",
+            "size": 164.39
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_360p.mp4",
+            "quality": "360p",
+            "size": 227.21
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_480p.mp4",
+            "quality": "480p",
+            "size": 321.11
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_720p.mp4",
+            "quality": "720p",
+            "size": 473.93
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b",
+        "title": "Science Introduction 01 (Demo Class) || by Radhika ma`am",
+        "description": "rf 7 sci 2",
+        "teacherName": "radhika maam",
+        "date": "2026-08-25T09:30:00.000Z",
+        "duration": 2286,
+        "image": null,
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/hls/master.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "SCIENCE",
+        "priority": 2,
+        "topicId": "6a8313e14691f0ed5fe23501__68df3538c181958facf1e512",
+        "pdfs": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayserver.hranker.com/pdfs/files/INT.pdf",
+            "name": "introduction class by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/INT.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_240p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_240p.mp4",
+            "quality": "240p",
+            "size": 169.36
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_360p.mp4",
+            "quality": "360p",
+            "size": 196.97
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_480p.mp4",
+            "quality": "480p",
+            "size": 263.48
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_720p.mp4",
+            "quality": "720p",
+            "size": 386.13
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+        "topicName": "BIOLOGY",
+        "classes": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8bf127fe35be14af3d0cf2",
+            "title": "Brain Introduction 01 (Demo Class) || by Radhika ma`am",
+            "description": "rf 6",
+            "teacherName": "radhika maam",
+            "date": "2026-08-24T07:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=CZrCAGiJaKg",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "SCIENCE",
+            "priority": 1,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8bf127fe35be14af3d0cf2:https://selectionwayserver.hranker.com/pdfs/files/NERVOUS SYSTEM APP DEMO.pdf",
+                "name": "brain class 01 by radhika mam (demo)",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/NERVOUS SYSTEM APP DEMO.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": []
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0",
+            "title": "Class - 01 | Endocrine system | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06\r\nScience Foundation - 01\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-08-26T04:30:00.000Z",
+            "duration": 3067,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a8d665f6a1aff889c4c1b6f/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 3,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE 1 APP NEW.pdf",
+                "name": "ENDOCRINE 1  by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE 1 APP NEW.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_240p.mp4",
+                "quality": "240p",
+                "size": 158.14
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_360p.mp4",
+                "quality": "360p",
+                "size": 220.7
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_480p.mp4",
+                "quality": "480p",
+                "size": 310.02
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8e3cc38be45be02ad810e0:https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8d665f6a1aff889c4c1b6f/output_720p.mp4",
+                "quality": "720p",
+                "size": 456.98
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb",
+            "title": "Class - 02 | Endocrine system | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-08-27T04:30:00.000Z",
+            "duration": 3497,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a8f0cf5985bc2fec9a2efa7/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 4,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE SYSTEM 2 APP NEW.pdf",
+                "name": "ENDOCRINE SYSTEM 2  by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/ENDOCRINE SYSTEM 2 APP NEW.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_240p.mp4",
+                "quality": "240p",
+                "size": 188.09
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_360p.mp4",
+                "quality": "360p",
+                "size": 253.59
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_480p.mp4",
+                "quality": "480p",
+                "size": 356.4
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8f8d391f92608f26e00ecb:https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a8f0cf5985bc2fec9a2efa7/output_720p.mp4",
+                "quality": "720p",
+                "size": 521.61
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a",
+            "title": "Class - 01 | Sense organ | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-08-31T04:30:00.000Z",
+            "duration": 3396,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a90dd9e1f92608f26039d1a/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 5,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayserver.hranker.com/pdfs/files/sense organ 1 app.pdf",
+                "name": "sense organ 1 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/sense organ 1 app.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_240p.mp4",
+                "quality": "240p",
+                "size": 183.92
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_360p.mp4",
+                "quality": "360p",
+                "size": 247.23
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_480p.mp4",
+                "quality": "480p",
+                "size": 346.97
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a90e2121f92608f2606736a:https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a90dd9e1f92608f26039d1a/output_720p.mp4",
+                "quality": "720p",
+                "size": 507.25
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2",
+            "title": "Class - 02 | Sense organ | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-01T04:30:00.000Z",
+            "duration": 2795,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9569c0d156b4d9fd7ab529/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 6,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayserver.hranker.com/pdfs/files/sense organ 2 app.pdf",
+                "name": "sense organ 2 BY RADHIKA MAM",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/sense organ 2 app.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_240p.mp4",
+                "quality": "240p",
+                "size": 147.82
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_360p.mp4",
+                "quality": "360p",
+                "size": 201.96
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_480p.mp4",
+                "quality": "480p",
+                "size": 283.5
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a962696988cb45002ad29d2:https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9569c0d156b4d9fd7ab529/output_720p.mp4",
+                "quality": "720p",
+                "size": 415.69
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6",
+            "title": "Class - 01 | Disease part 1 | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-02T04:30:00.000Z",
+            "duration": 3266,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9714112115efc295407b1b/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 7,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayserver.hranker.com/pdfs/files/Disease 1 new.pdf",
+                "name": "Class - 01 | Disease part 1 | By Radhika Maam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Disease 1 new.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_240p.mp4",
+                "quality": "240p",
+                "size": 179.16
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_360p.mp4",
+                "quality": "360p",
+                "size": 239.88
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_480p.mp4",
+                "quality": "480p",
+                "size": 336.33
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a977dbc2115efc295448bf6:https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9714112115efc295407b1b/output_720p.mp4",
+                "quality": "720p",
+                "size": 491.11
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36",
+            "title": "Class - 02 | Disease part 2 | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-03T04:30:00.000Z",
+            "duration": 3303,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a98007df83107eab678caa7/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 8,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayserver.hranker.com/pdfs/files/DISEASE PART 2 APP.pdf",
+                "name": "Class - 02 | Disease Part 2 | By Radhika Maam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/DISEASE PART 2 APP.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_240p.mp4",
+                "quality": "240p",
+                "size": 187.35
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_360p.mp4",
+                "quality": "360p",
+                "size": 247.87
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_480p.mp4",
+                "quality": "480p",
+                "size": 346.14
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a98c9f5f83107eab6800a36:https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a98007df83107eab678caa7/output_720p.mp4",
+                "quality": "720p",
+                "size": 502.57
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828",
+            "title": "Class - 03 | Disease part 3 | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-04T04:30:00.000Z",
+            "duration": 3026,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9a16fd067f5fdbb7c1f4b6/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 9,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayserver.hranker.com/pdfs/files/DISEASE 3 APP.pdf",
+                "name": "Disease part 3 | By Radhika Maam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/DISEASE 3 APP.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_240p.mp4",
+                "quality": "240p",
+                "size": 153.75
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_360p.mp4",
+                "quality": "360p",
+                "size": 211.99
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_480p.mp4",
+                "quality": "480p",
+                "size": 298.77
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9a176b067f5fdbb7c28828:https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9a16fd067f5fdbb7c1f4b6/output_720p.mp4",
+                "quality": "720p",
+                "size": 440.96
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b",
+            "title": "Class - 01 | Environment | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-07T04:30:00.000Z",
+            "duration": 2993,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9e1b354d63c7a67113ef49/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 10,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 1APP.pdf",
+                "name": "ENVIRONMENT PART 01 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 1APP.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_240p.mp4",
+                "quality": "240p",
+                "size": 163.93
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_360p.mp4",
+                "quality": "360p",
+                "size": 220.42
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_480p.mp4",
+                "quality": "480p",
+                "size": 309.1
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a9e1ba04d63c7a67114397b:https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9e1b354d63c7a67113ef49/output_720p.mp4",
+                "quality": "720p",
+                "size": 451.22
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341",
+            "title": "Class - 02 | Environment | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-09T04:30:00.000Z",
+            "duration": 2746,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6a9ea0b34d63c7a6712b5b9c/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 11,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 2.pdf",
+                "name": "ENVIRONMENT PART 2 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/ENVIRONMENT PART 2.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_240p.mp4",
+                "quality": "240p",
+                "size": 138.82
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_360p.mp4",
+                "quality": "360p",
+                "size": 193.6
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_480p.mp4",
+                "quality": "480p",
+                "size": 272.44
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa0b2eb679547c02e85d341:https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6a9ea0b34d63c7a6712b5b9c/output_720p.mp4",
+                "quality": "720p",
+                "size": 402.23
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28",
+            "title": "Class - 01 | Genetics | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-10T04:30:00.000Z",
+            "duration": 3330,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa1ff10679547c02ea3bff9/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 12,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayserver.hranker.com/pdfs/files/GENETICS PART 1.pdf",
+                "name": "GENETICS PART 1 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/GENETICS PART 1.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_240p.mp4",
+                "quality": "240p",
+                "size": 177.65
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_360p.mp4",
+                "quality": "360p",
+                "size": 242.42
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_480p.mp4",
+                "quality": "480p",
+                "size": 339.97
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa1ff77679547c02ea40b28:https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa1ff10679547c02ea3bff9/output_720p.mp4",
+                "quality": "720p",
+                "size": 498.05
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213",
+            "title": "Class - 02 | Genetics | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-11T04:30:00.000Z",
+            "duration": 3272,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa29ed0679547c02ec2b1d8/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 13,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayserver.hranker.com/pdfs/files/GENETICS 2 APP NEW.pdf",
+                "name": "GENETICS class 2 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/GENETICS 2 APP NEW.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_240p.mp4",
+                "quality": "240p",
+                "size": 184.65
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_360p.mp4",
+                "quality": "360p",
+                "size": 243.34
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_480p.mp4",
+                "quality": "480p",
+                "size": 340.23
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa35654679547c02ecd0213:https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa29ed0679547c02ec2b1d8/output_720p.mp4",
+                "quality": "720p",
+                "size": 494.81
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96",
+            "title": "Class - 03 | Genetics | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-14T04:31:00.000Z",
+            "duration": 3002,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa6f1ff5f4af3f2e0cb4708/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 14,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayserver.hranker.com/pdfs/files/GENETICS 3 APP.pdf",
+                "name": "GENETICS 3 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/GENETICS 3 APP.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_240p.mp4",
+                "quality": "240p",
+                "size": 157.05
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_360p.mp4",
+                "quality": "360p",
+                "size": 213.53
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_480p.mp4",
+                "quality": "480p",
+                "size": 301.02
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aa74e7d5f4af3f2e0d14a96:https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa6f1ff5f4af3f2e0cb4708/output_720p.mp4",
+                "quality": "720p",
+                "size": 442.6
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314",
+            "title": "Class - 01 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-17T04:30:00.000Z",
+            "duration": 3102,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa840b55f4af3f2e0f6284e/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 15,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayserver.hranker.com/pdfs/files/DIVERSITY AND CLASSIFICATION 1.pdf",
+                "name": "DIVERSITY AND CLASSIFICATION 1 BY RADHIKA MAM",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/DIVERSITY AND CLASSIFICATION 1.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_240p.mp4",
+                "quality": "240p",
+                "size": 155.64
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_360p.mp4",
+                "quality": "360p",
+                "size": 218.47
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_480p.mp4",
+                "quality": "480p",
+                "size": 308.89
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aab42a7b861d1748ad22314:https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa840b55f4af3f2e0f6284e/output_720p.mp4",
+                "quality": "720p",
+                "size": 459.11
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee",
+            "title": "Class - 02 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-18T04:30:00.000Z",
+            "duration": 2798,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aac2be2b861d1748a0160fb/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 16,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION part 2.pdf",
+                "name": "CLASSIFICATION part 2",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION part 2.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_240p.mp4",
+                "quality": "240p",
+                "size": 134.63
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_360p.mp4",
+                "quality": "360p",
+                "size": 190.37
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_480p.mp4",
+                "quality": "480p",
+                "size": 269.74
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aac91acb861d1748a0a36ee:https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aac2be2b861d1748a0160fb/output_720p.mp4",
+                "quality": "720p",
+                "size": 400.9
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb",
+            "title": "Class - 03 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-19T04:30:00.000Z",
+            "duration": 3167,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aade714b2d758e234173e06/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 17,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 3.pdf",
+                "name": "CLASSIFICATION PART 3 BY radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 3.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_240p.mp4",
+                "quality": "240p",
+                "size": 171.49
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_360p.mp4",
+                "quality": "360p",
+                "size": 230.14
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_480p.mp4",
+                "quality": "480p",
+                "size": 323.9
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6aae0b8bb2d758e23417ebfb:https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aade714b2d758e234173e06/output_720p.mp4",
+                "quality": "720p",
+                "size": 473.94
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3",
+            "title": "Class - 04 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-21T04:30:00.000Z",
+            "duration": 3192,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aafde1eb2d758e2343039d5/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 18,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 4.pdf",
+                "name": "CLASSIFICATION PART 4 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION PART 4.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_240p.mp4",
+                "quality": "240p",
+                "size": 161.46
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_360p.mp4",
+                "quality": "360p",
+                "size": 220.36
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_480p.mp4",
+                "quality": "480p",
+                "size": 312.24
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab093c0b2d758e2343998e3:https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafde1eb2d758e2343039d5/output_720p.mp4",
+                "quality": "720p",
+                "size": 461.09
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93",
+            "title": "Class - 05 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-22T04:30:00.000Z",
+            "duration": 3151,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab124ecb2d758e234564dfb/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 19,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 5 app new.pdf",
+                "name": "CLASSIFICATION 5 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 5 app new.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_240p.mp4",
+                "quality": "240p",
+                "size": 169.99
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_360p.mp4",
+                "quality": "360p",
+                "size": 229.2
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_480p.mp4",
+                "quality": "480p",
+                "size": 321.03
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab1dbb9b2d758e23461df93:https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab124ecb2d758e234564dfb/output_720p.mp4",
+                "quality": "720p",
+                "size": 468.26
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052",
+            "title": "Class - 06 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-23T04:30:00.000Z",
+            "duration": 3223,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab32d09b2d758e2349331ec/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 20,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 6 app new.pdf",
+                "name": "CLASSIFICATION 6 by  radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 6 app new.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_240p.mp4",
+                "quality": "240p",
+                "size": 162.52
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_360p.mp4",
+                "quality": "360p",
+                "size": 227.24
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_480p.mp4",
+                "quality": "480p",
+                "size": 320.5
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab32d6ab2d758e234938052:https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab32d09b2d758e2349331ec/output_720p.mp4",
+                "quality": "720p",
+                "size": 473.42
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051",
+            "title": "Class - 07 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-24T04:30:00.000Z",
+            "duration": 3308,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab3ccc7b2d758e234b99e2d/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 21,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 7.pdf",
+                "name": "CLASSIFICATION 7",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 7.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_240p.mp4",
+                "quality": "240p",
+                "size": 163.51
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_360p.mp4",
+                "quality": "360p",
+                "size": 232.03
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_480p.mp4",
+                "quality": "480p",
+                "size": 328.74
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab47943b2d758e234bdb051:https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3ccc7b2d758e234b99e2d/output_720p.mp4",
+                "quality": "720p",
+                "size": 487.1
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164",
+            "title": "Class - 08 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-25T04:33:00.000Z",
+            "duration": 3433,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab5586704d63dccd4e7e964/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 22,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 8.pdf",
+                "name": "CLASSIFICATION 8 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 8.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_240p.mp4",
+                "quality": "240p",
+                "size": 190.85
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_360p.mp4",
+                "quality": "360p",
+                "size": 254.33
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_480p.mp4",
+                "quality": "480p",
+                "size": 355.82
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab5cf6504d63dccd4ef7164:https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5586704d63dccd4e7e964/output_720p.mp4",
+                "quality": "720p",
+                "size": 517.84
+              }
+            ]
+          },
+          {
+            "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60",
+            "title": "Class - 09 | Diversity and classification | By Radhika Maam",
+            "description": "\"RAILWAY Foundation - 06,07\r\nScience Foundation - 01,02\r\nSelection Batch - 11 , 12\"",
+            "teacherName": "radhika maam",
+            "date": "2026-09-28T04:30:00.000Z",
+            "duration": 3238,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab6af33c4835ae0851dace0/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 23,
+            "topicId": "6a8313e14691f0ed5fe23501__68e22134290f277f35d6d12b",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 9 APP NEW.pdf",
+                "name": "CLASSIFICATION class 9 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/CLASSIFICATION 9 APP NEW.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_240p.mp4",
+                "quality": "240p",
+                "size": 164.39
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_360p.mp4",
+                "quality": "360p",
+                "size": 227.21
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_480p.mp4",
+                "quality": "480p",
+                "size": 321.11
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6ab9c1fb04d63dccd42b7a60:https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab6af33c4835ae0851dace0/output_720p.mp4",
+                "quality": "720p",
+                "size": 473.93
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6a8313e14691f0ed5fe23501__68df3538c181958facf1e512",
+        "topicName": "Introduction",
+        "classes": [
+          {
+            "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b",
+            "title": "Science Introduction 01 (Demo Class) || by Radhika ma`am",
+            "description": "rf 7 sci 2",
+            "teacherName": "radhika maam",
+            "date": "2026-08-25T09:30:00.000Z",
+            "duration": 2286,
+            "image": null,
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/hls/master.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "SCIENCE",
+            "priority": 2,
+            "topicId": "6a8313e14691f0ed5fe23501__68df3538c181958facf1e512",
+            "pdfs": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayserver.hranker.com/pdfs/files/INT.pdf",
+                "name": "introduction class by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/INT.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_240p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_240p.mp4",
+                "quality": "240p",
+                "size": 169.36
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_360p.mp4",
+                "quality": "360p",
+                "size": 196.97
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_480p.mp4",
+                "quality": "480p",
+                "size": 263.48
+              },
+              {
+                "id": "6a8313e14691f0ed5fe23501__6a8d56376a1aff889c44c50b:https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6a8d44026a1aff889c427505/mp4/2026_09_28_10_43_33_720p.mp4",
+                "quality": "720p",
+                "size": 386.13
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

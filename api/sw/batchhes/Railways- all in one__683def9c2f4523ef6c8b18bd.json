@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "data": {
+    "id": "683def9c2f4523ef6c8b18bd",
+    "title": "Railways- all in one",
+    "shortDescription": "test",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1760471946067-imaged.png",
+    "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+    "validity": null,
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "UPSC Civil Services",
+    "categoryName": "ssc coaching",
+    "isLive": false,
+    "isRecorded": true,
+    "liveClassesCount": 400,
+    "recordedClassesCount": 300,
+    "name": "Railways- all in one",
+    "batchInfo": {
+      "id": "683def9c2f4523ef6c8b18bd",
+      "title": "Railways- all in one",
+      "shortDescription": "test",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1760471946067-imaged.png",
+      "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+      "validity": null,
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "UPSC Civil Services",
+      "categoryName": "ssc coaching",
+      "isLive": false,
+      "isRecorded": true,
+      "liveClassesCount": 400,
+      "recordedClassesCount": 300
+    },
+    "classes": [
+      {
+        "id": "683def9c2f4523ef6c8b18bd__68498781a4e90aaf72ace1bc",
+        "title": "Algebra and Linear Equations",
+        "description": "Solving linear equations, quadratic equations, and algebraic identities",
+        "teacherName": "683def9c2f4523ef6c8b18a8",
+        "date": "2025-06-11T13:41:21.355Z",
+        "duration": null,
+        "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+        "classLink": "https://s3.ap-south-1.amazonaws.com/livestream-selectionway/561/683def9c2f4523ef6c8b18d3/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Quantitative Aptitude",
+        "priority": 1,
+        "topicId": "683def9c2f4523ef6c8b18bd__683def9c2f4523ef6c8b189e",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "683def9c2f4523ef6c8b18bd__683def9c2f4523ef6c8b189e",
+        "topicName": "Most Important",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18bd__68498781a4e90aaf72ace1bc",
+            "title": "Algebra and Linear Equations",
+            "description": "Solving linear equations, quadratic equations, and algebraic identities",
+            "teacherName": "683def9c2f4523ef6c8b18a8",
+            "date": "2025-06-11T13:41:21.355Z",
+            "duration": null,
+            "image": "https://abhi-s3-buckett.s3.us-east-1.amazonaws.com/optimg/download.jpeg",
+            "classLink": "https://s3.ap-south-1.amazonaws.com/livestream-selectionway/561/683def9c2f4523ef6c8b18d3/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Quantitative Aptitude",
+            "priority": 1,
+            "topicId": "683def9c2f4523ef6c8b18bd__683def9c2f4523ef6c8b189e",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      }
+    ]
+  }
+}

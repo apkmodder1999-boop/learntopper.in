@@ -1,0 +1,1254 @@
+{
+  "success": true,
+  "data": {
+    "id": "693ff2801f7d472f7eeac163",
+    "title": "NTPC PSYCHO BATCH",
+    "shortDescription": "NTPC PSYCHO BATCH",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1765807543021-Railway_psycho_Banner_.png",
+    "highlights": "[\"LIVE + REC. CLASSES\",\"Content Based on RDSO\",\"Latest Exam Pattern\",\"Study Material(Pdf) and Doubt Session\"]",
+    "validity": "1 year",
+    "facultyName": "Deepak sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Deepak Sir.png",
+    "mainCategory": "Railway Exams",
+    "categoryName": "Railway",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 50,
+    "recordedClassesCount": 0,
+    "name": "NTPC PSYCHO BATCH",
+    "batchInfo": {
+      "id": "693ff2801f7d472f7eeac163",
+      "title": "NTPC PSYCHO BATCH",
+      "shortDescription": "NTPC PSYCHO BATCH",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1765807543021-Railway_psycho_Banner_.png",
+      "highlights": "[\"LIVE + REC. CLASSES\",\"Content Based on RDSO\",\"Latest Exam Pattern\",\"Study Material(Pdf) and Doubt Session\"]",
+      "validity": "1 year",
+      "facultyName": "Deepak sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Deepak Sir.png",
+      "mainCategory": "Railway Exams",
+      "categoryName": "Railway",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 50,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "693ff2801f7d472f7eeac163__69401ca3f7b70fe9743a0dde",
+        "title": "NTPC PSYCHO batch intro by deepak sir",
+        "description": "NTPC PSYCHO batch intro by deepak sir",
+        "teacherName": "deepak sir",
+        "date": "2025-12-15T14:35:15.709Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=MxZ2tW8FwyI",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "introduction",
+        "priority": 1,
+        "topicId": "693ff2801f7d472f7eeac163__68df3538c181958facf1e512",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b",
+        "title": "Class - 01 || Intelligence Test / Classification Test-01 || by Deepak Sir",
+        "description": "Class - 01 || Intelligence Test / Classification Test-01 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-16T09:30:47.206Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6940f1cc6385517afa4fa1ee/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 2,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 01.pdf",
+            "name": "NTPC Psycho Test Intelligence Test 01",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 01.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_240p.mp4",
+            "quality": "240p",
+            "size": 229.66
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_360p.mp4",
+            "quality": "360p",
+            "size": 296.37
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_480p.mp4",
+            "quality": "480p",
+            "size": 341.09
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_720p.mp4",
+            "quality": "720p",
+            "size": 541.31
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5",
+        "title": "Class - 02 || Intelligence Test-02 || by Deepak Sir",
+        "description": "Class - 02 || Intelligence Test-02 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-17T09:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/694183246385517afaf5f92f/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 3,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 02.pdf",
+            "name": "NTPC Psycho Test Intelligence Test 02",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 02.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_240p.mp4",
+            "quality": "240p",
+            "size": 165.85
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_360p.mp4",
+            "quality": "360p",
+            "size": 213.93
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_480p.mp4",
+            "quality": "480p",
+            "size": 246.08
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_720p.mp4",
+            "quality": "720p",
+            "size": 390.15
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27",
+        "title": "Class - 03 || Selective Attention Test (Sum of Odd No.)-01 || by Deepak Sir",
+        "description": "Class - 03 || Selective Attention Test (Sum of Odd No.)-01 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-19T11:38:00.000Z",
+        "duration": 2005.8,
+        "image": null,
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 5,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test-1 Sum of Odd No 01.pdf",
+            "name": "Selective Attention Test-1 Sum of Odd No 01",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test-1 Sum of Odd No 01.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_360p.mp4",
+            "quality": "360p",
+            "size": 89.09
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_480p.mp4",
+            "quality": "480p",
+            "size": 120.37
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_720p.mp4",
+            "quality": "720p",
+            "size": 201.93
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116",
+        "title": "Class - 04 || Selective Attention Test(Counting of Odd No.)-02 || by Deepak Sir",
+        "description": "Class - 04 || Selective Attention Test(Counting of Odd No.)-02 || by Deepak Sir",
+        "teacherName": "deepak sir",
+        "date": "2025-12-19T11:39:00.000Z",
+        "duration": 1443.433333,
+        "image": null,
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 6,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test Counting of Odd Numbers 02.pdf",
+            "name": "Selective Attention Test Counting of Odd Numbers 02",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test Counting of Odd Numbers 02.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_360p.mp4",
+            "quality": "360p",
+            "size": 60.03
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_480p.mp4",
+            "quality": "480p",
+            "size": 80.44
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_720p.mp4",
+            "quality": "720p",
+            "size": 135.32
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0",
+        "title": "Class - 05 || Spatial Scanning Test || by Deepak Sir",
+        "description": "Class - 05 || Spatial Scanning Test || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-20T10:12:12.318Z",
+        "duration": 2975.4,
+        "image": null,
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/hls/master.m3u8",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 7,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayserver.hranker.com/pdfs/files/Spacial Scanning Test pdf.pdf",
+            "name": "Spacial Scanning Test pdf",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Spacial Scanning Test pdf.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_360p.mp4",
+            "quality": "360p",
+            "size": 145.18
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_480p.mp4",
+            "quality": "480p",
+            "size": 193.57
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_720p.mp4",
+            "quality": "720p",
+            "size": 322.53
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f",
+        "title": "Class - 06 || Information Ordering Test-01 || by Deepak Sir",
+        "description": null,
+        "teacherName": "Deepak sir",
+        "date": "2025-12-21T09:40:48.438Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6947bfba7610406230d8c588/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 8,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayserver.hranker.com/pdfs/files/1766316206253-Information_Ordering_Test_Section-04.pdf",
+            "name": "Information Ordering Test Section-04",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/1766316206253-Information_Ordering_Test_Section-04.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_240p.mp4",
+            "quality": "240p",
+            "size": 189.58
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_360p.mp4",
+            "quality": "360p",
+            "size": 243.4
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_480p.mp4",
+            "quality": "480p",
+            "size": 279.59
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_720p.mp4",
+            "quality": "720p",
+            "size": 441.72
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34",
+        "title": "Class - 07 || Personality Test-01 || by Deepak Sir",
+        "description": "Class - 07 || Personality Test-01 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-22T09:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6947ec767610406230d95ede/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 9,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayserver.hranker.com/pdfs/files/Personality Test By Deepak Sir.pdf",
+            "name": "Personality Test By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Personality Test By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_240p.mp4",
+            "quality": "240p",
+            "size": 252.54
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_360p.mp4",
+            "quality": "360p",
+            "size": 324.24
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_480p.mp4",
+            "quality": "480p",
+            "size": 372.85
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_720p.mp4",
+            "quality": "720p",
+            "size": 589.98
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85",
+        "title": "Class - 08 || Personality Test-02 || by Deepak Sir",
+        "description": "Class - 08 || Personality Test-02 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-23T09:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/694976a5b38db8674bab5b1a/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 10,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayserver.hranker.com/pdfs/files/Personality Test 02.pdf",
+            "name": "Personality Test 02",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Personality Test 02.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_240p.mp4",
+            "quality": "240p",
+            "size": 203.8
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_360p.mp4",
+            "quality": "360p",
+            "size": 261.68
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_480p.mp4",
+            "quality": "480p",
+            "size": 301.61
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_720p.mp4",
+            "quality": "720p",
+            "size": 477.92
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f",
+        "title": "Class - 09 || Practice Test with Tips-1 || by Deepak Sir",
+        "description": "Class - 09 || Practice Test with Tips-1 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-24T09:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/694a8b3ab38db8674b7be6a3/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 11,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-01 (Section-1).pdf",
+            "name": "Practice Set 01 ",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-01 (Section-1).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_240p.mp4",
+            "quality": "240p",
+            "size": 128.73
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_360p.mp4",
+            "quality": "360p",
+            "size": 167.98
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_480p.mp4",
+            "quality": "480p",
+            "size": 194.26
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_720p.mp4",
+            "quality": "720p",
+            "size": 312.71
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3",
+        "title": "Class - 10 || Practice Test with Tips-2 || by Deepak Sir",
+        "description": "Class - 10 || Practice Test with Tips-2 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-25T09:30:00.000Z",
+        "duration": 4474.121995,
+        "image": null,
+        "classLink": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/hls/master.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 12,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-02 (Section-02 & Section-03).pdf",
+            "name": "Practice Set 02 pdf",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-02 (Section-02 & Section-03).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_360p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_360p.mp4",
+            "quality": "360p",
+            "size": 201.52
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_480p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_480p.mp4",
+            "quality": "480p",
+            "size": 292.44
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_720p.mp4",
+            "url": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_720p.mp4",
+            "quality": "720p",
+            "size": 596.16
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54",
+        "title": "Class - 11 || Practice Test with Tips-3 || by Deepak Sir",
+        "description": "Class - 11 || Practice Test with Tips-3 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-26T09:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/694d18dab54cadeb616fd979/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 13,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-03 (Section-03) By Deepak Sir.pdf",
+            "name": "Practice Set 03 By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-03 (Section-03) By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_240p.mp4",
+            "quality": "240p",
+            "size": 24.33
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_360p.mp4",
+            "quality": "360p",
+            "size": 24.33
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_480p.mp4",
+            "quality": "480p",
+            "size": 24.33
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_720p.mp4",
+            "quality": "720p",
+            "size": 24.33
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3",
+        "title": "Class - 12 || Practice Test with Tips-4 || by Deepak Sir",
+        "description": "Class - 12 || Practice Test with Tips-4 || by Deepak Sir",
+        "teacherName": "Deepak sir",
+        "date": "2025-12-27T09:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/694e98362feca20f818b56e4/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "PSYCHO",
+        "priority": 14,
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "pdfs": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-04 (Personality Test Section-05).pdf",
+            "name": "Practice Set 04 (Personality Test Section 05)",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-04 (Personality Test Section-05).pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_240p.mp4",
+            "quality": "240p",
+            "size": 119.45
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_360p.mp4",
+            "quality": "360p",
+            "size": 153.68
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_480p.mp4",
+            "quality": "480p",
+            "size": 176.88
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_720p.mp4",
+            "quality": "720p",
+            "size": 280.39
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "693ff2801f7d472f7eeac163__68df3538c181958facf1e512",
+        "topicName": "Introduction",
+        "classes": [
+          {
+            "id": "693ff2801f7d472f7eeac163__69401ca3f7b70fe9743a0dde",
+            "title": "NTPC PSYCHO batch intro by deepak sir",
+            "description": "NTPC PSYCHO batch intro by deepak sir",
+            "teacherName": "deepak sir",
+            "date": "2025-12-15T14:35:15.709Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=MxZ2tW8FwyI",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "introduction",
+            "priority": 1,
+            "topicId": "693ff2801f7d472f7eeac163__68df3538c181958facf1e512",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      },
+      {
+        "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+        "topicName": "PSYCHO ",
+        "classes": [
+          {
+            "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b",
+            "title": "Class - 01 || Intelligence Test / Classification Test-01 || by Deepak Sir",
+            "description": "Class - 01 || Intelligence Test / Classification Test-01 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-16T09:30:47.206Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6940f1cc6385517afa4fa1ee/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 2,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 01.pdf",
+                "name": "NTPC Psycho Test Intelligence Test 01",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 01.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_240p.mp4",
+                "quality": "240p",
+                "size": 229.66
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_360p.mp4",
+                "quality": "360p",
+                "size": 296.37
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_480p.mp4",
+                "quality": "480p",
+                "size": 341.09
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6940f20b6385517afa52135b:https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6940f1cc6385517afa4fa1ee/output_720p.mp4",
+                "quality": "720p",
+                "size": 541.31
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5",
+            "title": "Class - 02 || Intelligence Test-02 || by Deepak Sir",
+            "description": "Class - 02 || Intelligence Test-02 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-17T09:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/694183246385517afaf5f92f/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 3,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 02.pdf",
+                "name": "NTPC Psycho Test Intelligence Test 02",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/NTPC Psycho Test Intelligence Test 02.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_240p.mp4",
+                "quality": "240p",
+                "size": 165.85
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_360p.mp4",
+                "quality": "360p",
+                "size": 213.93
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_480p.mp4",
+                "quality": "480p",
+                "size": 246.08
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6941836b6385517afaf7bca5:https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694183246385517afaf5f92f/output_720p.mp4",
+                "quality": "720p",
+                "size": 390.15
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27",
+            "title": "Class - 03 || Selective Attention Test (Sum of Odd No.)-01 || by Deepak Sir",
+            "description": "Class - 03 || Selective Attention Test (Sum of Odd No.)-01 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-19T11:38:00.000Z",
+            "duration": 2005.8,
+            "image": null,
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 5,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test-1 Sum of Odd No 01.pdf",
+                "name": "Selective Attention Test-1 Sum of Odd No 01",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test-1 Sum of Odd No 01.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_360p.mp4",
+                "quality": "360p",
+                "size": 89.09
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_480p.mp4",
+                "quality": "480p",
+                "size": 120.37
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__69468aa5fd4713c9e32cbf27:https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69429edd6385517afa92a2e0/mp4/2025_12_19_15_19_29_720p.mp4",
+                "quality": "720p",
+                "size": 201.93
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116",
+            "title": "Class - 04 || Selective Attention Test(Counting of Odd No.)-02 || by Deepak Sir",
+            "description": "Class - 04 || Selective Attention Test(Counting of Odd No.)-02 || by Deepak Sir",
+            "teacherName": "deepak sir",
+            "date": "2025-12-19T11:39:00.000Z",
+            "duration": 1443.433333,
+            "image": null,
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 6,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test Counting of Odd Numbers 02.pdf",
+                "name": "Selective Attention Test Counting of Odd Numbers 02",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Selective Attention Test Counting of Odd Numbers 02.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_360p.mp4",
+                "quality": "360p",
+                "size": 60.03
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_480p.mp4",
+                "quality": "480p",
+                "size": 80.44
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__69468ae2fd4713c9e32e3116:https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/6944f9676385517afa66a6df/mp4/2025_12_19_16_08_48_720p.mp4",
+                "quality": "720p",
+                "size": 135.32
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0",
+            "title": "Class - 05 || Spatial Scanning Test || by Deepak Sir",
+            "description": "Class - 05 || Spatial Scanning Test || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-20T10:12:12.318Z",
+            "duration": 2975.4,
+            "image": null,
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/hls/master.m3u8",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 7,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayserver.hranker.com/pdfs/files/Spacial Scanning Test pdf.pdf",
+                "name": "Spacial Scanning Test pdf",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Spacial Scanning Test pdf.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_360p.mp4",
+                "quality": "360p",
+                "size": 145.18
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_480p.mp4",
+                "quality": "480p",
+                "size": 193.57
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6946767cfd4713c9e3a2fad0:https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/69466af2fd4713c9e347d272/mp4/deepak_sir_20_dec_psycho_3pm_class_720p.mp4",
+                "quality": "720p",
+                "size": 322.53
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f",
+            "title": "Class - 06 || Information Ordering Test-01 || by Deepak Sir",
+            "description": null,
+            "teacherName": "Deepak sir",
+            "date": "2025-12-21T09:40:48.438Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6947bfba7610406230d8c588/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 8,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayserver.hranker.com/pdfs/files/1766316206253-Information_Ordering_Test_Section-04.pdf",
+                "name": "Information Ordering Test Section-04",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/1766316206253-Information_Ordering_Test_Section-04.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_240p.mp4",
+                "quality": "240p",
+                "size": 189.58
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_360p.mp4",
+                "quality": "360p",
+                "size": 243.4
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_480p.mp4",
+                "quality": "480p",
+                "size": 279.59
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6947c0a07610406230d8d62f:https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947bfba7610406230d8c588/output_720p.mp4",
+                "quality": "720p",
+                "size": 441.72
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34",
+            "title": "Class - 07 || Personality Test-01 || by Deepak Sir",
+            "description": "Class - 07 || Personality Test-01 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-22T09:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6947ec767610406230d95ede/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 9,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayserver.hranker.com/pdfs/files/Personality Test By Deepak Sir.pdf",
+                "name": "Personality Test By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Personality Test By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_240p.mp4",
+                "quality": "240p",
+                "size": 252.54
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_360p.mp4",
+                "quality": "360p",
+                "size": 324.24
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_480p.mp4",
+                "quality": "480p",
+                "size": 372.85
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__6947ec9e7610406230d96f34:https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6947ec767610406230d95ede/output_720p.mp4",
+                "quality": "720p",
+                "size": 589.98
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85",
+            "title": "Class - 08 || Personality Test-02 || by Deepak Sir",
+            "description": "Class - 08 || Personality Test-02 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-23T09:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/694976a5b38db8674bab5b1a/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 10,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayserver.hranker.com/pdfs/files/Personality Test 02.pdf",
+                "name": "Personality Test 02",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Personality Test 02.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_240p.mp4",
+                "quality": "240p",
+                "size": 203.8
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_360p.mp4",
+                "quality": "360p",
+                "size": 261.68
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_480p.mp4",
+                "quality": "480p",
+                "size": 301.61
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694984a37610406230e48b85:https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694976a5b38db8674bab5b1a/output_720p.mp4",
+                "quality": "720p",
+                "size": 477.92
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f",
+            "title": "Class - 09 || Practice Test with Tips-1 || by Deepak Sir",
+            "description": "Class - 09 || Practice Test with Tips-1 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-24T09:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/694a8b3ab38db8674b7be6a3/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 11,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-01 (Section-1).pdf",
+                "name": "Practice Set 01 ",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-01 (Section-1).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_240p.mp4",
+                "quality": "240p",
+                "size": 128.73
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_360p.mp4",
+                "quality": "360p",
+                "size": 167.98
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_480p.mp4",
+                "quality": "480p",
+                "size": 194.26
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694abfec7610406230e8b18f:https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694a8b3ab38db8674b7be6a3/output_720p.mp4",
+                "quality": "720p",
+                "size": 312.71
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3",
+            "title": "Class - 10 || Practice Test with Tips-2 || by Deepak Sir",
+            "description": "Class - 10 || Practice Test with Tips-2 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-25T09:30:00.000Z",
+            "duration": 4474.121995,
+            "image": null,
+            "classLink": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/hls/master.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 12,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-02 (Section-02 & Section-03).pdf",
+                "name": "Practice Set 02 pdf",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-02 (Section-02 & Section-03).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_360p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_360p.mp4",
+                "quality": "360p",
+                "size": 201.52
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_480p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_480p.mp4",
+                "quality": "480p",
+                "size": 292.44
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694c0f4c2feca20f818209c3:https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_720p.mp4",
+                "url": "https://selectionwayrecordedmp4.hranker.com/561/694bb67bfaec4ba1656a5b34/mp4/1225_720p.mp4",
+                "quality": "720p",
+                "size": 596.16
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54",
+            "title": "Class - 11 || Practice Test with Tips-3 || by Deepak Sir",
+            "description": "Class - 11 || Practice Test with Tips-3 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-26T09:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/694d18dab54cadeb616fd979/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 13,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-03 (Section-03) By Deepak Sir.pdf",
+                "name": "Practice Set 03 By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-03 (Section-03) By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_240p.mp4",
+                "quality": "240p",
+                "size": 24.33
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_360p.mp4",
+                "quality": "360p",
+                "size": 24.33
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_480p.mp4",
+                "quality": "480p",
+                "size": 24.33
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694d6bf22feca20f81873d54:https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694d18dab54cadeb616fd979/output_720p.mp4",
+                "quality": "720p",
+                "size": 24.33
+              }
+            ]
+          },
+          {
+            "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3",
+            "title": "Class - 12 || Practice Test with Tips-4 || by Deepak Sir",
+            "description": "Class - 12 || Practice Test with Tips-4 || by Deepak Sir",
+            "teacherName": "Deepak sir",
+            "date": "2025-12-27T09:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/694e98362feca20f818b56e4/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "PSYCHO",
+            "priority": 14,
+            "topicId": "693ff2801f7d472f7eeac163__694042256385517afa24852d",
+            "pdfs": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayserver.hranker.com/pdfs/files/Practice Set-04 (Personality Test Section-05).pdf",
+                "name": "Practice Set 04 (Personality Test Section 05)",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Practice Set-04 (Personality Test Section-05).pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_240p.mp4",
+                "quality": "240p",
+                "size": 119.45
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_360p.mp4",
+                "quality": "360p",
+                "size": 153.68
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_480p.mp4",
+                "quality": "480p",
+                "size": 176.88
+              },
+              {
+                "id": "693ff2801f7d472f7eeac163__694e9a6b2feca20f818b7dc3:https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/694e98362feca20f818b56e4/output_720p.mp4",
+                "quality": "720p",
+                "size": 280.39
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

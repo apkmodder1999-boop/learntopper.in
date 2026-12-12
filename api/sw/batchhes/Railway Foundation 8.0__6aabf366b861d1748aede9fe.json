@@ -1,0 +1,1525 @@
+{
+  "success": true,
+  "data": {
+    "id": "6aabf366b861d1748aede9fe",
+    "title": "Railway Foundation 8.0",
+    "shortDescription": "RRB NTPC, Group D, ALP, JE, Technician Grade I & III, RPF Constable & SI, RRB Section Controller, RRB Paramedical (Non-Tech)",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1789654915813-8.0_banner.png",
+    "highlights": "[\"⏳ Batch Duration: 5–6 Months | Validity: 2 Years\",\"📚 Mode: Live Classes + Notes + Test Series\",\"🚀 Designed with a Result-Oriented Strategy\"]",
+    "validity": "2 years",
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "Railway Exams",
+    "categoryName": null,
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 500,
+    "recordedClassesCount": 0,
+    "name": "Railway Foundation 8.0",
+    "batchInfo": {
+      "id": "6aabf366b861d1748aede9fe",
+      "title": "Railway Foundation 8.0",
+      "shortDescription": "RRB NTPC, Group D, ALP, JE, Technician Grade I & III, RPF Constable & SI, RRB Section Controller, RRB Paramedical (Non-Tech)",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1789654915813-8.0_banner.png",
+      "highlights": "[\"⏳ Batch Duration: 5–6 Months | Validity: 2 Years\",\"📚 Mode: Live Classes + Notes + Test Series\",\"🚀 Designed with a Result-Oriented Strategy\"]",
+      "validity": "2 years",
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "Railway Exams",
+      "categoryName": null,
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 500,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1",
+        "title": "Class-01 || Calendar (कैलेंडर)-01 | by Deepak sir",
+        "description": "\"*Railway Foundation Batch ,2 ,3 4,5,6, 7\r\n*RRB Group D \r\n\"",
+        "teacherName": "Deepak sir",
+        "date": "2026-09-21T02:30:00.000Z",
+        "duration": 4032,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aafdc24b2d758e2342d7e5e/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "REASONING",
+        "priority": 1,
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayserver.hranker.com/pdfs/files/Calendar-01 By Deepak Sir.pdf",
+            "name": "Calendar-01 By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-01 By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_240p.mp4",
+            "quality": "240p",
+            "size": 214.52
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_360p.mp4",
+            "quality": "360p",
+            "size": 296.09
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_480p.mp4",
+            "quality": "480p",
+            "size": 417.67
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_720p.mp4",
+            "quality": "720p",
+            "size": 609.37
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274",
+        "title": "Class-02 || Calendar (कैलेंडर)-02 | by Deepak sir",
+        "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+        "teacherName": "deepak sir",
+        "date": "2026-09-22T02:30:00.000Z",
+        "duration": 3959,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab121b4b2d758e234525616/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "REASONING",
+        "priority": 3,
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayserver.hranker.com/pdfs/files/Calendar-02 By Deepak Sir.pdf",
+            "name": "Calendar-02 By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-02 By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_240p.mp4",
+            "quality": "240p",
+            "size": 205.65
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_360p.mp4",
+            "quality": "360p",
+            "size": 285.64
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_480p.mp4",
+            "quality": "480p",
+            "size": 403.03
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_720p.mp4",
+            "quality": "720p",
+            "size": 590.49
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8",
+        "title": "Class-03 || Calendar (कैलेंडर)-03 | by Deepak sir",
+        "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+        "teacherName": "Deepak sir",
+        "date": "2026-09-23T02:30:00.000Z",
+        "duration": 3761,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab24706b2d758e2346f6eba/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "REASONING",
+        "priority": 6,
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayserver.hranker.com/pdfs/files/Calendar-03 By Deepak Sir.pdf",
+            "name": "Calendar-03 By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-03 By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_240p.mp4",
+            "quality": "240p",
+            "size": 190.41
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_360p.mp4",
+            "quality": "360p",
+            "size": 267.81
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_480p.mp4",
+            "quality": "480p",
+            "size": 379.71
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_720p.mp4",
+            "quality": "720p",
+            "size": 558.59
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71",
+        "title": "Class-04 || Calendar (कैलेंडर)-04 | by Deepak sir",
+        "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+        "teacherName": "Deepak sir",
+        "date": "2026-09-24T02:30:00.000Z",
+        "duration": 4005,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab3cbc9b2d758e234b99ca2/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "REASONING",
+        "priority": 10,
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayserver.hranker.com/pdfs/files/Calendar-04 By Deepak Sir.pdf",
+            "name": "Calendar-04 By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-04 By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_240p.mp4",
+            "quality": "240p",
+            "size": 214.97
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_360p.mp4",
+            "quality": "360p",
+            "size": 292.49
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_480p.mp4",
+            "quality": "480p",
+            "size": 412.48
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_720p.mp4",
+            "quality": "720p",
+            "size": 601.76
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de",
+        "title": "Class-05 || Calendar (कैलेंडर)-05 | by Deepak sir",
+        "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+        "teacherName": "Deepak sir",
+        "date": "2026-09-25T02:30:00.000Z",
+        "duration": 4003,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab5572a04d63dccd4e571fe/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "REASONING",
+        "priority": 11,
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayserver.hranker.com/pdfs/files/Calendar-05 By Deepak Sir.pdf",
+            "name": "Calendar-05 By Deepak Sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-05 By Deepak Sir.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_240p.mp4",
+            "quality": "240p",
+            "size": 200.94
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_360p.mp4",
+            "quality": "360p",
+            "size": 284.99
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_480p.mp4",
+            "quality": "480p",
+            "size": 404.8
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_720p.mp4",
+            "quality": "720p",
+            "size": 594.6
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944",
+        "title": "Class-06 || Calendar (कैलेंडर)-06 | by Deepak sir",
+        "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+        "teacherName": "deepak sir",
+        "date": "2026-09-28T02:30:00.000Z",
+        "duration": 3645,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab94d3804d63dccd424db87/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "REASONING",
+        "priority": 14,
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_240p.mp4",
+            "quality": "240p",
+            "size": 185.12
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_360p.mp4",
+            "quality": "360p",
+            "size": 259.36
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_480p.mp4",
+            "quality": "480p",
+            "size": 367.81
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_720p.mp4",
+            "quality": "720p",
+            "size": 540.52
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab0e585b2d758e23446fced",
+        "title": "Class- 01 | Coded inequality || by vikramjeet sir",
+        "description": "Reasoning foundation 1 ,2\r\nGd,railway",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-21T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=ZN_351-COIk",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 2,
+        "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c",
+        "title": "Class- 02 | Coded inequality || by vikramjeet sir",
+        "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-22T10:30:00.000Z",
+        "duration": 3920,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab2287bb2d758e23469390e/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 4,
+        "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+            "quality": "240p",
+            "size": 167.94
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+            "quality": "360p",
+            "size": 265.48
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+            "quality": "480p",
+            "size": 382.43
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+            "quality": "720p",
+            "size": 575.47
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d",
+        "title": "Class- 03 | Coded inequality || by vikramjeet sir",
+        "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-23T10:30:00.000Z",
+        "duration": 3822,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab35ac6b2d758e2349ba319/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 7,
+        "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+            "quality": "240p",
+            "size": 168.31
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+            "quality": "360p",
+            "size": 266.49
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+            "quality": "480p",
+            "size": 381.77
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+            "quality": "720p",
+            "size": 566.44
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f",
+        "title": "Class- 04 | Coded inequality || by vikramjeet sir",
+        "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-28T10:30:00.000Z",
+        "duration": 3717,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab4983ab2d758e234c48ea2/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 16,
+        "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+            "quality": "240p",
+            "size": 160.94
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+            "quality": "360p",
+            "size": 240.75
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+            "quality": "480p",
+            "size": 348.04
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+            "quality": "720p",
+            "size": 523.74
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44",
+        "title": "Biology introduction || by Harish sir",
+        "description": "\"RAILWAY Foundation - 04 ,05, 06, 07",
+        "teacherName": "Harish sir",
+        "date": "2026-09-22T11:30:00.000Z",
+        "duration": 4002,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aa84a1b5f4af3f2e0fc232c/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "Science",
+        "priority": 5,
+        "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayserver.hranker.com/pdfs/files/20260922181650059_compressed.pdf",
+            "name": "class 1 biology by harish sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/20260922181650059_compressed.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_240p.mp4",
+            "quality": "240p",
+            "size": 225.61
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_360p.mp4",
+            "quality": "360p",
+            "size": 289.87
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_480p.mp4",
+            "quality": "480p",
+            "size": 417.29
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_720p.mp4",
+            "quality": "720p",
+            "size": 604.95
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d",
+        "title": "Class - 01 || Plant Kingdom Part 1 / पादप जगत भाग 1 || by Harish sir",
+        "description": "RAILWAY Foundation - 04 ,05, 06, 07 ,08",
+        "teacherName": "HARISH SIR",
+        "date": "2026-09-23T11:30:00.000Z",
+        "duration": 3432,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab36c49b2d758e234a3fdfc/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Science",
+        "priority": 9,
+        "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayserver.hranker.com/pdfs/files/20260923180716612-compressed.pdf",
+            "name": "class 2 biology by harish sir",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/20260923180716612-compressed.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_240p.mp4",
+            "quality": "240p",
+            "size": 195.6
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_360p.mp4",
+            "quality": "360p",
+            "size": 249.55
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_480p.mp4",
+            "quality": "480p",
+            "size": 358.66
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_720p.mp4",
+            "quality": "720p",
+            "size": 519.95
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921",
+        "title": "Class - 02 || Plant Kingdom Part 2 / पादप जगत भाग 2 || by Harish sir",
+        "description": "RAILWAY Foundation - 04 ,05, 06, 07 ,08",
+        "teacherName": "HARISH SIR",
+        "date": "2026-09-25T11:30:00.000Z",
+        "duration": 2753,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab65728e6de140d9e2ec657/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Science",
+        "priority": 13,
+        "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_240p.mp4",
+            "quality": "240p",
+            "size": 153.41
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_360p.mp4",
+            "quality": "360p",
+            "size": 195.18
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_480p.mp4",
+            "quality": "480p",
+            "size": 281.16
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_720p.mp4",
+            "quality": "720p",
+            "size": 411.37
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b",
+        "title": "Class - 03 || Plant Kingdom Part 3 / पादप जगत भाग 3 || by Harish sir",
+        "description": "RAILWAY Foundation - 04 ,05, 06, 07 ,08",
+        "teacherName": "HARISH SIR",
+        "date": "2026-09-28T12:30:00.000Z",
+        "duration": 3116,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aba33f404d63dccd43630d9/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Science",
+        "priority": 17,
+        "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_240p.mp4",
+            "quality": "240p",
+            "size": 178.81
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_360p.mp4",
+            "quality": "360p",
+            "size": 227.61
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_480p.mp4",
+            "quality": "480p",
+            "size": 326.73
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_720p.mp4",
+            "quality": "720p",
+            "size": 471.7
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62",
+        "title": "Introduction class by Radhika maam",
+        "description": "foundation batch 8. 0 science foundation 3.0",
+        "teacherName": "radhika maam",
+        "date": "2026-09-23T07:30:00.000Z",
+        "duration": 2308,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab37035b2d758e234a5da89/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "SCIENCE",
+        "priority": 8,
+        "topicId": "6aabf366b861d1748aede9fe__68df3538c181958facf1e512",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+            "quality": "240p",
+            "size": 122.07
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+            "quality": "360p",
+            "size": 169.45
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+            "quality": "480p",
+            "size": 237.81
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+            "quality": "720p",
+            "size": 349.1
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e",
+        "title": "Class -01 || Matter 1 || by Radhika maam",
+        "description": "rail 8 sci 3",
+        "teacherName": "radhika maam",
+        "date": "2026-09-28T07:30:00.000Z",
+        "duration": 3354,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6aba06fe04d63dccd43014e5/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "SCIENCE",
+        "priority": 15,
+        "topicId": "6aabf366b861d1748aede9fe__68fa5f40aed5b4af7a841a2a",
+        "pdfs": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+            "name": "MATTER class 1 by radhika mam",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+            "quality": "240p",
+            "size": 179.47
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+            "quality": "360p",
+            "size": 243.57
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+            "quality": "480p",
+            "size": 342.06
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+            "quality": "720p",
+            "size": 500.52
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+        "topicName": "Verbal (Live)",
+        "classes": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1",
+            "title": "Class-01 || Calendar (कैलेंडर)-01 | by Deepak sir",
+            "description": "\"*Railway Foundation Batch ,2 ,3 4,5,6, 7\r\n*RRB Group D \r\n\"",
+            "teacherName": "Deepak sir",
+            "date": "2026-09-21T02:30:00.000Z",
+            "duration": 4032,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aafdc24b2d758e2342d7e5e/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "REASONING",
+            "priority": 1,
+            "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayserver.hranker.com/pdfs/files/Calendar-01 By Deepak Sir.pdf",
+                "name": "Calendar-01 By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-01 By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_240p.mp4",
+                "quality": "240p",
+                "size": 214.52
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_360p.mp4",
+                "quality": "360p",
+                "size": 296.09
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_480p.mp4",
+                "quality": "480p",
+                "size": 417.67
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab08c24b2d758e234376ef1:https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aafdc24b2d758e2342d7e5e/output_720p.mp4",
+                "quality": "720p",
+                "size": 609.37
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274",
+            "title": "Class-02 || Calendar (कैलेंडर)-02 | by Deepak sir",
+            "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+            "teacherName": "deepak sir",
+            "date": "2026-09-22T02:30:00.000Z",
+            "duration": 3959,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab121b4b2d758e234525616/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "REASONING",
+            "priority": 3,
+            "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayserver.hranker.com/pdfs/files/Calendar-02 By Deepak Sir.pdf",
+                "name": "Calendar-02 By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-02 By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_240p.mp4",
+                "quality": "240p",
+                "size": 205.65
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_360p.mp4",
+                "quality": "360p",
+                "size": 285.64
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_480p.mp4",
+                "quality": "480p",
+                "size": 403.03
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab1cd3eb2d758e234600274:https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab121b4b2d758e234525616/output_720p.mp4",
+                "quality": "720p",
+                "size": 590.49
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8",
+            "title": "Class-03 || Calendar (कैलेंडर)-03 | by Deepak sir",
+            "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+            "teacherName": "Deepak sir",
+            "date": "2026-09-23T02:30:00.000Z",
+            "duration": 3761,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab24706b2d758e2346f6eba/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "REASONING",
+            "priority": 6,
+            "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayserver.hranker.com/pdfs/files/Calendar-03 By Deepak Sir.pdf",
+                "name": "Calendar-03 By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-03 By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_240p.mp4",
+                "quality": "240p",
+                "size": 190.41
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_360p.mp4",
+                "quality": "360p",
+                "size": 267.81
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_480p.mp4",
+                "quality": "480p",
+                "size": 379.71
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3288bb2d758e23491f3b8:https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab24706b2d758e2346f6eba/output_720p.mp4",
+                "quality": "720p",
+                "size": 558.59
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71",
+            "title": "Class-04 || Calendar (कैलेंडर)-04 | by Deepak sir",
+            "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+            "teacherName": "Deepak sir",
+            "date": "2026-09-24T02:30:00.000Z",
+            "duration": 4005,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab3cbc9b2d758e234b99ca2/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "REASONING",
+            "priority": 10,
+            "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayserver.hranker.com/pdfs/files/Calendar-04 By Deepak Sir.pdf",
+                "name": "Calendar-04 By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-04 By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_240p.mp4",
+                "quality": "240p",
+                "size": 214.97
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_360p.mp4",
+                "quality": "360p",
+                "size": 292.49
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_480p.mp4",
+                "quality": "480p",
+                "size": 412.48
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab478bab2d758e234bdaf71:https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab3cbc9b2d758e234b99ca2/output_720p.mp4",
+                "quality": "720p",
+                "size": 601.76
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de",
+            "title": "Class-05 || Calendar (कैलेंडर)-05 | by Deepak sir",
+            "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+            "teacherName": "Deepak sir",
+            "date": "2026-09-25T02:30:00.000Z",
+            "duration": 4003,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab5572a04d63dccd4e571fe/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "REASONING",
+            "priority": 11,
+            "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayserver.hranker.com/pdfs/files/Calendar-05 By Deepak Sir.pdf",
+                "name": "Calendar-05 By Deepak Sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Calendar-05 By Deepak Sir.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_240p.mp4",
+                "quality": "240p",
+                "size": 200.94
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_360p.mp4",
+                "quality": "360p",
+                "size": 284.99
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_480p.mp4",
+                "quality": "480p",
+                "size": 404.8
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab5cbe004d63dccd4eed0de:https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab5572a04d63dccd4e571fe/output_720p.mp4",
+                "quality": "720p",
+                "size": 594.6
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944",
+            "title": "Class-06 || Calendar (कैलेंडर)-06 | by Deepak sir",
+            "description": "\"*Railway Foundation Batch 6, 7, 8\r\n\"",
+            "teacherName": "deepak sir",
+            "date": "2026-09-28T02:30:00.000Z",
+            "duration": 3645,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab94d3804d63dccd424db87/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "REASONING",
+            "priority": 14,
+            "topicId": "6aabf366b861d1748aede9fe__69ae68cc7b3188015e0551dd",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_240p.mp4",
+                "quality": "240p",
+                "size": 185.12
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_360p.mp4",
+                "quality": "360p",
+                "size": 259.36
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_480p.mp4",
+                "quality": "480p",
+                "size": 367.81
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab9c16404d63dccd42b7944:https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab94d3804d63dccd424db87/output_720p.mp4",
+                "quality": "720p",
+                "size": 540.52
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+        "topicName": "VERBAL",
+        "classes": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab0e585b2d758e23446fced",
+            "title": "Class- 01 | Coded inequality || by vikramjeet sir",
+            "description": "Reasoning foundation 1 ,2\r\nGd,railway",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-21T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=ZN_351-COIk",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 2,
+            "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c",
+            "title": "Class- 02 | Coded inequality || by vikramjeet sir",
+            "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-22T10:30:00.000Z",
+            "duration": 3920,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab2287bb2d758e23469390e/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 4,
+            "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+                "quality": "240p",
+                "size": 167.94
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+                "quality": "360p",
+                "size": 265.48
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+                "quality": "480p",
+                "size": 382.43
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab228bab2d758e2346abf3c:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+                "quality": "720p",
+                "size": 575.47
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d",
+            "title": "Class- 03 | Coded inequality || by vikramjeet sir",
+            "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-23T10:30:00.000Z",
+            "duration": 3822,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab35ac6b2d758e2349ba319/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 7,
+            "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+                "quality": "240p",
+                "size": 168.31
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+                "quality": "360p",
+                "size": 266.49
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+                "quality": "480p",
+                "size": 381.77
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab369b7b2d758e234a30e3d:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+                "quality": "720p",
+                "size": 566.44
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f",
+            "title": "Class- 04 | Coded inequality || by vikramjeet sir",
+            "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-28T10:30:00.000Z",
+            "duration": 3717,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab4983ab2d758e234c48ea2/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 16,
+            "topicId": "6aabf366b861d1748aede9fe__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+                "quality": "240p",
+                "size": 160.94
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+                "quality": "360p",
+                "size": 240.75
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+                "quality": "480p",
+                "size": 348.04
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba38c004d63dccd438653f:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+                "quality": "720p",
+                "size": 523.74
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+        "topicName": "Biology",
+        "classes": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44",
+            "title": "Biology introduction || by Harish sir",
+            "description": "\"RAILWAY Foundation - 04 ,05, 06, 07",
+            "teacherName": "Harish sir",
+            "date": "2026-09-22T11:30:00.000Z",
+            "duration": 4002,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aa84a1b5f4af3f2e0fc232c/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "Science",
+            "priority": 5,
+            "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayserver.hranker.com/pdfs/files/20260922181650059_compressed.pdf",
+                "name": "class 1 biology by harish sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/20260922181650059_compressed.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_240p.mp4",
+                "quality": "240p",
+                "size": 225.61
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_360p.mp4",
+                "quality": "360p",
+                "size": 289.87
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_480p.mp4",
+                "quality": "480p",
+                "size": 417.29
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab229ecb2d758e2346b0f44:https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aa84a1b5f4af3f2e0fc232c/output_720p.mp4",
+                "quality": "720p",
+                "size": 604.95
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d",
+            "title": "Class - 01 || Plant Kingdom Part 1 / पादप जगत भाग 1 || by Harish sir",
+            "description": "RAILWAY Foundation - 04 ,05, 06, 07 ,08",
+            "teacherName": "HARISH SIR",
+            "date": "2026-09-23T11:30:00.000Z",
+            "duration": 3432,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab36c49b2d758e234a3fdfc/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Science",
+            "priority": 9,
+            "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayserver.hranker.com/pdfs/files/20260923180716612-compressed.pdf",
+                "name": "class 2 biology by harish sir",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/20260923180716612-compressed.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_240p.mp4",
+                "quality": "240p",
+                "size": 195.6
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_360p.mp4",
+                "quality": "360p",
+                "size": 249.55
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_480p.mp4",
+                "quality": "480p",
+                "size": 358.66
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab3a3ebb2d758e234b7937d:https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab36c49b2d758e234a3fdfc/output_720p.mp4",
+                "quality": "720p",
+                "size": 519.95
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921",
+            "title": "Class - 02 || Plant Kingdom Part 2 / पादप जगत भाग 2 || by Harish sir",
+            "description": "RAILWAY Foundation - 04 ,05, 06, 07 ,08",
+            "teacherName": "HARISH SIR",
+            "date": "2026-09-25T11:30:00.000Z",
+            "duration": 2753,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab65728e6de140d9e2ec657/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Science",
+            "priority": 13,
+            "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_240p.mp4",
+                "quality": "240p",
+                "size": 153.41
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_360p.mp4",
+                "quality": "360p",
+                "size": 195.18
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_480p.mp4",
+                "quality": "480p",
+                "size": 281.16
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab6578904d63dccd4072921:https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab65728e6de140d9e2ec657/output_720p.mp4",
+                "quality": "720p",
+                "size": 411.37
+              }
+            ]
+          },
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b",
+            "title": "Class - 03 || Plant Kingdom Part 3 / पादप जगत भाग 3 || by Harish sir",
+            "description": "RAILWAY Foundation - 04 ,05, 06, 07 ,08",
+            "teacherName": "HARISH SIR",
+            "date": "2026-09-28T12:30:00.000Z",
+            "duration": 3116,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aba33f404d63dccd43630d9/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Science",
+            "priority": 17,
+            "topicId": "6aabf366b861d1748aede9fe__68e207c048aa5900ad9d8348",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_240p.mp4",
+                "quality": "240p",
+                "size": 178.81
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_360p.mp4",
+                "quality": "360p",
+                "size": 227.61
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_480p.mp4",
+                "quality": "480p",
+                "size": 326.73
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba3a0004d63dccd439063b:https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba33f404d63dccd43630d9/output_720p.mp4",
+                "quality": "720p",
+                "size": 471.7
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6aabf366b861d1748aede9fe__68df3538c181958facf1e512",
+        "topicName": "Introduction",
+        "classes": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62",
+            "title": "Introduction class by Radhika maam",
+            "description": "foundation batch 8. 0 science foundation 3.0",
+            "teacherName": "radhika maam",
+            "date": "2026-09-23T07:30:00.000Z",
+            "duration": 2308,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab37035b2d758e234a5da89/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "SCIENCE",
+            "priority": 8,
+            "topicId": "6aabf366b861d1748aede9fe__68df3538c181958facf1e512",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_240p.mp4",
+                "quality": "240p",
+                "size": 122.07
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_360p.mp4",
+                "quality": "360p",
+                "size": 169.45
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_480p.mp4",
+                "quality": "480p",
+                "size": 237.81
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6ab37a7db2d758e234ab6b62:https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab37035b2d758e234a5da89/output_720p.mp4",
+                "quality": "720p",
+                "size": 349.1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "6aabf366b861d1748aede9fe__68fa5f40aed5b4af7a841a2a",
+        "topicName": "Chemistry",
+        "classes": [
+          {
+            "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e",
+            "title": "Class -01 || Matter 1 || by Radhika maam",
+            "description": "rail 8 sci 3",
+            "teacherName": "radhika maam",
+            "date": "2026-09-28T07:30:00.000Z",
+            "duration": 3354,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6aba06fe04d63dccd43014e5/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "SCIENCE",
+            "priority": 15,
+            "topicId": "6aabf366b861d1748aede9fe__68fa5f40aed5b4af7a841a2a",
+            "pdfs": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+                "name": "MATTER class 1 by radhika mam",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/MATTER 1 APP.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_240p.mp4",
+                "quality": "240p",
+                "size": 179.47
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_360p.mp4",
+                "quality": "360p",
+                "size": 243.57
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_480p.mp4",
+                "quality": "480p",
+                "size": 342.06
+              },
+              {
+                "id": "6aabf366b861d1748aede9fe__6aba07e904d63dccd430655e:https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6aba06fe04d63dccd43014e5/output_720p.mp4",
+                "quality": "720p",
+                "size": 500.52
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

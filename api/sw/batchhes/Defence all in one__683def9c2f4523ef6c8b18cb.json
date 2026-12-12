@@ -1,0 +1,241 @@
+{
+  "success": true,
+  "data": {
+    "id": "683def9c2f4523ef6c8b18cb",
+    "title": "Defence all in one",
+    "shortDescription": null,
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1760471757956-image.png",
+    "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+    "validity": null,
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "Railway Exams",
+    "categoryName": "Railway Group D",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 150,
+    "recordedClassesCount": 120,
+    "name": "Defence all in one",
+    "batchInfo": {
+      "id": "683def9c2f4523ef6c8b18cb",
+      "title": "Defence all in one",
+      "shortDescription": null,
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1760471757956-image.png",
+      "highlights": "[\"Interactive whiteboard sessions with real-time problem solving\",\"Personalized doubt clearing through dedicated mentorship\",\"Advanced shortcut techniques and time-saving methods\",\"Regular one-on-one counseling and career guidance\",\"Access to exclusive question banks and previous year papers\",\"Performance analytics with detailed improvement suggestions\"]",
+      "validity": null,
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "Railway Exams",
+      "categoryName": "Railway Group D",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 150,
+      "recordedClassesCount": 120
+    },
+    "classes": [
+      {
+        "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2",
+        "title": "Class-06 | Blood relation | by balram sir",
+        "description": null,
+        "teacherName": "Balram sir",
+        "date": "2026-04-16T07:34:31.234Z",
+        "duration": 3885,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/69c9688366923638fcda1cce/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Reasoning",
+        "priority": 1,
+        "topicId": "683def9c2f4523ef6c8b18cb__695e3bb32feca20f81dc4758",
+        "pdfs": [
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayserver.hranker.com/pdfs/files/Blood Relation 06 BOARD PDF.pdf",
+            "name": "Blood Relation 06 BOARD PDF",
+            "url": "https://selectionwayserver.hranker.com/pdfs/files/Blood Relation 06 BOARD PDF.pdf",
+            "kind": "notes"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_240p.mp4",
+            "quality": "240p",
+            "size": 212.48
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_360p.mp4",
+            "quality": "360p",
+            "size": 298.42
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_480p.mp4",
+            "quality": "480p",
+            "size": 411.95
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_720p.mp4",
+            "quality": "720p",
+            "size": 623.64
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3",
+        "title": "testing 0202",
+        "description": null,
+        "teacherName": "test",
+        "date": "2026-04-16T07:34:31.234Z",
+        "duration": 138,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/699efb0370d0462766b74d2e/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "Geography",
+        "priority": 2,
+        "topicId": "683def9c2f4523ef6c8b18cb__68e207c048aa5900ad9d8348",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_240p.mp4",
+            "quality": "240p",
+            "size": 6.25
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_360p.mp4",
+            "quality": "360p",
+            "size": 9.39
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_480p.mp4",
+            "quality": "480p",
+            "size": 13.16
+          },
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_720p.mp4",
+            "quality": "720p",
+            "size": 20.31
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "683def9c2f4523ef6c8b18cb__695e3bb32feca20f81dc4758",
+        "topicName": "Verbal",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2",
+            "title": "Class-06 | Blood relation | by balram sir",
+            "description": null,
+            "teacherName": "Balram sir",
+            "date": "2026-04-16T07:34:31.234Z",
+            "duration": 3885,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/69c9688366923638fcda1cce/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Reasoning",
+            "priority": 1,
+            "topicId": "683def9c2f4523ef6c8b18cb__695e3bb32feca20f81dc4758",
+            "pdfs": [
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayserver.hranker.com/pdfs/files/Blood Relation 06 BOARD PDF.pdf",
+                "name": "Blood Relation 06 BOARD PDF",
+                "url": "https://selectionwayserver.hranker.com/pdfs/files/Blood Relation 06 BOARD PDF.pdf",
+                "kind": "notes"
+              }
+            ],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_240p.mp4",
+                "quality": "240p",
+                "size": 212.48
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_360p.mp4",
+                "quality": "360p",
+                "size": 298.42
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_480p.mp4",
+                "quality": "480p",
+                "size": 411.95
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b2:https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/69c9688366923638fcda1cce/output_720p.mp4",
+                "quality": "720p",
+                "size": 623.64
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "topicId": "683def9c2f4523ef6c8b18cb__68e207c048aa5900ad9d8348",
+        "topicName": "Biology",
+        "classes": [
+          {
+            "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3",
+            "title": "testing 0202",
+            "description": null,
+            "teacherName": "test",
+            "date": "2026-04-16T07:34:31.234Z",
+            "duration": 138,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/699efb0370d0462766b74d2e/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "Geography",
+            "priority": 2,
+            "topicId": "683def9c2f4523ef6c8b18cb__68e207c048aa5900ad9d8348",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_240p.mp4",
+                "quality": "240p",
+                "size": 6.25
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_360p.mp4",
+                "quality": "360p",
+                "size": 9.39
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_480p.mp4",
+                "quality": "480p",
+                "size": 13.16
+              },
+              {
+                "id": "683def9c2f4523ef6c8b18cb__69e09107ff906d3c0a6076b3:https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/699efb0370d0462766b74d2e/output_720p.mp4",
+                "quality": "720p",
+                "size": 20.31
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

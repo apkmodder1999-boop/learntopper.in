@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "data": {
+    "id": "6a1fe6b8b927c1a84abc6051",
+    "title": "Banking Special Maths 1.0",
+    "shortDescription": "Helpful for RRB , IBPS , SBI , RBI (pre +mains)",
+    "banner": null,
+    "highlights": "[\"Live Classes\",\"Mock Test\",\"Bundle PDF\",\"Expert Faculties\"]",
+    "validity": "1 year",
+    "facultyName": "Himanshu sir (HCM)",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/1000435162.jpg",
+    "mainCategory": "Banking",
+    "categoryName": "Banking",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 200,
+    "recordedClassesCount": 0,
+    "name": "Banking Special Maths 1.0",
+    "batchInfo": {
+      "id": "6a1fe6b8b927c1a84abc6051",
+      "title": "Banking Special Maths 1.0",
+      "shortDescription": "Helpful for RRB , IBPS , SBI , RBI (pre +mains)",
+      "banner": null,
+      "highlights": "[\"Live Classes\",\"Mock Test\",\"Bundle PDF\",\"Expert Faculties\"]",
+      "validity": "1 year",
+      "facultyName": "Himanshu sir (HCM)",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/1000435162.jpg",
+      "mainCategory": "Banking",
+      "categoryName": "Banking",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 200,
+      "recordedClassesCount": 0
+    },
+    "classes": [],
+    "sheets": [],
+    "topics": []
+  }
+}

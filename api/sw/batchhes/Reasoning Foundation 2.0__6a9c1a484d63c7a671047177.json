@@ -1,0 +1,345 @@
+{
+  "success": true,
+  "data": {
+    "id": "6a9c1a484d63c7a671047177",
+    "title": "Reasoning Foundation 2.0",
+    "shortDescription": "Helpfull for all ssc  , railway and other state Exams",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1788618330799-vikramjeet_sir.jpg",
+    "highlights": "[\"Helpfull for all ssc  , railway and other state Exams\"]",
+    "validity": "2 years",
+    "facultyName": "VikramJeet SIr",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/WhatsApp Image 2026-07-20 at 20.17.21.jpeg",
+    "mainCategory": "SSC",
+    "categoryName": null,
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 300,
+    "recordedClassesCount": 0,
+    "name": "Reasoning Foundation 2.0",
+    "batchInfo": {
+      "id": "6a9c1a484d63c7a671047177",
+      "title": "Reasoning Foundation 2.0",
+      "shortDescription": "Helpfull for all ssc  , railway and other state Exams",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1788618330799-vikramjeet_sir.jpg",
+      "highlights": "[\"Helpfull for all ssc  , railway and other state Exams\"]",
+      "validity": "2 years",
+      "facultyName": "VikramJeet SIr",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/WhatsApp Image 2026-07-20 at 20.17.21.jpeg",
+      "mainCategory": "SSC",
+      "categoryName": null,
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 300,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "6a9c1a484d63c7a671047177__6ab0e585b2d758e23446fcbe",
+        "title": "Class- 01 | Coded inequality || by vikramjeet sir",
+        "description": "Reasoning foundation 1 ,2\r\nGd,railway",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-21T13:30:00.000Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=ZN_351-COIk",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "ReasoninG",
+        "priority": 1,
+        "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      },
+      {
+        "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40",
+        "title": "Class- 02 | Coded inequality || by vikramjeet sir",
+        "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-22T10:30:00.000Z",
+        "duration": 3920,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab2287bb2d758e23469390e/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 2,
+        "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+            "quality": "240p",
+            "size": 167.94
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+            "quality": "360p",
+            "size": 265.48
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+            "quality": "480p",
+            "size": 382.43
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+            "quality": "720p",
+            "size": 575.47
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a",
+        "title": "Class- 03 | Coded inequality || by vikramjeet sir",
+        "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-23T10:30:00.000Z",
+        "duration": 3822,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab35ac6b2d758e2349ba319/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 3,
+        "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+            "quality": "240p",
+            "size": 168.31
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+            "quality": "360p",
+            "size": 266.49
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+            "quality": "480p",
+            "size": 381.77
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+            "quality": "720p",
+            "size": 566.44
+          }
+        ],
+        "_topic": "General"
+      },
+      {
+        "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543",
+        "title": "Class- 04 | Coded inequality || by vikramjeet sir",
+        "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+        "teacherName": "vikramjeet sir",
+        "date": "2026-09-28T10:30:00.000Z",
+        "duration": 3717,
+        "image": null,
+        "classLink": "https://selectionwaylive.hranker.com/561/6ab4983ab2d758e234c48ea2/playlist-mpl-vod.m3u8",
+        "streamStatus": "ended",
+        "isLive": false,
+        "isFree": false,
+        "sectionName": "ReasoninG",
+        "priority": 4,
+        "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+        "pdfs": [],
+        "recordings": [
+          {
+            "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+            "quality": "240p",
+            "size": 160.94
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+            "quality": "360p",
+            "size": 240.75
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+            "quality": "480p",
+            "size": 348.04
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+            "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+            "quality": "720p",
+            "size": 523.74
+          }
+        ],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+        "topicName": "VERBAL",
+        "classes": [
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab0e585b2d758e23446fcbe",
+            "title": "Class- 01 | Coded inequality || by vikramjeet sir",
+            "description": "Reasoning foundation 1 ,2\r\nGd,railway",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-21T13:30:00.000Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=ZN_351-COIk",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "ReasoninG",
+            "priority": 1,
+            "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": []
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40",
+            "title": "Class- 02 | Coded inequality || by vikramjeet sir",
+            "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-22T10:30:00.000Z",
+            "duration": 3920,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab2287bb2d758e23469390e/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 2,
+            "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_240p.mp4",
+                "quality": "240p",
+                "size": 167.94
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_360p.mp4",
+                "quality": "360p",
+                "size": 265.48
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_480p.mp4",
+                "quality": "480p",
+                "size": 382.43
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab228bab2d758e2346abf40:https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab2287bb2d758e23469390e/output_720p.mp4",
+                "quality": "720p",
+                "size": 575.47
+              }
+            ]
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a",
+            "title": "Class- 03 | Coded inequality || by vikramjeet sir",
+            "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-23T10:30:00.000Z",
+            "duration": 3822,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab35ac6b2d758e2349ba319/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 3,
+            "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_240p.mp4",
+                "quality": "240p",
+                "size": 168.31
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_360p.mp4",
+                "quality": "360p",
+                "size": 266.49
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_480p.mp4",
+                "quality": "480p",
+                "size": 381.77
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6ab369b7b2d758e234a30e0a:https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab35ac6b2d758e2349ba319/output_720p.mp4",
+                "quality": "720p",
+                "size": 566.44
+              }
+            ]
+          },
+          {
+            "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543",
+            "title": "Class- 04 | Coded inequality || by vikramjeet sir",
+            "description": "\"Reasoning foundation 1 ,2\r\nGd,\r\nrailway 07 , 08\"",
+            "teacherName": "vikramjeet sir",
+            "date": "2026-09-28T10:30:00.000Z",
+            "duration": 3717,
+            "image": null,
+            "classLink": "https://selectionwaylive.hranker.com/561/6ab4983ab2d758e234c48ea2/playlist-mpl-vod.m3u8",
+            "streamStatus": "ended",
+            "isLive": false,
+            "isFree": false,
+            "sectionName": "ReasoninG",
+            "priority": 4,
+            "topicId": "6a9c1a484d63c7a671047177__6a7c1efb5490ff339679130a",
+            "pdfs": [],
+            "recordings": [
+              {
+                "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_240p.mp4",
+                "quality": "240p",
+                "size": 160.94
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_360p.mp4",
+                "quality": "360p",
+                "size": 240.75
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_480p.mp4",
+                "quality": "480p",
+                "size": 348.04
+              },
+              {
+                "id": "6a9c1a484d63c7a671047177__6aba38c004d63dccd4386543:https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+                "url": "https://selectionwayrecorded.hranker.com/6ab4983ab2d758e234c48ea2/output_720p.mp4",
+                "quality": "720p",
+                "size": 523.74
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

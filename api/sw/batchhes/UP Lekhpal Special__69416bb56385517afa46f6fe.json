@@ -1,0 +1,84 @@
+{
+  "success": true,
+  "data": {
+    "id": "69416bb56385517afa46f6fe",
+    "title": "UP Lekhpal Special",
+    "shortDescription": "Dedicated For UP Lekhpal",
+    "banner": "https://selectionwayserver.hranker.com/courses/banners/1765896887264-Lekhpal_Categary_poster_.png",
+    "highlights": "[\"Basic to advanced level concept clarity\",\"Expert faculty with govt exam experience\",\"Beginner-friendly & repeater-friendly batch\"]",
+    "validity": "1 year",
+    "facultyName": "Gagan Pratap Sir",
+    "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+    "mainCategory": "All Competitive Exams",
+    "categoryName": "ssc coaching",
+    "isLive": true,
+    "isRecorded": false,
+    "liveClassesCount": 200,
+    "recordedClassesCount": 0,
+    "name": "UP Lekhpal Special",
+    "batchInfo": {
+      "id": "69416bb56385517afa46f6fe",
+      "title": "UP Lekhpal Special",
+      "shortDescription": "Dedicated For UP Lekhpal",
+      "banner": "https://selectionwayserver.hranker.com/courses/banners/1765896887264-Lekhpal_Categary_poster_.png",
+      "highlights": "[\"Basic to advanced level concept clarity\",\"Expert faculty with govt exam experience\",\"Beginner-friendly & repeater-friendly batch\"]",
+      "validity": "1 year",
+      "facultyName": "Gagan Pratap Sir",
+      "facultyImage": "https://selectionwayserver.hranker.com/faculty/Gagan Sir.png",
+      "mainCategory": "All Competitive Exams",
+      "categoryName": "ssc coaching",
+      "isLive": true,
+      "isRecorded": false,
+      "liveClassesCount": 200,
+      "recordedClassesCount": 0
+    },
+    "classes": [
+      {
+        "id": "69416bb56385517afa46f6fe__694173956385517afa84aeb3",
+        "title": "UP Lekhpal Batch intoduction",
+        "description": "UP Lekhpal Batch intoduction",
+        "teacherName": "Gagan sir",
+        "date": "2025-12-16T14:58:29.825Z",
+        "duration": null,
+        "image": null,
+        "classLink": "https://www.youtube.com/watch?v=FqsmvzQ2v1M",
+        "streamStatus": null,
+        "isLive": false,
+        "isFree": true,
+        "sectionName": "introduction",
+        "priority": 1,
+        "topicId": "69416bb56385517afa46f6fe__68df3538c181958facf1e512",
+        "pdfs": [],
+        "recordings": [],
+        "_topic": "General"
+      }
+    ],
+    "sheets": [],
+    "topics": [
+      {
+        "topicId": "69416bb56385517afa46f6fe__68df3538c181958facf1e512",
+        "topicName": "Introduction",
+        "classes": [
+          {
+            "id": "69416bb56385517afa46f6fe__694173956385517afa84aeb3",
+            "title": "UP Lekhpal Batch intoduction",
+            "description": "UP Lekhpal Batch intoduction",
+            "teacherName": "Gagan sir",
+            "date": "2025-12-16T14:58:29.825Z",
+            "duration": null,
+            "image": null,
+            "classLink": "https://www.youtube.com/watch?v=FqsmvzQ2v1M",
+            "streamStatus": null,
+            "isLive": false,
+            "isFree": true,
+            "sectionName": "introduction",
+            "priority": 1,
+            "topicId": "69416bb56385517afa46f6fe__68df3538c181958facf1e512",
+            "pdfs": [],
+            "recordings": []
+          }
+        ]
+      }
+    ]
+  }
+}
